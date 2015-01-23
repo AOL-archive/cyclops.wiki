@@ -2,12 +2,13 @@ If a stage in a reactive flow is significantly slower than other stages, it can 
 
 The can be alleviated by moving the slow stage onto a separate task executor, and this can be achieved by passing stage handler to a new SimpleReact instance e.g. 
 
-    new SimpleReact(slowStageTaskExecutor)
-            .fromStream(
-                new SimpleReact(fastStageTaskExecutor)
+    
+      new SimpleReact(fastStageTaskExecutor)
                     .react( () -> 1, () ->2)
-                    .with( input -> input*100)
-                    .stream())
-              .then(input -> writeToDb(input))
+                    .then( input -> input*100)
+                    .withTaskExecutor(slowStageTaskExecutor)
+                    .then(input -> writeToDb(input))
+                    .withTaskExecutor(fastStageTaskExecutor)
+                    .then(input -> respond(input))
               
            
