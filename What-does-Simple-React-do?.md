@@ -12,7 +12,8 @@ Simple React sets up multiple threads that move independently through user defin
 The code to do that could look something like this :-
 
 
-    new SimpleReact().react(() -> makeRestCall(serviceA), () -> makeRestCall(serviceB), makeRestCall(serviceC))
+    new SimpleReact().react(() -> makeRestCall(serviceA), () -> makeRestCall(serviceB), 
+                                makeRestCall(serviceC))
                      .then( resultFromRestCall -> convertToGreenSquare(resultFromRestCall))
                      .then( GreenSquare input -> convertToOrangeCircle(input))
                      .then( OrangeCircle input -> convertToYellowTriangle(input))
