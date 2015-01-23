@@ -9,7 +9,7 @@ Simple React sets up multiple threads that move independently through user defin
 
 ![Visualisation of a SimpleReact dataflow](https://cloud.githubusercontent.com/assets/9964792/5873625/4eae7c94-a2f0-11e4-94dd-7af88085a163.png)
 
-The code to that could look something like this :-
+The code to do that could look something like this :-
 
 
     new SimpleReact().react(() -> makeRestCall(serviceA), () -> makeRestCall(serviceB), makeRestCall(serviceC))
