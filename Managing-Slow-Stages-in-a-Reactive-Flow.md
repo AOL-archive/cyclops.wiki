@@ -17,10 +17,10 @@ This can be alleviated by moving the slow stage onto a separate task executor, a
 
 In so doing we may well speed up the execution of the tasks executed by the fastStageTaskExecutor. This in turn may result in more tasks being supplied to the slowStageTaskExecutor. If your task executors are using unbounded queues, you may experience memory usage problems where tasks result in larger objects being created. Alternatively with  bounded queues you may reach their limits. There are currently no API methods in Simple React for throttling downstream tasks - but the JDK task execution api does provide a number of options.
 
-1 Reduce the number of resources (threads) available to the fast stage. Providing the stage running too quickly with less system resources, should slow down the rate of event production by that stage. This comes at a cost though. 
+* Reduce the number of resources (threads) available to the fast stage. Providing the stage running too quickly with less system resources, should slow down the rate of event production by that stage. This comes at a cost though. 
 It may involve introducing another task executor (in our example resulting in fastStageTaskExecutor, slowStageTaskExecutor and throttledStageTaskExecutor), with more total threads & context switching.
 
-2 Using an unbounded queue work can be pushed back onto the calling task executor using a RejectedExecutionHandler of ThreadPoolExecutor.CallerRunsPolicy. When the max queue size of the slowTaskExecutor is reached, any additional tasks will be queued on the fastTaskExecutor, until production and consumption return to some form of balance.
+* Using an unbounded queue work can be pushed back onto the calling task executor using a RejectedExecutionHandler of ThreadPoolExecutor.CallerRunsPolicy. When the max queue size of the slowTaskExecutor is reached, any additional tasks will be queued on the fastTaskExecutor, until production and consumption return to some form of balance.
 
 
            
