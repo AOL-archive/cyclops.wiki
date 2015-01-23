@@ -14,7 +14,7 @@ The code to do that could look something like this :-
 
     new SimpleReact().react(() -> makeRestCall(serviceA), () -> makeRestCall(serviceB), 
                                 makeRestCall(serviceC))
-                     .then( resultFromRestCall -> convertToGreenSquare(resultFromRestCall))
+                     .then( restResult -> convertToGreenSquare(restResult))
                      .then( GreenSquare input -> convertToOrangeCircle(input))
                      .then( OrangeCircle input -> convertToYellowTriangle(input))
                      .block(Collectors.toSet())
