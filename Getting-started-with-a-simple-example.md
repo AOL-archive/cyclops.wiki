@@ -1,0 +1,29 @@
+## Let's process a collection of data
+
+Starting with a collection of words, and we'll count the letters.
+
+    List<String> list = Arrays.asList("hello","world","$da^","along","$orrupted);
+
+Let's set up a reactive dataflow
+   new SimpleReact().reactToCollection(list)
+
+Let's modify it to filter out corrupt words (let's assume they all start with $)
+
+   new SimpleReact().reactToCollection(list)
+	.filter(it -> !it.startsWith("$"))
+
+Now let's convert each word left in the follow into it's size.
+
+new SimpleReact().reactToCollection(list)
+	.filter(it -> !it.startsWith("$"))
+        .then(it -> it.length())
+
+At this point we would back a collection of [5,5,5] if we called block. We can call block and use JDK 8 streams to sum them.
+
+int count  = new SimpleReact()
+		.reactToCollection(list)
+		.filter(it -> !it.startsWith("$"))
+		.then(it -> it.length())
+		.block().stream().reduce(0, (acc,next) -> acc+next );
+
+assertThat(count, is(15));
