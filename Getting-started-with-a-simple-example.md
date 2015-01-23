@@ -15,7 +15,7 @@ Let's modify it to filter out corrupt words (let's assume they all start with $)
 Now let's convert each word left in the flow into it's size.
 
     new SimpleReact().reactToCollection(list)
-	.filter(it -> !it.startsWith("$"))
+        .filter(it -> !it.startsWith("$"))
         .then(it -> it.length())
 
 At this point we would back a collection of [5,5,5] if we called block. We can call block and use JDK 8 streams to sum them.
