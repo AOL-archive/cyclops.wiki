@@ -12,7 +12,7 @@ Let's modify it to filter out corrupt words (let's assume they all start with $)
     new SimpleReact().reactToCollection(list)
 	.filter(it -> !it.startsWith("$"))
 
-Now let's convert each word left in the follow into it's size.
+Now let's convert each word left in the flow into it's size.
 
     new SimpleReact().reactToCollection(list)
 	.filter(it -> !it.startsWith("$"))
