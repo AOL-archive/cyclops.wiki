@@ -10,7 +10,7 @@ int total;          (total expected results)
 
 long elapsedNanos;  (elapsed time in nanos - also available in millis)
 
-## Simple example
+## Contrived example
 
 In the example below we slow the execution of each dataflow down by a different amount. The last result will take over 300 ms to complete, but we set an SLA of 200ms and will short circuit the process once the first two results are in.
 
