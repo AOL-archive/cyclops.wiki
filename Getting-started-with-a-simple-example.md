@@ -27,3 +27,13 @@ At this point we would back a collection of [5,5,5] if we called block. We can c
 		.block().stream().reduce(0, (acc,next) -> acc+next );
 
     assertThat(count, is(15));
+
+## Use peek to debug the flow
+
+     int count  = new SimpleReact()
+		.reactToCollection(list)
+		.filter(it -> !it.startsWith("$"))
+                .peek( it -> System.out.println(it))  // hello,world,along
+		.then(it -> it.length())
+                .peek( it -> System.out.println(it))  //5,5,5 [e.g. hello.length()==5] 
+		.block().stream().reduce(0, (acc,next) -> acc+next );
