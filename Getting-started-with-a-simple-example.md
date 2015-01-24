@@ -52,6 +52,8 @@ List<String> list = Arrays.asList("hello","world","$da^","along","$orrupted",nul
 
 		assertThat(count, is(15));
 
+Note a StrackTrace is output when this code is run.
+
 ## Use onFail to recover from errors
 
 		List<String> list = Arrays.asList("hello","world","$da^","along","$orrupted",null);
@@ -66,3 +68,5 @@ List<String> list = Arrays.asList("hello","world","$da^","along","$orrupted",nul
 				.block().stream().reduce(0, (acc,next) -> acc+next );
 
 		assertThat(count, is(19));
+
+Note that no StackTrace is output when this code is run, as the exception has been handled.
