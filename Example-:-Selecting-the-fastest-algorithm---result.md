@@ -1,6 +1,6 @@
 If we wanted to test the relative performance of algorithms that solve the same problem, we can setup multiple reactive dataflows, one for each algorithm and select the fastest. 
 
-E.g. To test relative retrieval of ArrayLists and LinkedLists
+E.g. To test relative retrieval of ArrayLists and LinkedLists. Retrieval for ArrayLists is O(1), and retrieval for LinkedLists is O(n). Retrieving an item in the 1000th position should be much faster using an ArrayList.
 
 ### Step 1 - populate the Lists
 
@@ -15,7 +15,7 @@ E.g. To test relative retrieval of ArrayLists and LinkedLists
 		}
         }
 
-### Step 2 create a simple result class
+### Step 2 - Create a simple result class
 
 We use [Lombok](http://projectlombok.org/) for this type of thing, as it makes creating Immutable classes very straightforward and greatly cuts down boilerplate code.
  
@@ -32,13 +32,13 @@ We use [Lombok](http://projectlombok.org/) for this type of thing, as it makes c
 
 The equivalent Java for this class is at the bottom of this example doc. 
 
-### Step 3 Define a simple retrieval method that looks up the 1000th entry in a list
+### Step 3 - Define a simple retrieval method that looks up the 1000th entry in a list
 
     private int retrieval(List<Integer> list) {
 		return list.get(1000);
     }
 
-### Step 4 Setup a reactive flow with two suppliers - one for an ArrayList and one for the LinkedList
+### Step 4 - Setup a reactive flow with two suppliers - one for an ArrayList and one for the LinkedList
 
     @Test
 	public void testFastest() throws InterruptedException, ExecutionException {
@@ -56,7 +56,7 @@ The equivalent Java for this class is at the bottom of this example doc.
 				() -> Result.builder().name("approach2").result(retrieval(linkedList)).build())
 }
 
-### Step 5 capture the time taken for each approach
+### Step 5 - Capture the time taken for each approach
      @Test
 	public void testFastest() throws InterruptedException, ExecutionException {
 
@@ -74,7 +74,7 @@ The equivalent Java for this class is at the bottom of this example doc.
 		.then(it -> it.withTime(timer.getElapsedNanoseconds()))
 }
 
-### Step 6 ensure both answers are correct
+### Step 6 - Ensure both answers are correct
 
      @Test
 	public void testFastest() throws InterruptedException, ExecutionException {
@@ -94,7 +94,7 @@ The equivalent Java for this class is at the bottom of this example doc.
 		.filter(it -> it.getResult()==1000
    }
 
-### Step 7 select the first result returned and check the approach name
+### Step 7 - Select the first result returned and check the approach name
       @Test
 	public void testFastest() throws InterruptedException, ExecutionException {
 
@@ -117,24 +117,7 @@ The equivalent Java for this class is at the bottom of this example doc.
 		assertThat(result.getName(),is("approach1"));
 	}		
 	
-	
-
-	private int retrieval(List<Integer> list) {
-		return list.get(1000);
-	}
-
-
-
-	@Wither
-	@Getter
-	@AllArgsConstructor
-	@Builder
-	static class Result{
-		private final String name;
-		private final int result;
-		private final long time;
-		
-	}
+approach1 : ArrayList retrieval should be the fastest and first to respond.	
 
 
 ## Equivalent Raw Java and Lombok Java Results classes
