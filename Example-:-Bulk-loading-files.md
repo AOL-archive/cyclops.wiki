@@ -1,6 +1,6 @@
 Loading a large number of files into memory is something that can often be greatly speeded up by making the task asynchronous. To do this with SimpleReact
 
-### Loading files asyncrhonously
+### Loading files asynchronously
 
 In the example below, we create a list of Suppliers, each of which will Supply a file loaded for disk.
 
