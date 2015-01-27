@@ -119,6 +119,70 @@ The equivalent Java for this class is at the bottom of this example doc.
 	
 approach1 : ArrayList retrieval should be the fastest and first to respond.	
 
+### Step 8 - Using a more efficient blocking mechanism
+
+We are only interested in the first result back, so we don't need to block the current thread until both results are returned. We can supply a predicate to the blockAndExtract method that unblocks when a result is returned
+
+e.g.
+    status -> status.getCompleted() > 1
+
+And the whole code 
+
+
+   @Test
+	public void testFastestLessBlocking() throws InterruptedException, ExecutionException {
+
+		ArrayList<Integer> arrayList = new ArrayList<>();
+		LinkedList<Integer> linkedList = new LinkedList<>();
+		for(int i=0;i<1001;i++){
+			arrayList.add(i);
+			linkedList.add(i);
+		}
+		SimpleTimer timer = new SimpleTimer();
+		
+		Result result = new SimpleReact()
+		.<Result> react( () -> Result.builder().name("approach1 : arrayList").result(retrieval(arrayList)).build(), 
+				() -> Result.builder().name("approach2 : linkedList").result(retrieval(linkedList)).build())
+		.then(it -> it.withTime(timer.getElapsedNanoseconds()))
+		.filter(it -> it.getResult()==1000)
+		.blockAndExtract(Extractors.first(),status -> status.getCompleted() > 0);
+
+		
+		
+}
+
+### Step 9 - A little clean up
+
+We can replace .blockAndExtract(Extractors.first(),status -> status.getCompleted() > 0) with the equivalent but neater first() method
+
+   .blockAndExtract(Extractors.first(),status -> status.getCompleted() > 0);
+
+   .first()
+
+
+And the whole code 
+
+    @Test
+	public void testFastestLessBlocking() throws InterruptedException, ExecutionException {
+
+		ArrayList<Integer> arrayList = new ArrayList<>();
+		LinkedList<Integer> linkedList = new LinkedList<>();
+		for(int i=0;i<1001;i++){
+			arrayList.add(i);
+			linkedList.add(i);
+		}
+		SimpleTimer timer = new SimpleTimer();
+		
+		Result result = new SimpleReact()
+		.<Result> react( () -> Result.builder().name("approach1 : arrayList").result(retrieval(arrayList)).build(), 
+				() -> Result.builder().name("approach2 : linkedList").result(retrieval(linkedList)).build())
+		.then(it -> it.withTime(timer.getElapsedNanoseconds()))
+		.filter(it -> it.getResult()==1000)
+		.first();
+
+		
+		assertThat(result.getName(),is("approach1 : arrayList"));
+	}
 
 ## Equivalent Raw Java and Lombok Java Results classes
 
