@@ -157,6 +157,8 @@ We can replace .blockAndExtract(Extractors.first(),status -> status.getCompleted
 
     .blockAndExtract(Extractors.first(),status -> status.getCompleted() > 0);
 
+can be replaced with 
+
     .first()
 
 
