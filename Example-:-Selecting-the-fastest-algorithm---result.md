@@ -2,7 +2,7 @@ If we wanted to test the relative performance of algorithms that solve the same 
 
 E.g. To test relative retrieval of ArrayLists and LinkedLists. Retrieval for ArrayLists is O(1), and retrieval for LinkedLists is O(n). Retrieving an item in the 1000th position should be much faster using an ArrayList.
 
-### Step 1 - populate the Lists
+### Step 1 - Populate the Lists
 
     @Test
 	public void testFastest() throws InterruptedException, ExecutionException {
