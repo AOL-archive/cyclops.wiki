@@ -4,7 +4,7 @@ Loading a large number of files into memory is something that can often be great
 
 In the example below, we create a list of Suppliers, each of which will Supply a file loaded for disk.
 
-   FileReader reader = new FileReader();
+     FileReader reader = new FileReader();
 		
 		final List<Supplier<LoadedData>> suppliers = toLoad.stream().<Supplier<LoadedData>>map( file ->   { return () -> reader.readFileFromDisk(file); }).collect(Collectors.toList());
 		
