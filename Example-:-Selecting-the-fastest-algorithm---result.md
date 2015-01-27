@@ -4,7 +4,7 @@ E.g. To test relative retrieval of ArrayLists and LinkedLists. Retrieval for Arr
 
 ### Step 1 - populate the Lists
 
-       @Test
+    @Test
 	public void testFastest() throws InterruptedException, ExecutionException {
 
 		ArrayList<Integer> arrayList = new ArrayList<>();
@@ -155,9 +155,9 @@ And the whole code
 
 We can replace .blockAndExtract(Extractors.first(),status -> status.getCompleted() > 0) with the equivalent but neater first() method
 
-   .blockAndExtract(Extractors.first(),status -> status.getCompleted() > 0);
+    .blockAndExtract(Extractors.first(),status -> status.getCompleted() > 0);
 
-   .first()
+    .first()
 
 
 And the whole code 
