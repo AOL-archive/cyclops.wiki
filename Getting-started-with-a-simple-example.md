@@ -1,24 +1,33 @@
-## Let's process a collection of data
+### Let's process a collection of data
 
-Starting with a collection of words, and we'll count the letters.
+Starting with a collection of words we will count the letters of each 'uncorrupted' word. And let's assume all the corrupted words, very handily, start with '$'.
 
     List<String> list = Arrays.asList("hello","world","$da^","along","$orrupted");
 
-Let's set up a reactive dataflow
+### Set up a reactive dataflow
+
     new SimpleReact().reactToCollection(list)
 
-Let's modify it to filter out corrupt words (let's assume they all start with $)
+### Let's modify it to filter out corrupt words 
+
+(assume they all start with $)
 
     new SimpleReact().reactToCollection(list)
 	.filter(it -> !it.startsWith("$"))
 
-Now let's convert each word left in the flow into it's size.
+### Now let's convert each word left in the flow into it's size.
+
+The the then method (inspired by the promises spec then method) behaves a bit like the map method in the JDK Streams api. Converting an input into an output. For those familar with the Javascript promises spec - we've broken out then into multiple parts - failure handling is managed by the onFail and capture methods.
 
     new SimpleReact().reactToCollection(list)
         .filter(it -> !it.startsWith("$"))
         .then(it -> it.length())
 
-At this point we would back a collection of [5,5,5] if we called block. We can call block and use JDK 8 streams to sum them.
+At this point we would get back a collection of [5,5,5] if we called block. The block() method, blocks the current thread until the reactive flow has completed - returning all results (look for overloaded block methods to return only a selection of results).
+
+### Now let's sum the word lengths.
+
+We can call block and use the JDK 8 Streams api to sum them.
 
     int count  = new SimpleReact()
 		.reactToCollection(list)
