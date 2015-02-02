@@ -43,7 +43,8 @@ Example :
 
       ...
  
-      .<String>then(it ->  it + "*"); //it=100 will result in 100*
+      new SimpleReact().fromStream(Arrays.asList(future1).stream())
+           .<String>then(it ->  it + "*"); //it=100 will result in 100*
 
 ## The flow can be initialized by another thread or SimpleReact data flow
 
