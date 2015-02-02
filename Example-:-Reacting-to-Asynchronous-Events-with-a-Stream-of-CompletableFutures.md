@@ -18,18 +18,31 @@ This means we can externally construct a Stream of CompletableFutures and pass t
 				         .fromStream(queue.stream())
 					 .<String>then(it ->  it + "*");
 
+With helper method buildQueueOfAsyncEvents
+
+    private Queue<CompletableFuture<Integer>> buildQueueOfAsyncEvents() {
+		CompletableFuture<Integer> future1 = new CompletableFuture<>();
+		CompletableFuture<Integer> future2 = new CompletableFuture<>();
+		CompletableFuture<Integer> future3 = new CompletableFuture<>();
+		Queue<CompletableFuture<Integer>> queue = new ConcurrentLinkedQueue(Arrays.asList(future1,future2,future3));
+		return queue;
+	}
 N.B. Because we aren't providing the CompletableFutures with data - calling block here will result in the current thread pausing indefinitely.  
 
-## Data will flow asynchronously when 'complete' is called 
+## Data will flow asynchronously when future.complete(T result) is called 
 
 Data will flow from the initial CompleteableFutures to the String conversion stage when the complete method on each CompletableFuture object is called.
 
-e.g.
+Example : 
+
      CompletableFuture<Integer> future1 = new CompletableFuture<>();
+      
      ...
+
      future1.complete(100);
 
-     ...
+      ...
+ 
       .<String>then(it ->  it + "*"); //it=100 will result in 100*
 
 ## The flow can be initialized by another thread or SimpleReact data flow
@@ -44,16 +57,7 @@ e.g. Given the following set up
 
 		convertedToStrings.stream().forEach(f -> assertFalse(f.isDone()));
 
-With helper method buildQueueOfAsyncEvents
-
-    private Queue<CompletableFuture<Integer>> buildQueueOfAsyncEvents() {
-		CompletableFuture<Integer> future1 = new CompletableFuture<>();
-		CompletableFuture<Integer> future2 = new CompletableFuture<>();
-		CompletableFuture<Integer> future3 = new CompletableFuture<>();
-		Queue<CompletableFuture<Integer>> queue = new ConcurrentLinkedQueue(Arrays.asList(future1,future2,future3));
-		return queue;
-	}
-	
+    
 
 We can generate another reactive flow to complete each future 
 		
