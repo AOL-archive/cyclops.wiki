@@ -1,6 +1,6 @@
 # CompletableFutures can observe asynchronous events
 
-You can use JDK8's exceptionally powerful CompletableFuture class to act as an Observer for asynchronously received data.
+You can use JDK8's exceptionally powerful [CompletableFuture](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html) class to act as an Observer for asynchronously received data.
 
 e.g.
 
