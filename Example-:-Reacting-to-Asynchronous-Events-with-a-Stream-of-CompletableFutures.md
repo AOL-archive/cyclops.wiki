@@ -18,7 +18,7 @@ This means we can externally construct a Stream of CompletableFutures and pass t
 				         .fromStream(queue.stream())
 					 .<String>then(it ->  it + "*");
 
-Calling block here will result in the current thread pausing indefinitely. The SimpleReact dataflow won't start as we haven't programmed any incoming events to the initial Stream of CompletableFutures. 
+N.B. Because we aren't providing the CompletableFutures with data - calling block here will result in the current thread pausing indefinitely.  
 
 ## Data will flow asynchronously when 'complete' is called 
 
