@@ -20,7 +20,9 @@ This means we can externally construct a Stream of CompletableFutures and pass t
 
 Calling block here will result in the current thread pausing indefinitely. The SimpleReact dataflow won't start as we haven't programmed any incoming events to the initial Stream of CompletableFutures. 
 
-## Data will flow asynchronously from the initial CompleteableFutures to the String conversion stage when the complete method is called
+## Data will flow asynchronously when 'complete' is called 
+
+Data will flow from the initial CompleteableFutures to the String conversion stage when the complete method on each CompletableFuture object is called.
 
 e.g.
      CompletableFuture<Integer> future1 = new CompletableFuture<>();
@@ -30,7 +32,7 @@ e.g.
      ...
       .<String>then(it ->  it + "*"); //it=100 will result in 100*
 
-## The CompletableFutures can be populated by another thread or SimpleReact data flow
+## The flow can be initialized by another thread or SimpleReact data flow
 
 e.g. Given the following set up
        Queue<CompletableFuture<Integer>> queue = buildQueueOfAsyncEvents();
@@ -70,7 +72,9 @@ With helper method sleep
 		return it;
 	}
 
-# With our initial Futures being populated Asynchronously we can now block safely on the convertedToStrings stage
+#  We can now block safely on the convertedToStrings stage
+
+With our initial Futures being populated Asynchronously the reactive dataflow will complete and thus calling block is a safe operation.
 
 	 Queue<CompletableFuture<Integer>> queue = buildQueueOfAsyncEvents();
 		
