@@ -13,4 +13,5 @@ Run the Lombok jar, currently version 1.14.2 (available from here [http://mvnrep
 For Eclipse, what it will do is add the following lines to eclipse.ini (in /path/eclipse/Eclipse.app/Contents/MacOS) and drop lombok jar in the same location.
 
 -javaagent:lombok.jar
+
 -Xbootclasspath/a:lombok.jar
