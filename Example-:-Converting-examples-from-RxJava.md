@@ -49,7 +49,7 @@ This choice will result in very different implementations under the hood from Si
 
 The functionally equivalent code in SimpleReact behaves very differently in terms of concurrency. First all of the URLs are processed concurrently once they are extracted from the CompletableFuture (which itself can run concurrently). e.g. With a List of 10 urls, 10 concurrent calls to get title can be made, and as result comes in - it will be filtered out if it is non-null.
 
-The simpler SimpleReact api doesn't provide a built-in 'take' implementation. Take is a subset of filter, and so can be implemented as a java.util.Predicate. Making this a resuable class is trivial and code you can reuse is included below (will also be in the next release!). In the example above we've used a lambda expression with a synchronized block to ensure an atomic increment and check operation of the current number of extracted titles.
+The more simple/basic/focused/primitive (delete according to tastes) SimpleReact api doesn't provide a built-in 'take' implementation. Take is a subset of filter, and so can be implemented as a java.util.Predicate. Making this a resuable class is trivial and code you can reuse is included below (will also be in the next release!). In the example above we've used a lambda expression with a synchronized block to ensure an atomic increment and check operation of the current number of extracted titles.
 
 Something to not in terms of concurrent behaviour is that the call to CompletableFuture.get() in SimpleReact will block the current thread. If that is a problem it is straightforward to move the reactive flow of the current thread. E.g. 
 
