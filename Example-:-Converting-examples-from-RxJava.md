@@ -7,12 +7,15 @@ Given a query method that Asynchronously returns a List of URLs :-
 
 **RxJava**
 
-      [Observable](http://reactivex.io/RxJava/javadoc/rx/Observable.html)<List<String>> query(String text);
+      Observable<List<String>> query(String text);
+
+[Observable](http://reactivex.io/RxJava/javadoc/rx/Observable.html)
 
 **SimpleReact**
 
-      [CompletableFuture](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html)<List<String>> query(String string);
+      CompletableFuture<List<String>> query(String string);
 
+[CompletableFuture](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html)
 The Api's of our starting points, if you follow the links, are radically different.
 
 ## The ask
