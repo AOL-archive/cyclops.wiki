@@ -63,7 +63,7 @@ Something to not in terms of concurrent behaviour is that the call to Completabl
       new SimpleReact().react(flow);
 
 
-What would be interesting now, would be convert the SimpleReact implementation back into an equivalent concurrent RxJava implementation. (E.g. [RxJava concurrency example](http://stackoverflow.com/questions/27376952/adding-a-pool-of-threads-in-a-rxjava-flow))
+
  
 ## Converting filter to take
 
