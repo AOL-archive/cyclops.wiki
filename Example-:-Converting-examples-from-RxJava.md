@@ -17,7 +17,7 @@ Given a query method that Asynchronously returns a List of URLs :-
 
 [CompletableFuture](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html)
 
-The Api's of our starting points, if you follow the links, are radically different.
+The Api's of our starting points, if you follow the links, are very feature rich, but radically different.
 
 ## The ask
 
@@ -51,7 +51,11 @@ The functionally equivalent code in SimpleReact behaves very differently in term
 
 The more simple/basic/focused/primitive (delete according to tastes) SimpleReact api doesn't provide a built-in 'take' implementation. Take is a subset of filter, and so can be implemented as a java.util.Predicate. Making this a resuable class is trivial and code you can reuse is included below (will also be in the next release!). In the example above we've used a lambda expression with a synchronized block to ensure an atomic increment and check operation of the current number of extracted titles.
 
-Something to not in terms of concurrent behaviour is that the call to CompletableFuture.get() in SimpleReact will block the current thread. If that is a problem it is straightforward to move the reactive flow of the current thread. E.g. 
+As an aside you can target a different taskExecutor for each stage in the flow in SimpleReact.
+
+### Fixing a limitation in the SimpleReact approach
+
+Something to note in terms of concurrent behaviour is that the call to CompletableFuture.get() in SimpleReact will block the current thread. If that is a problem it is straightforward to move the reactive flow of the current thread. E.g. 
 
     Supplier flow = () ->  new SimpleReact().reactToCollection(query("Hello, world!").get())
 				.<String>then(url -> getTitle(url))
@@ -63,7 +67,7 @@ Something to not in terms of concurrent behaviour is that the call to Completabl
       new SimpleReact().react(flow);
 
 
-
+It's a little bit more code, but is entirely non-blocking for the current thread.
  
 ## Converting filter to take
 
