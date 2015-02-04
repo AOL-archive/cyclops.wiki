@@ -1,6 +1,6 @@
 # What does SimpleReact do?
 
-SimpleReact allows you to easily construct asynchronous event-driven dataflows with a simple fluent Api. They are constructed under the hood from JDK 8 Streams of JDK 8 CompletableFutures where tasks are lambda's built with JDK 8 functional interfaces.
+SimpleReact allows you to easily construct highly concurrent, asynchronous, event-driven dataflows with a simple fluent Api. They are constructed under the hood from JDK 8 Streams of JDK 8 CompletableFutures where tasks are lambda's built with JDK 8 functional interfaces.
 
 # What does SimpleReact do in Plain English? 
 
