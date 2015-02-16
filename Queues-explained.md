@@ -65,18 +65,18 @@ Removing two items from the Queue will allow SimpleReact to fill it back up agai
 
 ![Visualisation of a SimpleReact dataflow](https://cloud.githubusercontent.com/assets/9964792/6219467/c48aed46-b621-11e4-9aaa-9dcea3019024.png)
 
-   Queue queue = new Queue();
+    Queue queue = new Queue();
 
-   //**thread 1:** manage input
-   queue.fromStream(restStream);
+    //**thread 1:** manage input
+    queue.fromStream(restStream);
 
-   //**thread 2:** manage processing stream A
-   Stream processingStreamA = queue.stream()
+    //**thread 2:** manage processing stream A
+    Stream processingStreamA = queue.stream()
                            .map(entity -> process(entity))
                            .forEach(processed -> save(processed));
 
-   //**thread 3:** manage processing stream B
-   Stream processingStreamB = queue.stream()
+    //**thread 3:** manage processing stream B
+    Stream processingStreamB = queue.stream()
                            .map(entity -> process(entity))
                            .forEach(processed -> save(processed));
 
@@ -86,14 +86,14 @@ Removing two items from the Queue will allow SimpleReact to fill it back up agai
 
     Queue queue = new Queue();
 
-    //**thread 1 :** manage file stream
+    //thread 1 : manage file stream
     fileStream.map(next -> toEntity(next))
            .peek(entity-> queue.add(entity));
     
-    //**thread 2:** manage rest stream
+    //thread 2: manage rest stream
     queue.fromStream(restStream);
 
-    //**thread 3: **manage processing stream
+    //thread 3: manage processing stream
     Stream processingStream = queue.stream()
                            .map(entity -> process(entity))
                            .forEach(processed -> save(processed));
