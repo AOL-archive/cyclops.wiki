@@ -21,8 +21,8 @@ Generating an infinite Stream using SimpleReact
 
     Queue<Integer> q = new Queue(new LinkedBlockingQueue());
     AtomicInteger count = new AtomicInteger(0);
-    new SimpleReact().react(() -> q.fromStream(Stream
-				.generate(() -> count.incrementAndGet())));
+    new SimpleReact().react(() -> q.fromStream(
+                                      Stream.generate(() -> count.incrementAndGet())));
 
 In this example, we are simply returning the next number in a sequence, but we could use similar code to read data from file, remote service, or database. Similarly we could populate the Stream on a listening thread triggered by external events (incoming REST Calls, or messages from a message queue).
 
@@ -33,11 +33,12 @@ We can extract a finite set of values from the queue
 	      .collect(Collectors.toList());
 
 Or build an infinite lazy Stream
-     SimpleReact.lazy()
-		.fromStream(q.streamCompletableFutures())
-		.then(it -> "*" + it).peek(it -> incrementFound())
-		.peek(it -> System.out.println(it))
-		.run(Executors.newSingleThreadExecutor());
+
+        SimpleReact.lazy()
+		 .fromStream(q.streamCompletableFutures())
+		 .then(it -> "*" + it).peek(it -> incrementFound())
+		 .peek(it -> System.out.println(it))
+		 .run(Executors.newSingleThreadExecutor());
 
 This will move Stream management unto a single thread (not the current thread) - via .run(Executors.newSingleThreadExecutor()), while SimpleReact will react to the Stream in a multithreaded fashion o with SimpleReact's ExecutorService (by default configured to have parallelism equal to the number of cores).
 
