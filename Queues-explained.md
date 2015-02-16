@@ -61,5 +61,10 @@ Removing two items from the Queue will allow SimpleReact to fill it back up agai
      sleep(2);
      assertThat(found, is(4));
 
-# Multiple Streams reading from a Thread
+# Multiple Streams reading from a Queue
 
+![Visualisation of a SimpleReact dataflow](https://cloud.githubusercontent.com/assets/9964792/6219467/c48aed46-b621-11e4-9aaa-9dcea3019024.png)
+
+# Multiple Streams writing to a Queue
+
+![Visualisation of a SimpleReact dataflow](https://cloud.githubusercontent.com/assets/9964792/6219471/d4a97de6-b621-11e4-87dd-318f7f63f655.png)
