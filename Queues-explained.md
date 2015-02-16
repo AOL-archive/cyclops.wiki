@@ -42,3 +42,24 @@ Or build an infinite lazy Stream
 
 This will move Stream management unto a single thread (not the current thread) - via .run(Executors.newSingleThreadExecutor()), while SimpleReact will react to the Stream in a multithreaded fashion o with SimpleReact's ExecutorService (by default configured to have parallelism equal to the number of cores).
 
+# Using a Queue to apply back pressure
+  
+If a bounded Queue is full it will block until data is extracted by a consumer
+  
+    AtomicInteger found = new AtomicInteger(0);
+    Queue<Integer> q = new Queue<>(new LinkedBlockingQueue<>(2));
+
+    new SimpleReact().react(() -> 1, ()->2,()->3,()->4)
+                     .then( (it) -> { q.offer(it); return found.incrementAndGet();});
+
+     sleep(10);
+     assertThat(found.get(), is(2));
+
+Removing two items from the Queue will allow SimpleReact to fill it back up again.
+
+     q.stream().limit(2).collect(Collectors.toList());
+     sleep(2);
+     assertThat(found, is(4));
+
+# Multiple Streams reading from a Thread
+
