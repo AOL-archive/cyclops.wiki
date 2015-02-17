@@ -17,7 +17,9 @@ e.g.
 		.peek(it -> System.out.println(it))
 		.then(it -> sleep(it)).run();
 
-Will run infinitely. With 4 threads :
+Will run infinitely, without running out of memory. 
+
+With 4 threads the changes in utilisation look like this:
 
 * 4 number generating processes
 * 4 waiting heavy processing processes
