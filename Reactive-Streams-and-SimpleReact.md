@@ -1,4 +1,4 @@
-#Reactive Streams and SimpleReact
+#SimpleReact and Reactive Streams
 
 SimpleReact's focus is on providing simple concurrency based on the Java 8 Streams and the CompletableFuture API's. As such there are no plans to implement the Reactive Streams spec in SimpleReact. 
 
