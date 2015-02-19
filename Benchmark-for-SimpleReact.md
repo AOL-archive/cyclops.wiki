@@ -16,3 +16,9 @@ Did a simple benchmark for SimpleReact.
 * Java(TM) SE Runtime Environment (build 1.8.0_05-b13)
 * Java HotSpot(TM) 64-Bit Server VM (build 25.5-b02, mixed mode)
 
+### JVM settings
+* -Xms4g
+* -Xmx4g
+* -XX:MaxMetaspaceSize=256M
+* -server
+* Default Parallet GC is used
