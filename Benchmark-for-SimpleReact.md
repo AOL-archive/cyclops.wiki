@@ -36,9 +36,7 @@ Did a simple benchmark for SimpleReact.
 * 4 threads 
 * 8 max active stream 
 * 4 min active streams 
-* Records 20
-* Sample Rate 1000
-* Benchmark 4
+* Chain length 20
 
 ### Benchmark results:
 #### Around 13 million functions applied per second
