@@ -17,7 +17,7 @@ Starting with a collection of words we will count the letters of each 'uncorrupt
 
 ### Now let's convert each word left in the flow into it's size.
 
-The the then method (inspired by the promises spec then method) behaves a bit like the map method in the JDK Streams api. Converting an input into an output. For those familar with the Javascript promises spec - we've broken out then into multiple parts - failure handling is managed by the onFail and capture methods.
+The then method (inspired by the promises spec then method) behaves a bit like the map method in the JDK Streams api. Converting an input into an output. For those familar with the Javascript promises spec - we've broken out then into multiple parts - failure handling is managed by the onFail and capture methods.
 
     new SimpleReact().reactToCollection(list)
         .filter(it -> !it.startsWith("$"))
