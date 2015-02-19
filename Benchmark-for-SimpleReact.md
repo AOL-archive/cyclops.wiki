@@ -22,3 +22,7 @@ Did a simple benchmark for SimpleReact.
 * -XX:MaxMetaspaceSize=256M
 * -server
 * Default Parallel GC is used
+
+### Program settings:
+4 8 4
+### Benchmark results:
