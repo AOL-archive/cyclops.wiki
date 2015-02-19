@@ -22,6 +22,15 @@ Did a simple benchmark for SimpleReact.
 * -XX:MaxMetaspaceSize=256M
 * -server
 * Default Parallel GC is used
+* MinHeapFreeRatio         = 40
+* MaxHeapFreeRatio         = 70
+* MaxHeapSize              = 4294967296 (4096.0MB)
+* NewSize                  = 1431306240 (1365.0MB)
+* MaxNewSize               = 1431306240 (1365.0MB)
+* OldSize                  = 2863661056 (2731.0MB)
+* NewRatio                 = 2
+* SurvivorRatio            = 8
+
 
 ### Program settings:
 4 threads 8 max active stream 4 min active streams 
