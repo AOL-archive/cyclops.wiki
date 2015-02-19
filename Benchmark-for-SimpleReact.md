@@ -29,6 +29,7 @@ Records 20
 Sample Rate 1000
 Benchmark 4
 ### Benchmark results:
+#### Around 13 million events per second
 Sample output from the benchmark program:
 * 10895580
 * 13812420
