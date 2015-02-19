@@ -21,4 +21,4 @@ Did a simple benchmark for SimpleReact.
 * -Xmx4g
 * -XX:MaxMetaspaceSize=256M
 * -server
-* Default Parallet GC is used
+* Default Parallel GC is used
