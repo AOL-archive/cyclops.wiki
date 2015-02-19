@@ -12,7 +12,7 @@ Did a simple benchmark for SimpleReact.
 * L3 Cache:	6 MB
 * Memory:	8 GB
 
-### Java Version: 
+### Java version: 
 * Java(TM) SE Runtime Environment (build 1.8.0_05-b13)
 * Java HotSpot(TM) 64-Bit Server VM (build 25.5-b02, mixed mode)
 
