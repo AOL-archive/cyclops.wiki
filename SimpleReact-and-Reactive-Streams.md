@@ -17,7 +17,7 @@ e.g.
 		.peek(it -> System.out.println(it))
 		.then(it -> sleep(it)).run();
 
-This will run infinitely, without running out of memory. 
+This will run infinitely, without running out of memory. The main challenge for SimpleReact is to prevent more internal chains of CompletableFutures being created than is healthy for the JVM it is operating on. SimpleReact does this via the LimitingMonitor Wait Strategy that keeps the number of active chains of CompletableFuture within a configurable range [Fine Tuning SimpleReact](https://github.com/aol/simple-react/wiki/Fine-tuning-SimpleReact).
 
 With 4 threads the changes in utilisation look like this:
 
@@ -68,6 +68,9 @@ Where a separate producing Stream populates an external data structure, that is 
 
 Java 8 provides a rich Streaming API, which already has many community enhancements such as [jOOλ](https://github.com/jOOQ/jOOL) and [LazySeq](https://github.com/nurkiewicz/LazySeq) with it's own in-built parallel facility that SimpleReact can integrate with.
 
+## Joining Streams
+
+Since v0.2 SimpleReact has had Stream plumbing infrastructure such as Queues, Topics and Signals that can be used to apply backpressure to fast producing streams. Since v0.3 SimpleReact implements the jOOλ Seq interface, that provides Stream merging methods such as Zip. SimpleReact can use it's own Queue implementation to apply backpressure to the fast producing Stream in a Zip (or similar Stream joining) operation.
 
 ## Similarities with Reactive Streams
 
