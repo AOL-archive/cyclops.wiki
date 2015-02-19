@@ -39,6 +39,7 @@ Did a simple benchmark for SimpleReact.
 * Records 20
 * Sample Rate 1000
 * Benchmark 4
+
 ### Benchmark results:
 #### Around 13 million functions applied per second
 Sample output from the benchmark program:
