@@ -40,35 +40,21 @@ This choice will result in very different implementations under the hood from Si
 **SimpleReact**
  
      int count =0;
-     List<String> titles = new SimpleReact().reactToCollection(query("Hello, world!").get())
-				.<String>then(url -> getTitle(url))
-				.filter(Objects::nonNull)
-				.filter(title -> { synchronized(this){ return count++<5;} })
-				.peek(title -> saveTitle(title) )
-				.peek(System.out::println)
+     List<String> titles = new SimpleReact().fromStream(Stream.of(query("Hello, world!")))
+								.flatMap(Collection::stream)
+								.<String>then(url -> getTitle(url))
+								.filter(Objects::nonNull)
+								.filter(Predicates.take(5))
+								.peek(title -> saveTitle(title) )
+								.peek(System.out::println)
+								
+The functionally equivalent code in SimpleReact behaves very differently in terms of concurrency. First all of the URLs are processed concurrently once they are extracted asynchronously from the CompletableFuture. 
 
-The functionally equivalent code in SimpleReact behaves very differently in terms of concurrency. First all of the URLs are processed concurrently once they are extracted from the CompletableFuture (which itself can run concurrently). e.g. With a List of 10 urls, 10 concurrent calls to get title can be made, and as result comes in - it will be filtered out if it is non-null.
-
-The more simple/basic/focused/primitive (delete according to tastes) SimpleReact api doesn't provide a built-in 'take' implementation. Take is a subset of filter, and so can be implemented as a java.util.Predicate. Making this a resuable class is trivial and code you can reuse is included below (will also be in the next release!). In the example above we've used a lambda expression with a synchronized block to ensure an atomic increment and check operation of the current number of extracted titles.
+The core SimpleReact api doesn't provide a built-in 'take' implementation (although it does via Stream and Seq). Take is a subset of filter, and so can be implemented as a java.util.Predicate. Examples, of filtering Predicates - including this one are available in the Predicates class in SimpleReact. In the example above we've used a lambda expression with a synchronized block to ensure an atomic increment and check operation of the current number of extracted titles.
 
 As an aside you can target a different taskExecutor for each stage in the flow in SimpleReact.
 
-### Fixing a limitation in the SimpleReact approach
 
-Something to note in terms of concurrent behaviour is that the call to CompletableFuture.get() in SimpleReact will block the current thread. If that is a problem it is straightforward to move the reactive flow of the current thread. E.g. 
-
-    Supplier flow = () ->  new SimpleReact().reactToCollection(query("Hello, world!").get())
-				.<String>then(url -> getTitle(url))
-				.filter(Objects::nonNull)
-				.filter(new Take(5))
-				.peek(title -> saveTitle(title) )
-				.peek(System.out::println);
-     
-      new SimpleReact().react(flow);
-
-
-It's a little bit more code, but is entirely non-blocking for the current thread.
- 
 ## Converting filter to take
 
 If we define a Take class (which should be included in the next SimpleReact minor release) :
