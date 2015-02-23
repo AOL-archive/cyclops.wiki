@@ -55,15 +55,25 @@ All of the jOOλ Seq methods.
 
 To split an EagerFutureStream
      
-     EagerFutureStream<Integer> stream = EagerFutureStream.of(1,2,3,4).map(it->it*1000000);
-     List<String> toStrings = stream.map(it-> it+"!").block();
-     List<Date> toDates = stream.map(Date::new).block();
+     EagerFutureStream<Integer> stream = EagerFutureStream.of(1,2,3,4)
+                                                .map(it->it*1000000);
+     List<String> toStrings = stream.map(it-> it+"!")
+                                    .block();
+     List<Date> toDates = stream.map(Date::new)
+                                .block();
 
 Another example
 
-      EagerFutureStream<Data> dataStream = eagerReact.fromStreamNoCompletableFutures(data.stream()).map(it -> cleanUserData(it));
-      dataStream.retry(data -> confirmSaved(data)).onFail(e-> writeToFailover(e.getValue())) ; // <-- ensure data saved on separate thread
-      List<SavedData> response = dataStream.map(data -> confirmSaved(data)).block(); //<-- responsive save attempt
+      EagerFutureStream<Data> dataStream = eagerReact.fromStreamNoCompletableFutures(
+                                                data.stream())
+                                                .map(it -> cleanUserData(it));
+
+      dataStream.retry(data -> confirmSaved(data))
+                               .onFail(e-> writeToFailover(e.getValue())) ; 
+                               // <-- ensure data saved on separate thread
+
+      List<SavedData> response = dataStream.map(data -> confirmSaved(data))
+                                .block(); //<-- responsive save attempt
 
 ###Asynchronous core and Synchronous support operations
 
