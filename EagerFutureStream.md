@@ -21,7 +21,7 @@ Calling collect on the above Streams would result in a Collection containing 1,2
 The operation between these two Streams is also different. The JDK parallel Stream operates by generating [substreams that are processed in parallel](http://docs.oracle.com/javase/tutorial/collections/streams/parallelism.html)
 > When a stream executes in parallel, the Java runtime partitions the stream into multiple substreams. Aggregate operations iterate over and process these substreams in parallel and then combine the results.
 
-EagerFutureStream operates by executing each individual operation independently and responding to asynchronously to a call back when it completes. This allows us to capture and respond to the state of each task when it completes. When can catch and recover from errors, for example. We can retry, if the call fails. Or we could also change the concurrency rules for each stage in the EagerFutureStream.
+EagerFutureStream operates by executing each individual operation independently and responding to asynchronously to a call back when it completes. This allows us to capture and respond to the state of each task when it completes. When can catch and recover from errors, for example. We can retry, if the call fails.  We could also change the concurrency rules for each stage in the EagerFutureStream. We can also send in multiple map requests to the same stage, forking the Stream in multiple directions.
 
 ##All of the Stream methods are available
 
