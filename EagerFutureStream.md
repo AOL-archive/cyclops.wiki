@@ -11,7 +11,11 @@ An EagerFutureStream starts processing as soon as it is created, and there are a
 
 ##Asynchronous sequential operation
 
+    Stream.of(1,2,3,4).collect(Collectors.toList())
+    EagerFutureStream.of(1,2,3,4).collect(Collectors.toList())
+
 Calling collect on the above Streams would result in a Collection containing 1,2,3,4. But the process by which that result was arrived at, would be very different. The EagerFutureStream would execute sequentially, but on a separate thread (free-thread concurrency). The standard Stream would operate on the current thread.
+
 
 
 ##Parallel operation
