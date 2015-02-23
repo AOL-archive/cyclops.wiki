@@ -53,3 +53,25 @@ All of the jOOλ Seq methods.
 All ships leave port on Stream creation! Operations act on the results at completion time.
 
 ![eagerfuturestream limit](https://cloud.githubusercontent.com/assets/9964792/6320759/570d6368-bade-11e4-8685-cf73af4d54f7.png)
+
+**limit** - limits results of computation, not starts.
+
+![eagerfuturestream skip](https://cloud.githubusercontent.com/assets/9964792/6329112/70f48c02-bb65-11e4-908b-bab3003c6dfe.png)
+
+**skip** - skips results, not start.
+
+![stream retry](https://cloud.githubusercontent.com/assets/9964792/6320754/4ea4061e-bade-11e4-8692-481e0dc0e3f9.png)
+
+**retry** allows stages in a stream to be replayed for individual tasks.
+
+![stream onFail](https://cloud.githubusercontent.com/assets/9964792/6320747/34c8d666-bade-11e4-817d-2d4c5c3fa6e7.png)
+
+**onFail** allows default values, or alternative computations to be used on failure.
+
+![eagerfuturestream capture](https://cloud.githubusercontent.com/assets/9964792/6329474/8ee5cdea-bb68-11e4-96c3-d8335879408e.png)
+
+**capture** allows logging and similar failure capture to occur.
+
+![stream allOf](https://cloud.githubusercontent.com/assets/9964792/6320739/0a98c8ba-bade-11e4-9097-0b3209a5aba1.png)
+
+**allOf** allows result collection to occur asynchronously, leaving the calling thread unblocked.
