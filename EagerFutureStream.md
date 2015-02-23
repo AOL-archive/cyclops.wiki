@@ -13,6 +13,7 @@ An EagerFutureStream starts processing as soon as it is created, and there are a
 
 Calling collect on the above Streams would result in a Collection containing 1,2,3,4. But the process by which that result was arrived at, would be very different. The EagerFutureStream would execute sequentially, but on a separate thread (free-thread concurrency). The standard Stream would operate on the current thread.
 
+
 ##Parallel operation
 
     Stream.of(1,2,3,4).parallel().map(it->it+1)
@@ -47,6 +48,10 @@ All of the jOOλ Seq methods.
                                                          .reduce(new Aggregate(), (acc,next) -> 
                                                                  acc.appendData(next))    
                       ).consume(aggregateData -> addToQueue(aggregateData))
+
+###Asynchronous core and Synchronous support operations
+
+Some methods in EagerFutureStream operate both synchronously and asynchronously. For example *merge*, synchronously merges two streams. But.. it operates synchronously on an immediately available Stream of CompletableFutures. The results of those futures, the actual results of the merge, are populated asynchronously.
 
 ## Visualising EagerFutureStream Operations
 
