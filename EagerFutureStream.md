@@ -69,7 +69,8 @@ Another example
                                                 .map(it -> cleanUserData(it));
 
       dataStream.retry(data -> confirmSaved(data))
-                               .onFail(e-> writeToFailover(e.getValue())) ; 
+                               .onFail(e-> writeToFailover(e.getValue()))
+                               .capture(e -> logFailure(e.getValue()) ; 
                                // <-- ensure data saved on separate thread
 
       List<SavedData> response = dataStream.map(data -> confirmSaved(data))
