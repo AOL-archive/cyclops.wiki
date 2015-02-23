@@ -1,3 +1,9 @@
+#SimpleReact Provides 3 Streams
+
+EagerFutureStream and LazyFutureStream get all the functionality in this page.
+
+SimpleReactStream is a simpler, more focused API with only the SimpleReact Core API features.
+
 # SimpleReact Core API
 The core SimpleReact API remains very simple. Although it has expanded slightly since the initial release it is today :-
 
