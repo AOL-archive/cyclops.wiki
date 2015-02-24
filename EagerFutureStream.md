@@ -31,6 +31,7 @@ EagerFutureStream operates by executing each individual operation independently 
 ##All of the Stream methods are available
 
 e.g.
+
      EagerFutureStream.of(1,2,3,4)
                       .filter(it -> it<3)
                       .map(num -> num*100)
