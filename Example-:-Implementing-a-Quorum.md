@@ -14,7 +14,7 @@ long elapsedNanos;  (elapsed time in nanos - also available in millis)
 
 In the example below we slow the execution of each dataflow down by a different amount. The last result will take over 300 ms to complete, but we set an SLA of 200ms and will short circuit the process once the first two results are in.
 
-       count =0;
+     
        List<Integer> result = new SimpleReact()
 					.<Integer> react(() -> 1, () -> 2, () -> 3)
 					.then(it -> it * 100)
@@ -22,8 +22,15 @@ In the example below we slow the execution of each dataflow down by a different 
 						sleep(it);
 						return it;
 	
-					}).capture(e -> count++)
+					})
 					.block(status -> status.getAllCompleted() >1 && status.getElapsedMillis()>200);
 	
 			assertThat(result.size(), is(2));
-			assertThat(count, is(0));
+			
+
+Similar implementation using LazyFutureStream
+
+    LazyFutureStream.parallel(1,2,3)
+                .map(it -> it * 100)
+                .consume(it -> sleep(it))
+                .block(status -> status.getAllCompleted() >1 && status.getElapsedMillis()>200);
