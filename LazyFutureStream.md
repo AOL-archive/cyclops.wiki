@@ -49,6 +49,7 @@ But where users only want to process some portion of the LazyFutureStream, by ap
 ##All of the Stream methods are available
 
 e.g.
+
        LazyFutureStream.of(1,2,3,4)
                       .filter(it -> it<3)
                       .map(num -> num*100)
