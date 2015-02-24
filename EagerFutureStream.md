@@ -76,9 +76,11 @@ Another example
       List<SavedData> response = dataStream.map(data -> confirmSaved(data))
                                 .block(); //<-- responsive save attempt
 
-###Asynchronous core and Synchronous support operations
+###Asynchronous core operations and Synchronous support operations
 
-Some methods in EagerFutureStream operate both synchronously and asynchronously. For example *merge*, synchronously merges two streams. But.. it operates synchronously on an immediately available Stream of CompletableFutures. The results of those futures, the actual results of the merge, are populated asynchronously.
+Some methods in EagerFutureStream operate both synchronously and asynchronously. For example *merge* synchronously merges two streams. But.. it operates synchronously on an immediately available Stream of CompletableFutures. The results of those futures, the actual results of the merge, are populated asynchronously.
+
+Operations will operate as asynchronously as possible with EagerFutureStreams. For example reduce operations will start processing as soon as the first future results start flowing in to that phase, but meanwhile Futures from much earlier phases may still be waiting to be populated while processing or I/O operations continue on a separate thread.
 
 ## Visualising EagerFutureStream Operations
 
