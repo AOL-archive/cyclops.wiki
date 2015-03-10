@@ -16,12 +16,33 @@ limitFutures
 
 skipFutures
 
-sliceFutures
+![eagerfuturestream - skipfutures](https://cloud.githubusercontent.com/assets/9964792/6587163/a66f7d6e-c778-11e4-9e90-1cc282d517c2.png)
+
 
 zipFutures
 
+![eagerfuturestream zipfutures](https://cloud.githubusercontent.com/assets/9964792/6587193/24de2268-c779-11e4-95e6-bec4164f9232.png)
+
+
 zipFuturesWithIndex
+
+![eagerfuturestream zipfutureswithindex](https://cloud.githubusercontent.com/assets/9964792/6587223/7ead9922-c779-11e4-80c8-dc9f9d7a763e.png)
+
 
 duplicateFutures
 
+![eagerfuturestream duplicatefutures](https://cloud.githubusercontent.com/assets/9964792/6587269/093f4ef0-c77a-11e4-968a-5d98a8b5b250.png)
+
+
 splitAtFutures
+
+![eagerfuturestream splitatfutures](https://cloud.githubusercontent.com/assets/9964792/6587316/9befc7c0-c77a-11e4-9721-84b56a3f4433.png)
+
+
+sliceFutures
+
+![eagerfuturestream slicefutures](https://cloud.githubusercontent.com/assets/9964792/6587061/50482ef0-c777-11e4-8c6b-99c311512b29.png)
+
+compared with standard slice 
+
+![eagerfuturestream slice](https://cloud.githubusercontent.com/assets/9964792/6587113/0cd58860-c778-11e4-86b5-4cc05104074f.png)
