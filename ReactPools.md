@@ -33,11 +33,15 @@ Clients will share instances already created within the pool where available, bu
 
 simple-react provides a range of both Parallel and Sequential React Pools pre-configured.
 
+###### Parallel 
+
 * ParallelElasticPools.simpleReact : SimpleReact pool with each REACTOR having parallelism equal to number of processors
 
 * ParallelElasticPools.eagerReact : EagerReact pool with each REACTOR having parallelism equal to number of processors
 
 * ParallelElasticPools.lazyReact : LazyReact pool with each REACTOR having parallelism equal to number of processors
+
+###### Sequential (free thread)
 
 * SequentialElasticPools.simpleReact : SimpleReact pool with each REACTOR having parallelism of 1
 
