@@ -5,9 +5,15 @@ shard allows a Stream to be partitioned by a function into multiple Streams.
 ![eagerfuturestream shard](https://cloud.githubusercontent.com/assets/9964792/6780796/374b1e1a-d160-11e4-922a-eaad1c09b56a.png)
 
 ### skipUntil
+
+skipUntil drops all elements from the current stream until the Stream provided as a parameter starts emitting data.
+
 ![eagerfuturestream skipuntil](https://cloud.githubusercontent.com/assets/9964792/6780814/47a30b6a-d160-11e4-8939-d5a9092827a9.png)
 
 ### takeUntil
+
+takeUntil ensures the current Stream emits data until the the supplied Stream starts emitting data (then the current Stream will be closed).
+
 ![eagerfuturestream takeuntil](https://cloud.githubusercontent.com/assets/9964792/6780820/5436a7f6-d160-11e4-9fb9-21e5b99a2e75.png)
 ## Zip operators
 
