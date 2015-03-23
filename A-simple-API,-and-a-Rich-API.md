@@ -1,4 +1,4 @@
-#SimpleReact Provides 3 Streams
+# SimpleReact Provides 3 Streams
 
 EagerFutureStream and LazyFutureStream get all the functionality in this page.
 
@@ -9,11 +9,13 @@ The core SimpleReact API remains very simple. Although it has expanded slightly 
 
 * with
 * then
+* doOnEach
 * retry
 * onFail
 * capture
 * block
 * allOf
+* anyOf
 * run
 * toQueue
 * flatMap
@@ -191,3 +193,46 @@ And we have also implemented Seq, which adds the following functions
 * unordered()
 * spliterator()
 * forEach(Consumer<? super T>)
+
+Additional operators
+zipping operators
+
+* combineLatest
+* withLatest
+
+sharding operators : 
+* shard (map, fn)
+
+Control operators - 
+
+* debounce
+* onePer 
+* xPer  
+* control (fn)
+* skipUntil (stream)
+* takeUntil (stream)
+* jitter
+* fixedDelay
+
+Batching operators
+* batchBySize
+* batchByTime
+* batch (fn)
+
+Chunking operators
+
+* chunkSinceLastRead
+* chunkSinceLastReadIterator
+
+Futures operators
+
+* limitFutures
+* skipFutures
+* sliceFutures
+* duplicateFutures
+* partitionFutures
+* splitAtFutures
+* zipFutures
+* zipFuturesWithIndex
+
+* firstOf 
