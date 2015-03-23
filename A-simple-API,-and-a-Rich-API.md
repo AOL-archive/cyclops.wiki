@@ -194,7 +194,11 @@ And we have also implemented Seq, which adds the following functions
 * spliterator()
 * forEach(Consumer<? super T>)
 
-Additional operators
+# Additional operators (RxJava inspired)
+
+***
+
+
 zipping operators
 
 * combineLatest
