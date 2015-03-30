@@ -1,3 +1,5 @@
+**Very early conversion take**. This was written against a very early version of simple-react. simple-react and RxJava take opposite approaches to Streaming data. RxJava pushes data through a Stream of Observables to a Subscriber, where as [simple-react uses a mixed pull/ push model](https://medium.com/@johnmcclean/reactive-programming-with-java-8-and-simple-react-pull-push-model-70751d63628f). For simple-react Streams a pull always starts the chain and the work. Data can be pushed into Streams via async datastructures (see [PushableStreamBuilder](https://github.com/aol/simple-react/wiki/PushableStreamBuilder)). 
+
 Dan Lew has an excellent blog post on Grokking RxJava. I thought it might be instructive to convert some of the examples into SimpleReact, and highlight what the differences are - as SimpleReact and RxJava take a fundamentally different approach to concurrency.
 
 # Example 1 : Reacting to a collection of URLs
