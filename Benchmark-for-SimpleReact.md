@@ -4,13 +4,16 @@ These benchmarks, on a Mac Book pro shows raw performance / overhead of Completa
 
 ### Test time taken for 1,000,000 map (sync) operations
 
-average response time 77381074.2 nanos.
-Equivalent to 775,383,394 (775.4 million) operations per second (if no garbage collector overhead). Short burst performance capacity.
+* average response time 77381074.2 nanos.
+* Equivalent to 775,383,394 (775.4 million) operations per second (if no garbage collector overhead). 
+* Short burst performance capacity.
 
 ### Test time taken for 1,000,000 map (async) operations
 
-average response time 933740055.3 nanos.
-Equivalent to 64,257,712 (64 million) operations per second (if no garbage collector overhead). Short burst performance capacity. This is an order of magnitude than synchronous chaining on the same the executing thread.
+* average response time 933740055.3 nanos.
+* Equivalent to 64,257,712 (64 million) operations per second (if no garbage collector overhead). 
+* Short burst performance capacity. 
+* This is an order of magnitude than synchronous chaining on the same the executing thread.
 
 ## Infinite streams count throughput (sync)
 
