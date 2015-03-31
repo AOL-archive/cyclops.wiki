@@ -129,6 +129,10 @@ Users can switch between sync (next task executed on completing thread) / async 
 * 4 min active streams 
 * Chain length 20
 
+## Infinite streams count throughput (async)
+
+Each function past to / through a ForkJoinPool
+
 ### Benchmark results:
 #### Around 13 million functions applied per second
 Sample output from the benchmark program:
