@@ -1,3 +1,77 @@
+###  Benchmark using sync operators in simple-react v0.84
+
+This benchmark, on a Mac Book pro shows raw performance / overhead of CompletableFuture task submission, Stream creation, without the overhead of threading - see async benchmark below for impact of thread management). Users can switch between sync (next task executed on completing thread) / async (next task resubmitted to task executor) execution by sync() and async() operators.
+
+* Max functions applied per second :+1: 431,202,700 (431.2 million)
+* Min functions applied per second :+1: 79,631,350  (79.6 million)
+* Avg functions applied per second :+1: 137,353,809 (137.4  million)
+
+
+160895200
+244944375
+334322750
+80170700
+162339000
+245307100
+84680425
+169427075
+79695000
+154736850
+79791125
+82663775
+163609525
+80296600
+163676850
+84358300
+169515900
+80967200
+85906750
+85197300
+165717375
+85997500
+90071850
+80427025
+86157625
+170040450
+260851800
+343009875
+431202700
+82807475
+161687600
+248474200
+86414850
+88685675
+82317825
+168694075
+85677450
+170073975
+86073150
+82681775
+79631350
+84501625
+82729400
+84151325
+81771325
+89549925
+180017250
+84175975
+84288225
+82398300
+169320750
+83124350
+164761425
+87031775
+175024075
+260632975
+86038800
+85143075
+83612325
+168765975
+85529600
+167350225
+254173875
+
+
 ### Machine used to run the benchmark:
 
 * Model Name:	MacBook Pro
