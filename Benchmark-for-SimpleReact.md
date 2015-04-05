@@ -2,16 +2,55 @@
 
 These benchmarks, on a Mac Book pro shows raw performance / overhead of CompletableFuture task management & Stream creation, without the overhead of resubmitting tasks to the ExecutorService.  
 
-### Test time taken for 1,000,000 map (sync) operations
+* Model Name:	MacBook Pro
+* Processor Name:	Intel Core i7
+* Processor Speed:	2.5 GHz
+* Number of Processors:	1
+* Total Number of Cores (physical) :	4
+* Memory:	16 GB
 
-* average response time 77381074.2 nanos.
-* Equivalent to 775,383,394 (775.4 million) operations per second (if no garbage collector overhead). 
+Throughput can be higher or lower depending on whether calls are all made asynchronously or synchronously on the same thread and how the work load is constructed. The number of operations were scaled upwards by increasing the number of chains and by increasing the amount of data flowing through to completion.
+
+### Test time taken for 480,000,000 map (sync) + 8 million supply operations
+
+[8 Sequential LazyFuture Streams with 60 chained CompletableFutures and 1 million records each operating concurrently].
+
+* average response time 1453332575 nanos (1.45 secs or 0.68 per second).
+* Equivalent to 335,779,991 (335.8 million) operations per second (if no garbage collector overhead). 
 * Short burst performance capacity.
 
-### Test time taken for 1,000,000 map (async) operations
+### Test time taken for 480,000,000 map (async) + 8 million supply operations
+
+* average response time 15010002962 nanos (15 secs or 0.067 per second).
+* Equivalent to 32,511,652 (32.5 million) operations per second (if no garbage collector overhead). 
+* Short burst performance capacity.
+* An order of magnitude slower than the sync performance at the same volume
+
+### Test time taken for 100,000,000 map (sync) + 10 million supply operations
+
+* average response time 417446427 nanos (0.417446427 secs or 2.4 per second).
+* Equivalent to 263,506,866 (263.5 million) operations per second (if no garbage collector overhead). 
+* Short burst performance capacity.
+
+### Test time taken for 100,000,000 map (async) + 10 million supply operations
+
+* average response time 46841291754 nanos (4.68 secs or 0.21 per second).
+* Equivalent to 23,483,553 (23.5 million) operations per second (if no garbage collector overhead). 
+* Short burst performance capacity.
+* An order of magnitude slower than the sync performance at the same volume
+
+### Test time taken for 10,000,000 map (sync) + 1 million supply operations
+
+* average response time 77381074.2 nanos (0.0773810742 secs or 12.9 per second).
+* Equivalent to 142,153,622 (142 million) operations per second (if no garbage collector overhead). 
+* Short burst performance capacity.
+
+
+
+### Test time taken for 10,000,000 map (async) + 1 million supply  operations
 
 * average response time 933740055.3 nanos.
-* Equivalent to 64,257,712 (64 million) operations per second (if no garbage collector overhead). 
+* Equivalent to 11,780,580 (11.78 million) operations per second (if no garbage collector overhead). 
 * Short burst performance capacity. 
 * This is an order of magnitude than synchronous chaining on the same the executing thread.
 
