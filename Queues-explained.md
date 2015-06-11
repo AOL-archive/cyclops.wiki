@@ -1,6 +1,6 @@
 SimpleReact Queues are a way of joining two or more JDK 8 Streams. Producing Streams add to the Queue, and Consuming Streams remove data from the Queue. Consuming Streams will block if there is no data.
 
-SimpleReact Queues can be backed by any BlockingQueue implementation. With unbounded BlockingQueues Producers can limitlessly (until OutOfMemory) add to a Queue. With bounded Blocking Queues Producers will be blocked (using queue.offer() ) until Consumers can remove data.
+SimpleReact Queues can be backed by any BlockingQueue implementation (and we also supply a wrapped Non-Blocking Queue via QueueFactories - but special care needs to be taken using this). With unbounded BlockingQueues Producers can limitlessly (until OutOfMemory) add to a Queue. With bounded Blocking Queues Producers will be blocked (using queue.offer() ) until Consumers can remove data.
 
 # Simple example :
  
