@@ -62,7 +62,7 @@ With 4 threads the changes in utilisation look like this:
 
 And so on, in a cycle.
 
-Where a separate producing Stream populates an external data structure, that is read by a consuming Stream, it is possible that producers outperforming consumers could generate very large amounts of data. In SimpleReact this can be mediated by a SimpleReact Queue, Topic or Signal backed by a Java BlockingQueue implementation.
+Where a separate producing Stream populates an external data structure, that is read by a consuming Stream, it is possible that producers outperforming consumers could generate very large amounts of data. In SimpleReact this can be mediated by a SimpleReact Queue, Topic or Signal backed by a Java BlockingQueue implementation (LazyFutureStream uses a non-blocking queue).
 
 ## Java 8 Streams
 
