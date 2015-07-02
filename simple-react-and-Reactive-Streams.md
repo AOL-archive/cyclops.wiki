@@ -1,4 +1,6 @@
-#SimpleReact and Reactive Streams
+#simple-react and Reactive Streams
+
+As of v0.97 simple-react now implements the Reactive Stream spec providing both a Publisher and Subscriber, thus aiding interoperability with other Reactive Stream implementations.
 
 SimpleReact's focus is on providing simple concurrency based on the Java 8 Streams and the CompletableFuture API's. As such there are no plans to implement the Reactive Streams spec in SimpleReact. 
 
