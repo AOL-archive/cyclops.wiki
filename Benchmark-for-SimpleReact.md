@@ -1,6 +1,6 @@
 ##  Benchmark using sync operators in simple-react v0.84
 
-These benchmarks, on a Mac Book pro shows raw performance / overhead of CompletableFuture task management & Stream creation, without the overhead of resubmitting tasks to the ExecutorService.  
+These benchmarks, on a Mac Book pro shows raw performance / overhead of CompletableFuture task management & Stream creation, without (sync tests) and with (async tests) the overhead of resubmitting tasks to the ExecutorService.  
 
 * Model Name:	MacBook Pro
 * Processor Name:	Intel Core i7
