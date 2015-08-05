@@ -1,4 +1,6 @@
-Some info on how to configure simple-react LazyFutureStream to use an Agron wait-free queue with mechanical sympathy.
+Info on how to configure simple-react LazyFutureStream to use an Agron wait-free queue with mechanical sympathy.
+
+NB : LazyFutureStream makes use of Queues internally for some operations, this article details how & why to configure internal Queues for LazyFutureStream. Advice on bound sizes would not apply to external Queues you may wish to set up (even if LazyFutureStreams read from the those Queues). For external Queues your own business rules will determine max bounds.
 
 ## Performance enhancements
 
