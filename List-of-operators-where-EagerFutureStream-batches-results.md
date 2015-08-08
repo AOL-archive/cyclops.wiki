@@ -10,12 +10,13 @@ Alternatively you can convert into a LazyFutureStream for the duration of the op
                        .convertToEagerStream()  //batching occurs here
                        . continue processing
 
-* limit
-* skip
-* concat
-* slice
-* zip
-* zipWithIndex
+* limit : see limitFutures
+* skip : see skipFutures
+* concat 
+* slice : see sliceFutures
+* zip : see zipFutures
+* zipWithIndex : see zipFuturesWithIndex
+* duplicate : see duplicateFutures
 * scanLeft
 * scanRight
 * reverse
@@ -26,7 +27,7 @@ Alternatively you can convert into a LazyFutureStream for the duration of the op
 * intersperse
 * distinct
 * partition
-* splitAt
+* splitAt : see splitAtFutures
 * combineLatest
 * withLatest
 * batchXXX
