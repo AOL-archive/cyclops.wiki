@@ -12,14 +12,13 @@ Alternatively you can convert into a LazyFutureStream for the duration of the op
 
 * limit : see limitFutures
 * skip : see skipFutures
-* concat 
 * slice : see sliceFutures
 * zip : see zipFutures
 * zipWithIndex : see zipFuturesWithIndex
 * duplicate : see duplicateFutures
 * scanLeft
 * scanRight
-* reverse
+* reverse : coming soon reverseFutures
 * shuffle
 * skipWhile
 * skipUntil
@@ -30,5 +29,5 @@ Alternatively you can convert into a LazyFutureStream for the duration of the op
 * splitAt : see splitAtFutures
 * combineLatest
 * withLatest
-* batchXXX
+* batchXXX / jitter/ fixedDelay / onePer /xPer : coming soon - batchXXXX won't rely on batching EFS results (more efficient)
 * shard
