@@ -11,7 +11,7 @@ An EagerFutureStream starts processing as soon as it is created, and there are a
 
 ##Asynchronous sequential operation
 
-    Stream.of(1,2,3,4)..map(it->it+1)
+    Stream.of(1,2,3,4).map(it->it+1)
     EagerFutureStream.of(1,2,3,4).map(it->it+1)
 
 Calling collect on the above Streams would result in a Collection containing 2,3,4,5. But the process by which that result was arrived at, would be very different. The EagerFutureStream would execute the non-terminal steps sequentially, but *on a separate thread* (free-thread concurrency). The standard Stream would operate on the current thread. Collect is a JDK 8 Stream method that blocks the current thread. EagerFutureStream can collect on a separate thread using allOf.
