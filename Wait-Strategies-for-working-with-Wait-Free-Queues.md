@@ -1,4 +1,4 @@
-# Wait strategies for working with wait-free queues
+Wait Strategies can be plugged into async.Queues for working with non-blocking / wait free queues. Separate (or identical implementations) can be plugged in to handle production and consumption in the same Queue.
 
 Available wait strategies are
 
