@@ -240,3 +240,160 @@ Futures operators
 * zipFuturesWithIndex
 
 * firstOf 
+
+**batchBySizeAndTime** : batches results until a time or size limit is reached
+
+e.g. batch in 10's or whatever has returned within 5 seconds
+```java
+               lazyReact.from(urls)
+                        .map(this::load)
+                        .batchBySizeAndTime(10,5,TimeUnit.SECONDS)
+                        .toList();
+```
+**switchOnNextValue** : creates a new stream that takes the lasted value from a number of streams
+```java        
+        	LazyFutureStream<Integer> fast =  ... //  [1,2,3,4,5,6,7..]
+        	LazyFutureStream<Integer> slow =  ... //  [100,200,300,400,500,600..]
+	  
+        	LazyFutureStream<Integer> merged = fast.switchOnNextValue(Stream.of(slow));  
+        	//[1,2,3,4,5,6,7,8,100,9,10,11,12,13,14,15,16,200..] 
+
+```
+**copy** :  copies a Stream the specified number of times
+```java
+            LazyFutureStream.of(1,2,3,4,5,6)
+				.map(i->i+2)
+				.copy(5)
+				.forEach(s -> System.out.println(s.toList()));
+```
+**toLazyCollection** : creates a Collection placeholder but doesn't block. EagerFutureStreams and SimpleReactStreams can populate the Collection asynchronously immediately and LazyFutureStreams won't populate it until a method is invoked
+```java
+             Collection<Integer> col = LazyFutureStream.of(1,2,3,4,5,6)
+				.map(i->i+2)
+				.toLazyCollection();
+```
+**toConcurrentLazyCollection** : creates a lazy collection that can be shared across threads
+```java
+           Collection<Integer> col = LazyFutureStream.of(1,2,3,4,5,6)
+				.map(i->i+2)
+				.toConcurrentLazyCollection(); 
+```
+**firstValue** : return the first value in a stream, must be present - no optional
+```java
+           int first = LazyFutureStream.of(1,2,3,4)
+                                        .firstValue();
+	   
+	    //first is 1
+ ```
+**single**  : return a single entry, exception if no entries or multiple
+```java
+          int num  =	LazyFutureStream.of(1)
+                                        .single();
+	  
+	   //num is 1
+```
+**futureOperations() & futureOperations(executor)** - access terminal operations that return a future and execute asyncrhonously
+```java
+          CompletableFuture<Integer>  sum = LazyFutureStream.of(1,2,3,4,5)
+												.map(it -> it*100)
+												.futureOperations()
+												.reduce( 50,(acc,next) -> acc+next);
+
+         //sum is CompletableFuture[1550]
+```
+**sliding(size)** : creates a sliding window over the data in the stream
+```java
+          //futureStream of [1,2,3,4,5,6]
+	 		 
+	  List<List<Integer>> list = futureStream.sliding(2)
+									.collect(Collectors.toList());
+		
+	
+		assertThat(list.get(0),hasItems(1,2));
+		assertThat(list.get(1),hasItems(2,3));
+```
+**sliding(size,increment)** creates a sliding window over the data in the stream
+```java   
+          //futureStream of [1,2,3,4,5,6,7,8]
+	 		 
+	   List<List<Integer>> list = futureStream.sliding(3,2)
+									.collect(Collectors.toList());
+		
+	
+		assertThat(list.get(0),hasItems(1,2,3));
+		assertThat(list.get(1),hasItems(3,4,5));
+```
+**cycle** : repeat a Stream infinitely
+```java
+          LazyFutureStream.of(1,2,2).cycle().limit(6)
+								.collect(Collectors.toList()),
+	 //[1,2,2,1,2,2]
+```
+**cycle(times)** : repeat a Stream set number of times
+```java
+        LazyFutureStream.of(1,2,2).cycle(3)
+								.collect(Collectors.toList());
+	//[1,2,2,1,2,2,1,2,2]
+```
+**cycleUntil** : repeat Stream until condition holds
+```java
+       LazyFutureStream.of(1,2,2,3).cycleUntil(next -> count++>10 )
+											.collect(Collectors.toList());
+       //[1, 2, 2, 3, 1, 2, 2, 3, 1, 2, 2]
+
+```	
+
+**cycleWhile** : repeat Stream until condition doesn't hold
+```java
+         LazyFutureStream.of(1,2,2).cycleWhile(next -> count++<6 )
+											.collect(Collectors.toList()), 
+        //[1,2,2,1,2,2]
+```
+# New operators from  jooλ 0.97
+
+
+**crossJoin**  : SQL Style cross join of two Streams
+```java
+ LazyFutureStream.of(1, 2)
+                               .crossJoin(LazyFutureStream.of("a", "b"))
+//(tuple(1, "a"), tuple(1, "b"), tuple(2, "a"), tuple(2, "b"))
+```
+**leftOuterJoin** : SQL Style left outer join of two Streams
+```java
+LazyFutureStream.of(1, 2, 3)
+                             .leftOuterJoin(Seq.of(1, 2), t -> Objects.equals(t.v1, t.v2))
+// (tuple(1, 1), tuple(2, 2), tuple(3, null))
+```
+**rightOuterJoin** : SQL Style right outer join of two Streams
+```java
+LazyFutureStream.of(1, 2)
+                             .rightOuterJoin(Seq.of(1, 2, 3), t -> Objects.equals(t.v1, t.v2))
+// (tuple(1, 1), tuple(2, 2), tuple(null, 3))
+```
+**innerJoin** : SQL Style inner join of two Streams
+```java
+LazyFutureStream.of(1, 2, 3)
+                             .innerJoin(Stream.of(1, 2), t -> Objects.equals(t.v1, t.v2))
+//// (tuple(1, 1), tuple(2, 2))
+```
+**onEmpty** : specify a default value for an empty Stream
+```java
+LazyFutureStream.of()
+                              .onEmpty(1)
+                              .toList();
+//[1]
+```
+**onEmptyGet** : specify a lazy default value for an empty Stream
+```java
+LazyFutureStream.of()
+                              .onEmptyGet(()->1)
+                              .toList();
+//[1]
+```
+**onEmptyThrow** :  throw an exception when Stream is empty
+```java
+LazyFutureStream.of()
+                              .onEmptyThrow(()->new RuntimeTimeException())
+                              .toList();
+//RuntimeException
+```
