@@ -1,9 +1,11 @@
 # FutureOperations
 
 Terminal operations can now (since v0.99) all be called asynchronously (with and without parallel reduction if necessary) for both LazyFutureStream and EagerFutureStream. e.g.
-
-        CompletableFuture<Integer> size = LazyFutureStream.of(1,2,3,4).futureOperations().count();
-
+```java
+        CompletableFuture<Integer> size = LazyFutureStream.of(1,2,3,4)
+                                                          .futureOperations()
+                                                          .count();
+```
 Available operations 
 
 * public CompletableFuture\<List\<T\>\> toList()
