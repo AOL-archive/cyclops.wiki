@@ -122,3 +122,40 @@ Tuple2<LazyFutureStream<<Integer>, LazyFutureStream<<Integer>> copies = LazyFutu
 Tuple3<LazyFutureStream<T>, LazyFutureStream<T>, LazyFutureStream<T>> triplicate()
 Tuple4<LazyFutureStream<T>, LazyFutureStream<T>, LazyFutureStream<T>, LazyFutureStream<T>> quadruplicate() 
 ```
+
+## Partitioning Streams
+
+Partitioning operators allow a Stream to be split into multiple parts. splitAtHead and headAndTail allow the head and tail to be extracted together. HeadAndTail makes the tail avaiable as a SequenceM and splitAtHead as a LazyFutureStream
+
+```java
+Tuple2<Optional<T>, LazyFutureStream<T>> splitAtHead()
+
+LazyFutureStream.of(1,2,3).actOnFutures().splitAtHead()
+	 
+//Optional[1], LazyFutureStream[2,3]
+
+Tuple2<LazyFutureStream<T>, LazyFutureStream<T>> splitAt(int where)
+HeadAndTail<T> headAndTail()
+Optional<HeadAndTail<T>> headAndTailOptional()
+
+```
+
+## Zipping Streams
+
+The zipping operators in actOnFutures allow two or more Streams to be combined element by element, but by operating on the underlying Futures.
+
+```java
+<R> LazyFutureStream<Tuple2<T, R>> zipLfs(LazyFutureStream<R> other)
+<R,T2> LazyFutureStream<R> zipLfs(LazyFutureStream<T2> other, BiFunction<CompletableFuture<T>,CompletableFuture<T2>,CompletableFuture<R>> combiner)
+<R> LazyFutureStream<Tuple2<T, R>> zip(Stream<R> other)
+<S, U> LazyFutureStream<Tuple3<T, S, U>> zip3(
+			Stream<? extends S> second, Stream<? extends U> third)
+ <S, U> LazyFutureStream<Tuple3<T, S, U>> zip3Lfs(
+			LazyFutureStream<? extends S> second, LazyFutureStream<? extends U> third)
+<T2, T3, T4> LazyFutureStream<Tuple4<T, T2, T3, T4>> zip4(
+			Stream<T2> second, Stream<T3> third, Stream<T4> fourth)
+<T2, T3, T4> SequenceM<Tuple4<T, T2, T3, T4>> zip4Lfs(
+			LazyFutureStream<T2> second, LazyFutureStream<T3> third, LazyFutureStream<T4> fourth)
+
+LazyFutureStream<Tuple2<T, Long>> zipWithIndex()
+```
