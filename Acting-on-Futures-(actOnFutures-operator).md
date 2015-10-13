@@ -169,6 +169,7 @@ LazyFutureStream<List<T>> sliding(int windowSize)
 LazyFutureStream<List<T>> sliding(int windowSize,
 			int increment) 
 LazyFutureStream<List<T>> grouped(int groupSize)
+<R> LazyFutureStream<R> thenCombine(BiFunction<T, T, R> combiner)
 ```
 
 ## Skipping and limiting operations
@@ -210,4 +211,21 @@ LazyFutureStream<T> concatStreamFutures(Stream<CompletableFuture<T>> other)
 
 ```
 
-TBC
+## Terminal operations
+
+```java 
+Optional<T> elementAt(long index)
+Tuple2<T, LazyFutureStream<T>> get(long index)
+Set<CompletableFuture<T>> toSet()
+List<CompletableFuture<T>> toList()
+<C extends Collection<CompletableFuture<T>>> C toCollection(
+			Supplier<C> collectionFactory)
+Optional<CompletableFuture<T>> reduce(BinaryOperator<CompletableFuture<T>> accumulator)
+CompletableFuture<T> foldRight(CompletableFuture<T> identity,  BinaryOperator<CompletableFuture<T>> accumulator)
+CompletableFuture<T> foldLeft(CompletableFuture<T> identity,  BinaryOperator<CompletableFuture<T>> accumulator)
+CompletableFuture<T> reduce(CompletableFuture<T> identity, BinaryOperator<CompletableFuture<T>> accumulator)
+<U> CompletableFuture<U> reduce(CompletableFuture<U> identity,
+            BiFunction<CompletableFuture<U>, ? super CompletableFuture<T>, CompletableFuture<U>> accumulator,
+            BinaryOperator<CompletableFuture<U>> combiner)
+<R, A> R collect(Collector<? super CompletableFuture<T>, A, R> collector)
+```
