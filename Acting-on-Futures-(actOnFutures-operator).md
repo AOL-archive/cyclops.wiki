@@ -78,5 +78,47 @@ LazyFutureStream.of(1, 2, 3)
 //3,2,1   						
 ```
 
+## Cycle
 
-LazyFutureStream<T> cycle(int times)
+Cycling repeats a Stream a set number of times (or infinitely). When called in actOnFutures, it is the Stream of underlying futures that is cycled (resulting eventually in a Stream of populated results from those futures).
+
+```java
+public LazyFutureStream<T> cycle(int times)
+
+LazyFutureStream.of(1,2,2)
+                .actOnFutures()
+                .cycle(3)
+                .collect(Collectors.toList())
+//1,2,2,1,2,2,1,2,2
+```
+```java
+public LazyFutureStream<T> cycle(int times)
+
+LazyFutureStream.of(1,2,2)
+                .actOnFutures()
+                .cycle()
+                .limit(6)
+                .collect(Collectors.toList())
+
+//1,2,2,1,2,2
+```
+
+## Copying (duplicate, triplicate, quadriplicate) Streams
+
+A Stream can be lazily duplicated using the copy related operators. When used via actOnFutures the underlying Stream of Futures is duplicated, with Future instances being shared across Streams.
+
+```java
+Tuple2<LazyFutureStream<T>, LazyFutureStream<T>> duplicate()
+
+Tuple2<LazyFutureStream<<Integer>, LazyFutureStream<<Integer>> copies = LazyFutureStream.of(1, 2, 3, 4, 5, 6)
+                                                                                .actOnFutures()
+                                                                                .duplicate();
+               
+
+//[1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 6]
+```
+
+```java
+Tuple3<LazyFutureStream<T>, LazyFutureStream<T>, LazyFutureStream<T>> triplicate()
+Tuple4<LazyFutureStream<T>, LazyFutureStream<T>, LazyFutureStream<T>, LazyFutureStream<T>> quadruplicate() 
+```
