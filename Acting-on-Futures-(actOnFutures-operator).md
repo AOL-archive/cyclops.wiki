@@ -159,3 +159,55 @@ The zipping operators in actOnFutures allow two or more Streams to be combined e
 
 LazyFutureStream<Tuple2<T, Long>> zipWithIndex()
 ```
+
+## Windowing and Grouping operations
+
+These enable data in a Stream to be grouped into either simple batches or sliding windows - by size, time, data or state.
+
+```java
+LazyFutureStream<List<T>> sliding(int windowSize) 
+LazyFutureStream<List<T>> sliding(int windowSize,
+			int increment) 
+LazyFutureStream<List<T>> grouped(int groupSize)
+```
+
+## Skipping and limiting operations
+
+```java 
+LazyFutureStream<T> skip(long n)
+LazyFutureStream<T> limit(long maxSize)
+LazyFutureStream<T> skipLast(int num)
+ LazyFutureStream<T> limitLast(int num)
+```
+
+## Stream manipulation operations
+
+```java 
+LazyFutureStream<T> intersperse(T value)
+LazyFutureStream<T> intersperse(CompletableFuture<T> value)
+LazyFutureStream<T> appendStream(Stream<T> stream) 
+LazyFutureStream<T> shuffle()
+LazyFutureStream<T> shuffle(Random random)
+LazyFutureStream<T> slice(long from, long to)
+LazyFutureStream<T> appendStreamFutures(Stream<CompletableFuture<T>> stream)
+LazyFutureStream<T> prependStream(Stream<T> stream)
+LazyFutureStream<T> prependStreamFutures(
+			Stream<CompletableFuture<T>> stream) 
+LazyFutureStream<T> append(T... values)
+ LazyFutureStream<T> appendFutures(CompletableFuture<T>... values)
+LazyFutureStream<T> prepend(T... values) 
+LazyFutureStream<T> prependFutures(CompletableFuture<T>... values)
+LazyFutureStream<T> insertAt(int pos, T... values)
+LazyFutureStream<T> deleteBetween(int start, int end)
+LazyFutureStream<T> insertStreamAt(int pos, Stream<T> stream)
+LazyFutureStream<T> insertStreamFuturesAt(int pos,
+			Stream<CompletableFuture<T>> stream)
+ LazyFutureStream<T> concat(Stream<T> other)
+LazyFutureStream<T> concat(T other)
+LazyFutureStream<T> concat(T... other)
+LazyFutureStream<T> concatFutures(CompletableFuture<T>... other)
+LazyFutureStream<T> concatStreamFutures(Stream<CompletableFuture<T>> other)
+
+```
+
+TBC
