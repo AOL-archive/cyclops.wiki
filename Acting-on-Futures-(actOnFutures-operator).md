@@ -49,7 +49,34 @@ new LazyReact().react(()->load("a"),()->load("b"),()->load("c"),()->load("d"))
 ["a",1l]   <-- a completes third
 ["d",4l]   <-- d completes fourth
 ```
+# Multithreaded reduction
+
+The standard behaviour for reduction (or collection / mutable reduction) in simple-react is that occurs on a single thread. There is an option to batch results and process them in parallel. An alternative to both mechanisms is to make use of the CompletableFuture api to involve multiple threads during reduction.
+
+Methods such as thenCombine or allOf can be used to perform reduction operations on the processing threads (or even resubmit a task to the configured executor, if the async api methods are used).
+
+```java
+new LazyReact().react(()->load("a"),()->load("b"),()->load("c"),()->load("d"))
+               .actOnFutures()
+               .reduce((future1,future2)-> future1.thenCombine(future2, (f1,f2)-> f1+","+f2))
+```
 
 # actOnFutures operators
 
-To be completed...
+## Reverse
+
+Reverse can (efficiently for some Streams) reverse the order of elements in a Stream. When called in actOnFutures the order of the underlying Futures is simply reversed.
+
+```java
+ public LazyFutureStream<T> reverse()
+
+LazyFutureStream.of(1, 2, 3)
+                .actOnFutures()
+                .reverse()
+	        .toList();
+	        						
+//3,2,1   						
+```
+
+
+LazyFutureStream<T> cycle(int times)
