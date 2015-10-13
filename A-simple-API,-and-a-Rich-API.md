@@ -1,8 +1,8 @@
-# SimpleReact Provides 3 Streams
+# SimpleReact Streams
 
-EagerFutureStream and LazyFutureStream get all the functionality in this page.
+LazyFutureStream has all the functionality in this page.
 
-SimpleReactStream is a simpler, more focused API with only the SimpleReact Core API features.
+SimpleReactStream is a simpler, more focused API with only the SimpleReact Core API features (and some extensions).
 
 # SimpleReact Core API
 The core SimpleReact API remains very simple. Although it has expanded slightly since the initial release it is today :-
@@ -194,6 +194,115 @@ And we have also implemented Seq, which adds the following functions
 * spliterator()
 * forEach(Consumer<? super T>)
 
+#com.aol.cyclops.sequence.SequenceM
+```java
+* flatten()
+* Optional<List<T>> toOptional();
+* CompletableFuture<List<T>> toCompletableFuture();
+* cycle(int times)
+* cycle()
+* cycle(Monoid<T> m, int times) ;
+* <R> SequenceM<R> cycle(Class<R> monadC, int times);
+* SequenceM<T> cycleWhile(Predicate<? super T> predicate);
+* SequenceM<T> cycleUntil(Predicate<? super T> predicate);
+* <U> SequenceM<Tuple2<T, U>> zipStream(Stream<U> other);
+* <S,U> SequenceM<Tuple3<T,S,U>> zip3(Stream<? extends S> second,Stream<? extends U> third);
+*  <T2,T3,T4> SequenceM<Tuple4<T,T2,T3,T4>> zip4(Stream<T2> second,Stream<T3> third,Stream<T4> fourth);
+* <S, R> SequenceM<R> zipSequence(SequenceM<? extends S> second,
+* 			BiFunction<? super T, ? super S, ? extends R> zipper)
+* <S, R> SequenceM<R> zipAnyM(AnyM<? extends S> second,
+* 			BiFunction<? super T, ? super S, ? extends R> zipper) ;
+*  <S, R> SequenceM<R> zipStream(BaseStream<? extends S,? extends BaseStream<? extends S,?>> second,
+* 			BiFunction<? super T, ? super S, ? extends R> zipper);
+* Tuple2<SequenceM<T>,SequenceM<T>> duplicateSequence();
+* Tuple3<SequenceM<T>,SequenceM<T>,SequenceM<T>> triplicate();
+* Tuple4<SequenceM<T>,SequenceM<T>,SequenceM<T>,SequenceM<T>> quadruplicate();
+* Tuple2<Optional<T>,SequenceM<T>> splitSequenceAtHead();
+* Tuple2<SequenceM<T>,SequenceM<T>> splitBy(Predicate<T> splitter);
+* SequenceM<List<T>> sliding(int windowSize);
+* SequenceM<List<T>> sliding(int windowSize,int increment);
+* SequenceM<List<T>> grouped(int groupSize);
+* SequenceM<T> scanLeft(Monoid<T> monoid);
+* SequenceM<T> scanRight(Monoid<T> monoid);
+* boolean xMatch(int num, Predicate<? super T> c);
+* HeadAndTail<T> headAndTail();
+*  Optional<HeadAndTail<T>> headAndTailOptional();
+* <R> R mapReduce(Monoid<R> reducer);
+* <R> R mapReduce(Function<? super T,? extends R> mapper, Monoid<R> reducer);
+*  List collectStream(Stream<Collector> collectors);
+* <R> List<R> collectIterable(Iterable<Collector> collectors);
+* T reduce(Monoid<T> reducer);
+*  List<T> reduce(Stream<Monoid<T>> reducers);
+*  List<T> reduce(Iterable<Monoid<T>> reducers);
+*  T foldLeft(Monoid<T> reducer);
+* <T> T foldLeftMapToType(Monoid<T> reducer);
+* T foldRight(Monoid<T> reducer);
+* public <T> T foldRightMapToType(Monoid<T> reducer);
+*  Streamable<T> toStreamable();
+* <T> Stream<T> toStream();
+*  startsWith(Iterable<T> iterable);
+* startsWith(Iterator<T> iterator);
+* AnyM<T> anyM();
+* flatMapAnyM(Function<? super T,AnyM<? extends R>> fn);
+* flatMapCollection(Function<? super T,Collection<? extends R>> fn);
+*  flatMapStream(Function<? super T,BaseStream<? extends R,?>> fn);
+* flatMapOptional(Function<? super T,Optional<? extends R>> fn) ;
+* flatMapCompletableFuture(Function<? super T,CompletableFuture<? extends R>> fn);
+* flatMapCharSequence(Function<? super T,CharSequence> fn);
+* flatMapFile(Function<? super T,File> fn);
+* flatMapURL(Function<? super T, URL> fn) ;
+* flatMapBufferedReader(Function<? super T,BufferedReader> fn);
+* Collection<T> toLazyCollection();
+*  Collection<T> toConcurrentLazyCollection();
+*  Streamable<T> toConcurrentLazyStreamable();
+* SequenceM<T> appendStream(Stream<T> stream);
+* SequenceM<T> prependStream(Stream<T> stream);
+* SequenceM<T> append(T... values);
+* SequenceM<T> prepend(T... values) ;
+* SequenceM<T> insertAt(int pos, T... values);
+* SequenceM<T> deleteBetween(int start,int end);
+* SequenceM<T> insertStreamAt(int pos, Stream<T> stream);
+* FutureOperations<T> futureOperations(Executor exec);
+* boolean endsWith(Iterable<T> iterable);
+* boolean endsWith(Stream<T> stream);
+* SequenceM<T> skip(long time, final TimeUnit unit);
+* SequenceM<T> limit(long time, final TimeUnit unit);
+* SequenceM<T> skipLast(int num);
+* SequenceM<T> limitLast(int num);
+* HotStream<T> hotStream(Executor e);
+* T firstValue();
+* T single()
+* Optional<T> elementAt(long index)
+* Tuple2<T,SequenceM<T>> get(long index)
+* SequenceM<Tuple2<T,Long>> elapsed()
+* SequenceM<Tuple2<T,Long>> timestamp()
+* <T> CyclopsSubscriber<T> subscriber()
+* SequenceM<T> xPer(int x, long time, TimeUnit t);
+* SequenceM<T> onePer(long time, TimeUnit t);
+* SequenceM<T> fixedDelay(long l, TimeUnit unit);
+* SequenceM<T> jitter(long maxJitterPeriodInNanos);
+* SequenceM<T> debounce(long time, TimeUnit t);
+* SequenceM<List<T>> batchBySizeAndTime(int size, long time, TimeUnit t);
+* <C extends Collection<T>> SequenceM<C> batchBySizeAndTime(int size,long time, TimeUnit unit, Supplier<C> factory);
+* SequenceM<List<T>> batchByTime(long time, TimeUnit t);
+* <C extends Collection<T>> SequenceM<C> batchByTime(long time, TimeUnit unit, Supplier<C> factory);
+* SequenceM<List<T>> batchBySize(int size);
+* <C extends Collection<T>>SequenceM<C> batchBySize(int size, Supplier<C> supplier);
+* SequenceM<Streamable<T>> windowBySizeAndTime(int maxSize, long maxTime, TimeUnit maxTimeUnit);
+* SequenceM<Streamable<T>> windowWhile(Predicate<T> predicate);
+* SequenceM<Streamable<T>> windowUntil(Predicate<T> predicate);
+* SequenceM<Streamable<T>> windowStatefullyWhile(BiPredicate<Streamable<T>,T> predicate);
+* SequenceM<Streamable<T>> windowByTime(long time, TimeUnit t);
+* SequenceM<List<T>> batchUntil(Predicate<T> predicate);
+* SequenceM<List<T>> batchWhile(Predicate<T> predicate);
+* <C extends Collection<T>>  SequenceM<C> batchWhile(Predicate<T> predicate, Supplier<C> factory);
+* <C extends Collection<T>>  SequenceM<C> batchUntil(Predicate<T> predicate, Supplier<C> factory);
+* SequenceM<T> recover(final Function<Throwable, T> fn);
+* <EX extends Throwable> SequenceM<T> recover(Class<EX> exceptionClass, final Function<EX, T> fn);
+* <R> SequenceM<R> retry(Function<T,R> fn)
+```
+
+
 ## Additional operators (RxJava inspired)
 
 ***
@@ -303,97 +412,4 @@ e.g. batch in 10's or whatever has returned within 5 seconds
 ```
 **sliding(size)** : creates a sliding window over the data in the stream
 ```java
-          //futureStream of [1,2,3,4,5,6]
-	 		 
-	  List<List<Integer>> list = futureStream.sliding(2)
-									.collect(Collectors.toList());
-		
-	
-		assertThat(list.get(0),hasItems(1,2));
-		assertThat(list.get(1),hasItems(2,3));
-```
-**sliding(size,increment)** creates a sliding window over the data in the stream
-```java   
-          //futureStream of [1,2,3,4,5,6,7,8]
-	 		 
-	   List<List<Integer>> list = futureStream.sliding(3,2)
-									.collect(Collectors.toList());
-		
-	
-		assertThat(list.get(0),hasItems(1,2,3));
-		assertThat(list.get(1),hasItems(3,4,5));
-```
-**cycle** : repeat a Stream infinitely
-```java
-          LazyFutureStream.of(1,2,2).cycle().limit(6)
-								.collect(Collectors.toList()),
-	 //[1,2,2,1,2,2]
-```
-**cycle(times)** : repeat a Stream set number of times
-```java
-        LazyFutureStream.of(1,2,2).cycle(3)
-								.collect(Collectors.toList());
-	//[1,2,2,1,2,2,1,2,2]
-```
-**cycleUntil** : repeat Stream until condition holds
-```java
-       LazyFutureStream.of(1,2,2,3).cycleUntil(next -> count++>10 )
-											.collect(Collectors.toList());
-       //[1, 2, 2, 3, 1, 2, 2, 3, 1, 2, 2]
-
-```	
-
-**cycleWhile** : repeat Stream until condition doesn't hold
-```java
-         LazyFutureStream.of(1,2,2).cycleWhile(next -> count++<6 )
-											.collect(Collectors.toList()), 
-        //[1,2,2,1,2,2]
-```
-# New operators from  jooλ 0.97
-
-
-**crossJoin**  : SQL Style cross join of two Streams
-```java
- LazyFutureStream.of(1, 2)
-                               .crossJoin(LazyFutureStream.of("a", "b"))
-//(tuple(1, "a"), tuple(1, "b"), tuple(2, "a"), tuple(2, "b"))
-```
-**leftOuterJoin** : SQL Style left outer join of two Streams
-```java
-LazyFutureStream.of(1, 2, 3)
-                             .leftOuterJoin(Seq.of(1, 2), t -> Objects.equals(t.v1, t.v2))
-// (tuple(1, 1), tuple(2, 2), tuple(3, null))
-```
-**rightOuterJoin** : SQL Style right outer join of two Streams
-```java
-LazyFutureStream.of(1, 2)
-                             .rightOuterJoin(Seq.of(1, 2, 3), t -> Objects.equals(t.v1, t.v2))
-// (tuple(1, 1), tuple(2, 2), tuple(null, 3))
-```
-**innerJoin** : SQL Style inner join of two Streams
-```java
-LazyFutureStream.of(1, 2, 3)
-                             .innerJoin(Stream.of(1, 2), t -> Objects.equals(t.v1, t.v2))
-//// (tuple(1, 1), tuple(2, 2))
-```
-**onEmpty** : specify a default value for an empty Stream
-```java
-LazyFutureStream.of()
-                              .onEmpty(1)
-                              .toList();
-//[1]
-```
-**onEmptyGet** : specify a lazy default value for an empty Stream
-```java
-LazyFutureStream.of()
-                              .onEmptyGet(()->1)
-                              .toList();
-//[1]
-```
-**onEmptyThrow** :  throw an exception when Stream is empty
-```java
-LazyFutureStream.of()
-                              .onEmptyThrow(()->new RuntimeTimeException())
-                              .toList();
-//RuntimeException
-```
+          //futureStream 
