@@ -52,7 +52,7 @@ We aren't limited to using ConcurrentHashMaps, we can plug in any cache implemen
 
 ```java
 //configure LRU cache with max time to live
-Cache<String, String> cache = CacheBuilder.newBuilder()
+Cache<Object, String> cache = CacheBuilder.newBuilder()
        .maximumSize(1000)
        .expireAfterWrite(10, TimeUnit.MINUTES)
        .build();
