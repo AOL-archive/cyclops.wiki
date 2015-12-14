@@ -1,3 +1,4 @@
+EagerFutureStream has been removed from simple-react - you can use either SimpleReactStream for Eager behaviour or the more powerful LazyFutureSteam instead. 
 #EagerFutureStream
 
 EagerFutureStream is a Java 8 Stream with a twist. Each element in the Stream is a Future task that is executed asynchronously and potentially in parallel.
