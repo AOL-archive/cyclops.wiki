@@ -1,6 +1,6 @@
 # Similarities and Differences
 
-RxJava [Observables](http://reactivex.io/documentation/observable.html) are closest in behavior to SequenceM streams (from [cyclops-streams](https://github.com/aol/cyclops/tree/master/cyclops-streams) and included in simple-react). Although LazyFutureStream and Observable share many operators in a very rich api, their implementations and behaviors are very different.
+RxJava [Observables](http://reactivex.io/documentation/observable.html) are closest in behavior to [SequenceM streams](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Streaming-examples) (from [cyclops-streams](https://github.com/aol/cyclops/tree/master/cyclops-streams) and included in simple-react). Although LazyFutureStream and Observable share many operators in a very rich api, their implementations and behaviors are very different.
 
 RxJava Observables (& SequenceM) are sequential streams that may be executed asyncrhonously on a single targeted thread.
 
@@ -11,6 +11,10 @@ This article [Optimizing simple-react Streams](https://medium.com/@johnmcclean/o
 ## Obversable and Stream
 
 The simple-react Streams are firmly in the realm of standard JDK 8 Streams, RxJava and ReactiveX are popular enough that Observable is it's own standard with a very vibrant and active community. The simple-react Streams seek to benefit from incremental enhancements in the JDK (e.g. Stream enhancements coming in Java 9), and from community enhancements, such as the continued evolution of [jOOλ](https://github.com/jOOQ/jOOL/issues). Implementing java.util.stream.Stream means simple-react Streams work with other community projects such a Proton Pack, the cyclops-monad-api etc.
+
+## Interoperability
+
+Both RxJava and simple-react implement the [reactive-streams](http://www.reactive-streams.org/) api so it is relatively straight forward for each stream type to inter-connect.
 
 ## Very early conversion take between Observable and SimpleReactStream
 
