@@ -1,3 +1,21 @@
+# Similarities and Differences
+
+RxJava [Observables](http://reactivex.io/documentation/observable.html) are closest in behavior to SequenceM streams (from [cyclops-streams](https://github.com/aol/cyclops/tree/master/cyclops-streams) and included in simple-react). Although LazyFutureStream and Observable share many operators in a very rich api, their implementations and behaviors are very different.
+
+RxJava Observables (& SequenceM) are sequential streams that may be executed asyncrhonously on a single targeted thread.
+
+LazyFutureStream & SimpleReactStream are Streams of asyncrhonous tasks executed in parallel.
+
+This article [Optimizing simple-react Streams](https://medium.com/@johnmcclean/optimizing-simple-react-streams-30b6929fafeb#.xj888znps) gives some insight into the scenarios where each approach will perform best. LazyFutureStream and SimpleReactStream will significantly outperform sequential streams for processing large amounts of I/O data. Where as the sequential Streams will outperform for standard sequential tasks (The overhead of managing a large number of Futures is not worth the effort in that case).
+
+## Obversable and Stream
+
+The simple-react Streams are firmly in the realm of standard JDK 8 Streams, RxJava and ReactiveX are popular enough that Observable is it's own standard with a very vibrant and active community. The simple-react Streams seek to benefit from incremental enhancements in the JDK (e.g. Stream enhancements coming in Java 9), and from community enhancements, such as the continued evolution of [jOOλ](https://github.com/jOOQ/jOOL/issues). Implementing java.util.stream.Stream means simple-react Streams work with other community projects such a Proton Pack, the cyclops-monad-api etc.
+
+## Very early conversion take between Observable and SimpleReactStream
+
+LazyFutureStream has these operators natively.
+
 **Very early conversion take**. This was written against a very early version of simple-react. simple-react and RxJava take opposite approaches to Streaming data. RxJava pushes data through a Stream of Observables to  Subscribers, where as [simple-react uses a mixed pull/ push model](https://medium.com/@johnmcclean/reactive-programming-with-java-8-and-simple-react-pull-push-model-70751d63628f). For simple-react Streams a pull always starts the chain and the work. Data can be pushed into Streams via async datastructures (see [PushableStreamBuilder](https://github.com/aol/simple-react/wiki/PushableStreamBuilder)). 
 
 Dan Lew has an excellent blog post on Grokking RxJava. I thought it might be instructive to convert some of the examples into SimpleReact, and highlight what the differences are - as SimpleReact and RxJava take a fundamentally different approach to concurrency.
