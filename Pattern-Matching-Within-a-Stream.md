@@ -23,12 +23,12 @@ As another example, lets expand our cases to three, and this time organise our n
 
 ```java
 List<String> result = LazyFutureStream.of(1,2,3,4)
-                                      .capture(e->e.printStackTrace())
-                                      .patternMatch("many",
-                                        c->c.hasValuesWhere( (Integer i)->i==1 ).then(i->"one"),
-                                        c->c.hasValuesWhere( (Integer i)->i==2).then(i->"two")
-                                      )
-                                      .toList();
+                               .capture(e->e.printStackTrace())
+                               .patternMatch("many",
+                                  c->c.hasValuesWhere( (Integer i)->i==1 ).then(i->"one"),
+                                  c->c.hasValuesWhere( (Integer i)->i==2).then(i->"two")
+                               )
+                               .toList();
 //List("one","two","many","many")
 ```
 
