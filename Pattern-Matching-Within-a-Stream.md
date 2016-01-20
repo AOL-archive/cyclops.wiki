@@ -8,12 +8,12 @@ For example to convert numbers into Strings even or odd, we can pattern match of
 
 ```java
 List<String> result = LazyFutureStream.of(1,2,3,4)
-											  .capture(e->e.printStackTrace())
-											  .patternMatch("",
-													  	c->c.hasValuesWhere( (Integer i)->i%2==0 ).then(i->"even"),
-													  	c->c.hasValuesWhere( (Integer i)->i%2!=0).then(i->"odd")
-													  )
-											  .toList();
+                                      .capture(e->e.printStackTrace())
+                                      .patternMatch("",
+                                       c->c.hasValuesWhere( (Integer i)->i%2==0 ).then(i->"even"),
+                                       c->c.hasValuesWhere( (Integer i)->i%2!=0).then(i->"odd")
+                                      )
+                                      .toList();
 //List["odd","even","odd","even"]
 ```
 
@@ -23,13 +23,13 @@ As another example, lets expand our cases to three, and this time organise our n
 
 ```java
 List<String> result = LazyFutureStream.of(1,2,3,4)
-											  .capture(e->e.printStackTrace())
-											  .patternMatch("many",
-													  	c->c.hasValuesWhere( (Integer i)->i==1 ).then(i->"one"),
-													  	c->c.hasValuesWhere( (Integer i)->i==2).then(i->"two")
-													  )
-											  .toList();
-		assertThat(result,equalTo(Arrays.asList("one","two","many","many")));
+                                      .capture(e->e.printStackTrace())
+                                      .patternMatch("many",
+                                        c->c.hasValuesWhere( (Integer i)->i==1 ).then(i->"one"),
+                                        c->c.hasValuesWhere( (Integer i)->i==2).then(i->"two")
+                                      )
+                                      .toList();
+//List("one","two","many","many")
 ```
 
 ## Destructuring / Decomposition example
@@ -38,13 +38,13 @@ Pattern matching can also match on the internal contents of a supplied element
 
 ```java
 List<String> result = LazyFutureStream.of(new MyCase2(1,2),new MyCase2(3,4))
-											  .capture(e->e.printStackTrace())
-											  .patternMatch("n/a",
-													  c->c.hasValues(1,2).then(i->"one"),
-													  c->c.hasValues(3,4).then(i->"two"),
-													  c->c.hasValues(5,6).then(i->"three")
-													  )
-											  .toList();
+                                      .capture(e->e.printStackTrace())
+                                      .patternMatch("n/a",
+                                        c->c.hasValues(1,2).then(i->"one"),
+                                        c->c.hasValues(3,4).then(i->"two"),
+                                        c->c.hasValues(5,6).then(i->"three")
+                                      )
+                                      .toList();
 //List["one","two"]
 
 //Where MyCase2 has the following fields 
