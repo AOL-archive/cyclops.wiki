@@ -8,12 +8,12 @@ For example to convert numbers into Strings even or odd, we can pattern match of
 
 ```java
 List<String> result = LazyFutureStream.of(1,2,3,4)
-                                      .capture(e->e.printStackTrace())
-                                      .patternMatch("",
-                                       c->c.hasValuesWhere( (Integer i)->i%2==0 ).then(i->"even"),
-                                       c->c.hasValuesWhere( (Integer i)->i%2!=0).then(i->"odd")
-                                      )
-                                      .toList();
+                                 .capture(e->e.printStackTrace())
+                                 .patternMatch("",
+                                   c->c.hasValuesWhere( (Integer i)->i%2==0 ).then(i->"even"),
+                                   c->c.hasValuesWhere( (Integer i)->i%2!=0).then(i->"odd")
+                                  )
+                                  .toList();
 //List["odd","even","odd","even"]
 ```
 
