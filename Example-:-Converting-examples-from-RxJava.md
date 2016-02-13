@@ -1,6 +1,6 @@
 # Similarities and Differences
 
-RxJava [Observables](http://reactivex.io/documentation/observable.html) are closest in behavior to [SequenceM streams](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Streaming-examples) (from [cyclops-streams](https://github.com/aol/cyclops/tree/master/cyclops-streams) and included in simple-react). Although LazyFutureStream and Observable share many operators in a very rich api, their implementations and behaviors are very different.
+RxJava [Observables](http://reactivex.io/documentation/observable.html) are closest in behavior to [SequenceM streams](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Streaming-examples) (from [cyclops-streams](https://github.com/aol/cyclops/tree/master/cyclops-streams) and included in simple-react). Although LazyFutureStream and Observable share many operators in a very rich api, their implementations and behaviors are very different. LazyFutureStream & SimpleReactStream operate at a higher level of abstraction (roughly in functional terms - Observable is to Monad, what LazyFutureStream is to MonadTransformer).
 
 RxJava Observables (& SequenceM) are sequential streams that may be executed asyncrhonously on a single targeted thread.
 
