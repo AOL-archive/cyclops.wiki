@@ -1,13 +1,11 @@
 # Gradle 
 
-    compile group: 'com.aol.simplereact', name:'simple-react', version:'0.99.2'
+    compile 'com.aol.simplereact:cyclops-react:1.0.0-RC2.3'
 
 # Maven
 
-
     <dependency>
-     <groupId>com.aol.simplereact</groupId>
-      <artifactId>simple-react</artifactId>
-      <version>0.99.2</version>
-      <scope>compile</scope>
+        <groupId>com.aol.simplereact</groupId>
+        <artifactId>cyclops-react</artifactId>
+        <version>1.0.0-RC2.3</version>
     </dependency>
