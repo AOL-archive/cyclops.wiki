@@ -1,26 +1,24 @@
-# PushableStreamBuilder
+# StreamSource
 
-PushableStreamBuilder is a builder for building Stream into which data can be pushed. The supported Stream types are
+StreamSource is a builder for building Stream into which data can be pushed. The supported Stream types are
 
 * Standard JDK 8 Stream
-* jOOλ Seq
+* cyclops-react ReactiveSeq
 * LazyFutureStream
 
 The PushableStreamBuilder will create a PushableStream type (PushableStream, PushableSeq, PushableLazyFutureStream) (which are an implementations of [jOOλ Tuple2](http://www.jooq.org/products/jOO%CE%BB/javadoc/0.9.5/index.html?org/jooq/lambda/package-summary.html) - they can be defined, accessed and used as such if desired.
 
 ## Standard JDK 8 Stream
 
-     PushableStream<Integer> pushable = new PushableStreamBuilder()
-              .pushableStream();
+     PushableStream<Integer> pushable = StreamSource.stream();
      pushable.getInput().add(10);
      pushable.getInput().close();
      assertThat(pushable.getStream().collect(Collectors.toList()),
                hasItem(10));
 
-## jOOλ Seq
+## ReactiveSeq
 
-    PushableSeq<Integer> pushable = new PushableStreamBuilder()
-          .pushableSeq();
+    PushableSeq<Integer> pushable = StreamSource.reactiveSeq();
     pushable.getInput().add(10);
     pushable.getInput().close();
     assertThat(pushable.getStream().collect(Collectors.toList()),
@@ -28,8 +26,7 @@ The PushableStreamBuilder will create a PushableStream type (PushableStream, Pus
 
 ## LazyFutureStream
 
-    PushableLazyFutureStream<Integer> pushable = new PushableStreamBuilder()
-            .pushableLazyFutureStream();
+    PushableLazyFutureStream<Integer> pushable = StreamSource.lazyFutureStream();
      pushable.getInput().add(100);
     pushable.getInput().close();
     assertThat(pushable.getStream().collect(Collectors.toList()),
@@ -39,8 +36,7 @@ The PushableStreamBuilder will create a PushableStream type (PushableStream, Pus
 
 This allows you to pass in an elastic cache LazyFutureStream builders for the LazyFutureStream into the PushableStreamBuilder.
 
-    PushableLazyFutureStream<Integer> pushable = new PushableStreamBuilder()
-        .pushable(SequentialElasticPools.lazyReact);
+    PushableLazyFutureStream<Integer> pushable =StreamSource.futureStream(SequentialElasticPools.lazyReact);
 		pushable.getInput().add(100);
 		pushable.getInput().close();
 		assertThat(pushable.getStream().collect(Collectors.toList()),
@@ -52,10 +48,8 @@ By default the PushableStreamBuilder produces unbounded async datastructures for
 
 E.g. 
 
-    new PushableStreamBuilder()
-           .withBackPressureAfter(4)
-           .withBackPressureOn(true)
-           .pushableStream();
+    StreamSource.of(4)
+                .pushableStream();
 
 This will create a pushable JDK 8 Stream with back pressure after 4 unread messages have been added to the input Queue. Clients will then either be blocked (if using **offer** to add data) or will drop data (if using **add**)
 
