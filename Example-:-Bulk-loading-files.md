@@ -8,7 +8,9 @@ In the example below, we create a list of Suppliers, each of which will Supply a
 
       FileReader reader = new FileReader();
 		
-		final List<Supplier<LoadedData>> suppliers = toLoad.stream().<Supplier<LoadedData>>map( file ->   { return () -> reader.readFileFromDisk(file); }).collect(Collectors.toList());
+		final List<Supplier<LoadedData>> suppliers = toLoad.stream()
+                                                                   .<Supplier<LoadedData>>map( file ->   { return () -> reader.readFileFromDisk(file); })
+                                                                    .collect(Collectors.toList());
 		
 		final List<LoadedData> loadedData = new SimpleReact().react(suppliers).block();
 
