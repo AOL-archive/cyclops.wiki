@@ -1,5 +1,7 @@
 # FutureOperations
 
+Available on both ReactiveSeq (single threaded execution) and LazyFutureStream (parallel  / concurrent execution)
+
 Terminal operations can now (since v0.99) all be called asynchronously (with and without parallel reduction if necessary) for both LazyFutureStream and EagerFutureStream. e.g.
 ```java
         CompletableFuture<Integer> size = LazyFutureStream.of(1,2,3,4)
