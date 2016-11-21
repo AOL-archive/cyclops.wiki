@@ -23,6 +23,8 @@ CompletableFuture has a non-standard API, FutureW provides a more standard API w
 
 ### Quorum support
 
+Return a List of results of a quorum of FutureWs
+
 ```java
 FutureW<Integer> one = FutureW.ofSupplier(()->1);
 FutureW<Integer> two = FutureW.ofSupplier(()->2);
@@ -33,3 +35,15 @@ FutureW<ListX<Integer>> strings = FutureW.quorum(status -> status.getCompleted()
 
 assertThat(strings.get().size(), is(greaterThan(1)));
 ```	
+
+### First success
+
+
+```java
+FutureW<Integer> ft = FutureW.future();
+FutureW<Integer> ft = FutureW.ofError(new NoSuchElementException());
+FutureW<Integer> result = FutureW.firstSuccess(FutureW.ofSupplier(()->1),ft);
+               
+ft.complete(10);
+assertThat(result.get(), is(equalTo(1)));
+```
