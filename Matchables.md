@@ -1,4 +1,4 @@
-The [Matchables] class provides a large number of methods for structural pattern matching on common JDK and cyclops-react type - for example to match on a URL
+The [Matchables](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/Matchables.html) class provides a large number of methods for structural pattern matching on common JDK and cyclops-react type - for example to match on a URL
 
 ## Match on a URL
 
