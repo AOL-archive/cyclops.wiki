@@ -37,9 +37,12 @@
 
 * [Monoids & Semigroups](https://github.com/aol/cyclops-react/wiki/Monoids-&-Semigroups)
 
-## MonadicValues
+## Asynchronous execution
 
 * [FutureW - a better CompletableFuture API](https://github.com/aol/cyclops-react/wiki/FutureW)
+
+## Lazy Evaluation
+
 * [Eval - monadic, tail recursive, lazy evaluation with caching](https://github.com/aol/cyclops-react/wiki/Eval)
 
 ## Recursion
