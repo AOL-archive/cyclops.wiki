@@ -38,7 +38,6 @@ assertThat(strings.get().size(), is(greaterThan(1)));
 
 ### First success
 
-
 ```java
 FutureW<Integer> ft = FutureW.future();
 FutureW<Integer> ft = FutureW.ofError(new NoSuchElementException());
@@ -46,4 +45,52 @@ FutureW<Integer> result = FutureW.firstSuccess(FutureW.ofSupplier(()->1),ft);
                
 ft.complete(10);
 assertThat(result.get(), is(equalTo(1)));
+```
+
+### Accumulate Success
+
+```java
+FutureW<Integer> just = FutureW.ofResult(10);
+FutureW<Integer> none = FutureW.ofError(new NoSuchElementException());
+FutureW<PSetX<Integer>> futures = FutureW.accumulateSuccess(ListX.of(just,none,FutureW.ofResult(1)),Reducers.toPSetX());
+		
+assertThat(futures.get(),equalTo(PSetX.of(10,1)));
+```
+
+### Pattern matching
+
+```java
+import static com.aol.cyclops.control.Matchable.otherwise;
+import static com.aol.cyclops.control.Matchable.then;
+import static com.aol.cyclops.control.Matchable.when;
+import static com.aol.cyclops.util.function.Predicates.instanceOf;
+
+FutureW.ofResult(10).matches(c->c.is(when(10),then("hello")),
+                             c->c.is(when(instanceOf(Throwable.class)), then("error")),
+                             otherwise("miss"));
+//FutureW["hello"]
+        
+FutureW.ofResult(10).matches(c->c.is(when(10),then("hello")).is(when(2),then("hello")),
+                             c->c.is(when(Predicates.instanceOf(Throwable.class)), then("error")),
+                             otherwise("miss"));
+//FutureW["hello"]
+            
+FutureW.ofResult(10).matches(c->c.is(when(1),then("hello"))
+                                 .is(when(2),then(()->"hello"))
+                                 .is(when(3),then(()->"hello")),
+                              c->c.is(when(Predicates.instanceOf(Throwable.class)), then("error")),
+                                    otherwise("miss"));
+//FutureW["miss"]
+```
+
+### Applicative Functor
+
+Combine values of any type asynchronously
+
+```java
+
+FutureW.ofResult(10)
+       .combine(Maybe.just(10),(a,b)->a+b);
+//FutureW[20]
+
 ```
