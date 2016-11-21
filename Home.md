@@ -25,6 +25,7 @@
 * [Try examples](https://github.com/aol/cyclops/wiki/Try-examples)
 * [When Functional Try outperforms Try / Catch](https://medium.com/@johnmcclean/when-functional-try-outperforms-try-catch-c44e83ec7939#.mkmc0ihgq)
 * [Feature Toggling](https://github.com/aol/cyclops/wiki/Enable-and-disable-production-features)
+* [Maybe: A lazy tail-recursive version of Optional](https://medium.com/@johnmcclean/future-java-today-9eef0e4dd126#.7274sd23t)
 
 # Streaming
 
@@ -41,7 +42,8 @@
 
 ## Repeatable Streams (Streamable)
 
-* [Streamable](https://github.com/aol/cyclops/wiki/Mixins-:-Streamable)
+* [Streamable](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Streamable)
+* [Streamable as a mixin](https://github.com/aol/cyclops/wiki/Mixins-:-Streamable)
 
 ## Plumbing Streams
 
