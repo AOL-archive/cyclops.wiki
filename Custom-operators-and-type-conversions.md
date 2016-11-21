@@ -10,7 +10,7 @@ Example: if we define a static toStream method on a Streams class we can use it 
       .to(Streams::toStream)
       .peek(System.out::println);
 ```
-
+# Custom operators
 Similarly we can define and fluently plugin custom operators to any type that implements To
 
 ```java
