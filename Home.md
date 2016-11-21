@@ -11,6 +11,7 @@
 
 # Functions
 
+* [Working with Lambdas](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/lambdas.adoc)
 * [Memoization](https://github.com/aol/cyclops/wiki/Caching-method-calls)
 * [Partial Application](https://github.com/aol/cyclops/wiki/cyclops-functions-:-Partial-Application)
 * [Exception Softener](https://github.com/aol/cyclops/wiki/cyclops-invoke-dynamic-:-ExceptionSoftener)
