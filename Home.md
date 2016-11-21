@@ -28,6 +28,10 @@
 
 # Control Structures
 
+## Combiners
+
+* [Monoids & Semigroups](https://github.com/aol/cyclops-react/wiki/Monoids-&-Semigroups)
+
 ## MonadicValues
 
 * [FutureW - a better CompletableFuture API](https://github.com/aol/cyclops-react/wiki/FutureW)
