@@ -154,3 +154,11 @@ cyclops-react has a number of abstractions for working with Monads
 
 * [AnyM creational methods](https://github.com/aol/cyclops/wiki/cyclops-moand-api-:-Creating-an-instanceof-AnyM)
 * [AnyM for comprehensions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
+
+# Higher Kinded Types
+
+* [Higher Kinded Types in cyclops](https://github.com/aol/cyclops/wiki/Higher-Kinded-Types)
+
+# Type classes
+
+* [Type classes](https://github.com/aol/cyclops/wiki/Type-classes)
