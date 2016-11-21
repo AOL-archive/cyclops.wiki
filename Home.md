@@ -1,6 +1,27 @@
 # Getting Started
 
-[Adding a dependency](https://github.com/aol/cyclops-react/wiki/Adding-cyclops-react-as-a-dependency)
+* [Adding cyclops-react dependency](https://github.com/aol/cyclops-react/wiki/Adding-cyclops-react-as-a-dependency)
+* [Adding the legacy cyclops-modules](https://github.com/aol/cyclops/wiki/A-guide-to-using-cyclops-as-independent-modules)
+
+
+# Functions
+
+* [Memoization](https://github.com/aol/cyclops/wiki/Caching-method-calls)
+* [Partial Application](https://github.com/aol/cyclops/wiki/cyclops-functions-:-Partial-Application)
+* [Exception Softener](https://github.com/aol/cyclops/wiki/cyclops-invoke-dynamic-:-ExceptionSoftener)
+* [Utilities for working with Functions](https://github.com/aol/cyclops/wiki/Utilities-for-working-with-Java-8-Functions)
+* [Memoization, Currying, Uncurrying and Type inferencing](https://github.com/aol/cyclops/wiki/Memoisation,-Currying,-Uncurrying-and-Type-Inferencing)
+
+# Recursion
+
+* [Trampoline](https://github.com/aol/cyclops/wiki/Trampoline-:-Stackless-Recursion-for-Java-8)
+* [Trampolining: a practical guide for awesome Java Developers](https://medium.com/@johnmcclean/trampolining-a-practical-guide-for-awesome-java-developers-4b657d9c3076#.ecg7agr07)
+
+# Try : functional error handling
+
+* [Try functional exception handling for Java 8](https://github.com/aol/cyclops/wiki/Try-:-functional-exception-handling-for-Java-8)
+* [Try examples](https://github.com/aol/cyclops/wiki/Try-examples)
+* [When Functional Try outperforms Try / Catch](https://medium.com/@johnmcclean/when-functional-try-outperforms-try-catch-c44e83ec7939#.mkmc0ihgq)
 
 # Streaming
 
