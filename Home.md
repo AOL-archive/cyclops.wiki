@@ -48,6 +48,14 @@
 * [Maybe: A lazy tail-recursive version of Optional](https://medium.com/@johnmcclean/future-java-today-9eef0e4dd126#.7274sd23t)
 * [Xor : exclusive Or, a right biased Either type](https://github.com/aol/cyclops-react/wiki/Xor)
 
+## Product types
+
+* [Tuples from jOOλ](http://www.jooq.org/products/jOO%CE%BB/javadoc/0.9.11/org/jooq/lambda/tuple/package-frame.html): Javadoc linl
+
+## Product & Sum types
+
+* [Ior](https://github.com/aol/cyclops-react/wiki/Ior)
+
 # Streaming
 
 * [Streaming overview](https://github.com/aol/cyclops/wiki/Streams-in-cyclops-overview) : ReactiveSeq, Streamable and more
