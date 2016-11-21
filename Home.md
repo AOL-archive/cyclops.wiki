@@ -81,4 +81,5 @@
 
 #### Configuration
 
+* [React pools - elastic thread pools](https://github.com/aol/cyclops-react/wiki/ReactPools)
 * [Fine Tuning SimpleReact](https://github.com/aol/cyclops-react/wiki/Fine-tuning-SimpleReact)
