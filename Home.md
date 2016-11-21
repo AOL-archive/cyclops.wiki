@@ -10,6 +10,7 @@
 
 ## Plumbing Streams
 
+* [Queues explained](https://github.com/aol/cyclops-react/wiki/Queues-explained)
 * [Plumbing Streams with Queues, Topics and Signals](https://medium.com/@johnmcclean/plumbing-java-8-streams-with-queues-topics-and-signals-d9a71eafbbcc#.fbwoae34f)
 * [Agrona wait free Queues ](https://github.com/aol/cyclops-react/wiki/Agrona-Wait-Free-Queues)
 
@@ -28,6 +29,25 @@
 ### Operators
 
 * [Batching, time control, sharding, zipping](https://github.com/aol/cyclops-react/wiki/Batching,-Time-Control,-Sharding-and-Zipping-Operators)
+* [onFail](https://github.com/aol/cyclops-react/wiki/Error-handling-with-onFail)
+* [Event based : forEachWithError etc](https://github.com/aol/cyclops-react/wiki/Reactive-Tasks-:-reactive-streams-based-operators)
+
+#### The tutorial (with videos)
+
+* [getting started](https://medium.com/@johnmcclean/reactive-programming-with-java-8-and-simple-react-getting-started-b2e34a5f80db#.ablu1d3y4)
+* [error handling]
+* [filter /map/ reduce /flatMap]
+* [choosing a stream type]
+* [stream creation]
+* [pooling reactors]
+* [pull / push model]
+* [flow control]
+* [batching and chunking]
+* [sharding]
+* [zipping streams]
+* [firstOf, anyOf, allOf]
+* [stream operations]
+* [sequence operations]
 
 
 ### FutureStream concepts
