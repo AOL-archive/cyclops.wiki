@@ -2,7 +2,7 @@
 
 ## Why?
 
-CompletableFuture has a non-standard API, FutureW provides a more standard API with all of cyclops-react advanced features.
+CompletableFuture has a non-standard API, FutureW provides a more standard API and implements the same interfaces as other non-scalar control types such as Maybe or Eval (including Functor, MonadicValue, ApplicativeFunctor).
 
 ### Stream
 
