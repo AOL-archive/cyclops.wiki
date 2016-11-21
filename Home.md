@@ -24,7 +24,8 @@
 
 * [Built-in Visitor pattern](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
 * [Structural Pattern matching](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/pattern-matching.adoc)
-* [Straightforward Structural Pattern Matching](https://medium.com/about-java/straightforward-structural-pattern-matching-d77155bac8da#.ibyghe671)
+* [Matchables pre-canned matching](https://github.com/aol/cyclops-react/wiki/Matchables)
+* [Straightforward Structural Pattern Matching](https://medium.com/about-java/straightforward-structural-pattern-matching-d77155bac8da#.ibyghe671) - blog post
 
 # Control Structures
 
