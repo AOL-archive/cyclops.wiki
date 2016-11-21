@@ -13,6 +13,7 @@
 
 * [Working with Lambdas](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/lambdas.adoc)
 * [Fluent Functions in cyclops](https://medium.com/@johnmcclean/can-we-make-working-with-functions-easier-in-java-8-81ed9d1050f2#.ebtvdy31s) - blog post
+* [Convertable mixin](https://github.com/aol/cyclops/wiki/cyclops-closures-:-Convertable-mixin)
 * [Memoization](https://github.com/aol/cyclops/wiki/Caching-method-calls)
 * [Partial Application](https://github.com/aol/cyclops/wiki/cyclops-functions-:-Partial-Application)
 * [Exception Softener](https://github.com/aol/cyclops/wiki/cyclops-invoke-dynamic-:-ExceptionSoftener)
