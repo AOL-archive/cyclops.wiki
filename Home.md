@@ -9,11 +9,18 @@
 * [Optimizing cyclops-react Streams](https://medium.com/@johnmcclean/optimizing-simple-react-streams-30b6929fafeb#.dfdqwc7tv)
 * [Fast Futures and Fast Future Pooling](https://github.com/aol/cyclops-react/wiki/FastFutures-and-FastFuture-Pooling) : Fast Futures ~2.5 faster than CompletableFutures in LazyFutureStreams
 
+## Pushing data into Streams
+
+* [StreamSource](https://github.com/aol/cyclops-react/wiki/StreamSource) for pushable Streams
+
 ## Plumbing Streams
 
 * [Queues explained](https://github.com/aol/cyclops-react/wiki/Queues-explained)
+* [Signals explained](https://github.com/aol/cyclops-react/wiki/Signals-Explained)
+* [Topics explained](https://github.com/aol/cyclops-react/wiki/Topics-Explained)
 * [Plumbing Streams with Queues, Topics and Signals](https://medium.com/@johnmcclean/plumbing-java-8-streams-with-queues-topics-and-signals-d9a71eafbbcc#.fbwoae34f)
 * [Agrona wait free Queues ](https://github.com/aol/cyclops-react/wiki/Agrona-Wait-Free-Queues)
+* [Wait strategies for working with Wait Free Queues](https://github.com/aol/cyclops-react/wiki/Wait-Strategies-for-working-with-Wait-Free-Queues)
 
 ### Backpressure
 
@@ -34,6 +41,9 @@
 * [onFail](https://github.com/aol/cyclops-react/wiki/Error-handling-with-onFail)
 * [Event based : forEachWithError etc](https://github.com/aol/cyclops-react/wiki/Reactive-Tasks-:-reactive-streams-based-operators)
 * [For comprehensions](https://github.com/aol/cyclops-react/wiki/for-comprehensions-within-a-Stream)
+* [Retry](https://github.com/aol/cyclops-react/wiki/Retry-functionality-in-SimpleReact)
+* [Take, Skip and Sample](https://github.com/aol/cyclops-react/wiki/Take,-Skip-and-Sample)
+* [Scheduling](https://github.com/aol/cyclops-react/wiki/Scheduling-Streams)
 
 #### The tutorial (with videos)
 
@@ -66,6 +76,9 @@
 
 ### FutureStream concepts
 
+* [Understanding LazyFutureStreams behavior](https://github.com/aol/cyclops-react/wiki/Understanding-LazyFutureStreams-behaviour)
+* [Quick overview of SimpleReactStream](https://github.com/aol/cyclops-react/wiki/What-does-SimpleReact-do%3F)
+* [Understanding the push-pull model of FutureStreams](https://github.com/aol/cyclops-react/wiki/Understanding-the-pull---push-model-of-simple-react)
 * [FutureStream comparison matrix](https://github.com/aol/cyclops-react/wiki/Feature-comparison-matrix) : note EagerFutureStream is discontinued
 
 #### Performance
@@ -83,3 +96,5 @@
 
 * [React pools - elastic thread pools](https://github.com/aol/cyclops-react/wiki/ReactPools)
 * [Fine Tuning SimpleReact](https://github.com/aol/cyclops-react/wiki/Fine-tuning-SimpleReact)
+* [Sharing a forkJoinPool with Parallel Streams](https://github.com/aol/cyclops-react/wiki/Sharing-a-ForkJoinPool-with-ParallelStreams) - info purposes, don't do this!
+* [Separating task executors](https://github.com/aol/cyclops-react/wiki/Separating-Task-Executors)
