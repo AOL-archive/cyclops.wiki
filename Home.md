@@ -10,11 +10,12 @@
 
 ## Plumbing Streams
 
+* [Plumbing Streams with Queues, Topics and Signals](https://medium.com/@johnmcclean/plumbing-java-8-streams-with-queues-topics-and-signals-d9a71eafbbcc#.fbwoae34f)
 * [Agrona wait free Queues ](https://github.com/aol/cyclops-react/wiki/Agrona-Wait-Free-Queues)
 
 ### Backpressure
 
-[Applying Backpressure across Streams](https://medium.com/@johnmcclean/applying-back-pressure-across-streams-f8185ad57f3a#.szymzi9nj)
+* [Applying Backpressure across Streams](https://medium.com/@johnmcclean/applying-back-pressure-across-streams-f8185ad57f3a#.szymzi9nj)
 
 
 ## FutureStreams
@@ -24,11 +25,24 @@
 * [A simple API (simple-react) and a rich api (LazyFutureStream](https://github.com/aol/cyclops-react/wiki/A-simple-API,-and-a-Rich-API)
 * [Asynchronous terminal operations](https://github.com/aol/cyclops-react/wiki/Asynchronous-terminal-operations)
 
+### Operators
+
+* [Batching, time control, sharding, zipping](https://github.com/aol/cyclops-react/wiki/Batching,-Time-Control,-Sharding-and-Zipping-Operators)
+
+
 ### FutureStream concepts
+
+#### Performance auto-optimization
+
+* [Automatic optimization](https://github.com/aol/cyclops-react/wiki/Automatic-Optimization-%5BautoOptimize%5D)
 
 #### Performance : sync vs async
 
 * [Async vs sync **future** execution](https://github.com/aol/cyclops-react/wiki/async-and-sync-execution)
+
+#### Performance memoization (caching)
+
+* [Automemoize](https://github.com/aol/cyclops-react/wiki/autoMemoize-(automatic-caching))
 
 #### Acting on Futures or Acting on Results
 
