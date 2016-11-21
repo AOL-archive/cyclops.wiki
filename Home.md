@@ -28,9 +28,10 @@
 
 # Control Structures
 
-##
+## MonadicValues
 
 * [FutureW - a better CompletableFuture API](https://github.com/aol/cyclops-react/wiki/FutureW)
+* [Eval - monadic, tail recursive, lazy evaluation with caching](https://github.com/aol/cyclops-react/wiki/Eval)
 
 ## Recursion
 
