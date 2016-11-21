@@ -50,6 +50,7 @@
 ## Sum Types (Try, Xor, Maybe, FeatureToggle]
 
 * [Try functional exception handling for Java 8](https://github.com/aol/cyclops/wiki/Try-:-functional-exception-handling-for-Java-8)
+* [Why cyclops-react Try](http://softwareengineering.stackexchange.com/a/319440/229756)
 * [Try examples](https://github.com/aol/cyclops/wiki/Try-examples)
 * [When Functional Try outperforms Try / Catch](https://medium.com/@johnmcclean/when-functional-try-outperforms-try-catch-c44e83ec7939#.mkmc0ihgq)
 * [Feature Toggling](https://github.com/aol/cyclops/wiki/Enable-and-disable-production-features)
