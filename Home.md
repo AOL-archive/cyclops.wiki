@@ -7,6 +7,7 @@
 ## Performance
 
 * [Optimizing cyclops-react Streams](https://medium.com/@johnmcclean/optimizing-simple-react-streams-30b6929fafeb#.dfdqwc7tv)
+* [Fast Futures and Fast Future Pooling](https://github.com/aol/cyclops-react/wiki/FastFutures-and-FastFuture-Pooling) : Fast Futures ~2.5 faster than CompletableFutures in LazyFutureStreams
 
 ## Plumbing Streams
 
@@ -62,18 +63,18 @@
 
 ### FutureStream concepts
 
-#### Performance auto-optimization
+* [FutureStream comparison matrix](https://github.com/aol/cyclops-react/wiki/Feature-comparison-matrix) : note EagerFutureStream is discontinued
+
+#### Performance
 
 * [Automatic optimization](https://github.com/aol/cyclops-react/wiki/Automatic-Optimization-%5BautoOptimize%5D)
-
-#### Performance : sync vs async
-
 * [Async vs sync **future** execution](https://github.com/aol/cyclops-react/wiki/async-and-sync-execution)
-
-#### Performance memoization (caching)
-
 * [Automemoize](https://github.com/aol/cyclops-react/wiki/autoMemoize-(automatic-caching))
 
 #### Acting on Futures or Acting on Results
 
 * [Acting on Futures](https://github.com/aol/cyclops-react/wiki/Acting-on-Futures-(actOnFutures-operator))
+
+#### Configuration
+
+* [Fine Tuning SimpleReact](https://github.com/aol/cyclops-react/wiki/Fine-tuning-SimpleReact)
