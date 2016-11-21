@@ -50,7 +50,8 @@
 
 ## Product types
 
-* [Tuples from jOOλ](http://www.jooq.org/products/jOO%CE%BB/javadoc/0.9.11/org/jooq/lambda/tuple/package-frame.html): Javadoc linl
+* [Tuples from jOOλ](http://www.jooq.org/products/jOO%CE%BB/javadoc/0.9.11/org/jooq/lambda/tuple/package-frame.html): Javadoc link. cyclops-react extends jooλ
+* [Power Tuples independent cyclops module](https://github.com/aol/cyclops/wiki/Power-Tuples)
 
 ## Product & Sum types
 
