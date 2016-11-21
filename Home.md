@@ -22,7 +22,8 @@
 
 ## FutureStreams
 
-* [simple-react overview](https://github.com/aol/cyclops-react/wiki/1.-simple-react-overview)
+* [LazyFutureStream overview](https://github.com/aol/cyclops-react/wiki/LazyFutureStream) : A powerful API for infinite parallel Streaming
+* [SimpleReactStream overview](https://github.com/aol/cyclops-react/wiki/1.-simple-react-overview) : an easy to use API for finite eager parellel Streaming
 * [LazyFutureStream & reactive-streams](https://github.com/aol/cyclops-react/wiki/A-Reactive-Streams-Publisher-or-Subscriber)
 * [A simple API (simple-react) and a rich api (LazyFutureStream](https://github.com/aol/cyclops-react/wiki/A-simple-API,-and-a-Rich-API)
 * [Asynchronous terminal operations](https://github.com/aol/cyclops-react/wiki/Asynchronous-terminal-operations)
