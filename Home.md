@@ -11,6 +11,7 @@
 
 # Functions
 
+* [Fluent Functions in cyclops](https://medium.com/@johnmcclean/can-we-make-working-with-functions-easier-in-java-8-81ed9d1050f2#.ebtvdy31s)
 * [Working with Lambdas](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/lambdas.adoc)
 * [Memoization](https://github.com/aol/cyclops/wiki/Caching-method-calls)
 * [Partial Application](https://github.com/aol/cyclops/wiki/cyclops-functions-:-Partial-Application)
