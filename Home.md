@@ -61,6 +61,7 @@
 * [Feature Toggling](https://github.com/aol/cyclops/wiki/Enable-and-disable-production-features)
 * [Feature Toggling with cyclops](https://medium.com/@johnmcclean/feature-toggling-with-cyclops-a29d1eead62c#.gqc0z6b2h) Blog post
 * [Maybe: A lazy tail-recursive version of Optional](https://medium.com/@johnmcclean/future-java-today-9eef0e4dd126#.7274sd23t)
+* [Validator : lazy active validator, works with Xor](https://github.com/aol/cyclops-react/wiki/Validator)
 * [Xor : exclusive Or, a right biased Either type](https://github.com/aol/cyclops-react/wiki/Xor)
 
 ## Product types
