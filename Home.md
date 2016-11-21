@@ -32,6 +32,7 @@
 * [Batching, time control, sharding, zipping](https://github.com/aol/cyclops-react/wiki/Batching,-Time-Control,-Sharding-and-Zipping-Operators)
 * [onFail](https://github.com/aol/cyclops-react/wiki/Error-handling-with-onFail)
 * [Event based : forEachWithError etc](https://github.com/aol/cyclops-react/wiki/Reactive-Tasks-:-reactive-streams-based-operators)
+* [For comprehensions](https://github.com/aol/cyclops-react/wiki/for-comprehensions-within-a-Stream)
 
 #### The tutorial (with videos)
 
@@ -52,6 +53,7 @@
 
 #### Examples
 
+* [Getting started example](https://github.com/aol/cyclops-react/wiki/Getting-started-with-a-simple-example)
 * [Building a non-blocking NIO Rest Client](https://github.com/aol/cyclops-react/wiki/Example-:-Building-a-non-blocking-NIO-rest-client)
 * [Bulk loading files](https://github.com/aol/cyclops-react/wiki/Example-:-Bulk-loading-files)
 * [Converting examples from RxJava](https://github.com/aol/cyclops-react/wiki/Example-:-Converting-examples-from-RxJava)
