@@ -28,6 +28,10 @@
 
 # Control Structures
 
+##
+
+* [FutureW - a better CompletableFuture API](https://github.com/aol/cyclops-react/wiki/FutureW)
+
 ## Recursion
 
 * [Trampoline](https://github.com/aol/cyclops/wiki/Trampoline-:-Stackless-Recursion-for-Java-8)
