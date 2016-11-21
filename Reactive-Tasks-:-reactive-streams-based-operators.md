@@ -30,7 +30,8 @@ LazyFutureStream.of(1,2,3,4)
 
 The forEachEvent operator is similar to forEachWithErrors but also accepts a Runnable that is run when the Stream has been completely consumed.
 
-#### forEachEvent with a SequenceM
+#### forEachEvent with a LazyFutureStream
+
 ```java
 Closeable resource;
 List<Integer> list = new ArrayList<>();
@@ -77,7 +78,7 @@ assertThat(list.size(),equalTo(3));
 
 forEachXWithErrors allows users to consume only a specified amount of data from the Stream, returning a reactive-streams Subscription object that in turn allows more data to be consumed as needed. The forEachXWithErrors operator allows users to iterate over a Stream providing a consumer for the elements for the Stream a lá Stream.forEach, and a consumer for the errors produced while processing the Stream.
 
-####  forEachWithError with a SequenceM
+####  forEachWithError with a LazyFutureStream
 
 ```java
 List<Integer> list = new ArrayList<>();
