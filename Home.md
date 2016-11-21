@@ -3,6 +3,9 @@
 * [Adding cyclops-react dependency](https://github.com/aol/cyclops-react/wiki/Adding-cyclops-react-as-a-dependency)
 * [Adding the legacy cyclops-modules](https://github.com/aol/cyclops/wiki/A-guide-to-using-cyclops-as-independent-modules)
 
+# Some common features
+* [custom conversions and operators](https://github.com/aol/cyclops-react/wiki/Custom-operators-and-type-conversions) Available on all types.
+
 # Collections
 
 * [Working with persistent and mutable collections](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/Collections.adoc)
