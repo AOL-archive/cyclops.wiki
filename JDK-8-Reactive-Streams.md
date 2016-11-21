@@ -1,3 +1,5 @@
+Derprecated use - SeqSubscriber to subscribe to reactive-streams Publishers and generate a Stream. ReactiveSeq or StreamUtils to turn a JDK 8 Stream into a publisher.
+
 ###  Reactive Streams Publisher 
 
 simple-react v0.98 includes a synchronous Reactive Streams Publisher for both LazyFutureStreams and JDK 8 Streams. The synchronous publisher, publishes Reactive Streams events on the calling thread.
