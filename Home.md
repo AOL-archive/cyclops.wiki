@@ -76,6 +76,7 @@
 
 #### Acting on Futures or Acting on Results
 
+* [Operating on futures](https://github.com/aol/cyclops-react/wiki/LazyFutureStream-operations-on-underlying-futures)
 * [Acting on Futures](https://github.com/aol/cyclops-react/wiki/Acting-on-Futures-(actOnFutures-operator))
 
 #### Configuration
