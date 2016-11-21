@@ -58,6 +58,7 @@
 
 ## ReactiveSeq (powerful sequential Streaming)
 
+* [Scheduling Streams](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Scheduling-Streams-(ReactiveSeq,--jOO%CE%BB--Javaslang-JDK)
 * [Asynchronous execution](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Asynchronous-Terminal-Operations)
 
 ## FutureStreams
