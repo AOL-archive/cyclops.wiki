@@ -12,18 +12,23 @@
 * [Utilities for working with Functions](https://github.com/aol/cyclops/wiki/Utilities-for-working-with-Java-8-Functions)
 * [Memoization, Currying, Uncurrying and Type inferencing](https://github.com/aol/cyclops/wiki/Memoisation,-Currying,-Uncurrying-and-Type-Inferencing)
 
-# Recursion
+# Control Structures
+
+## Recursion
 
 * [Trampoline](https://github.com/aol/cyclops/wiki/Trampoline-:-Stackless-Recursion-for-Java-8)
 * [Trampolining: a practical guide for awesome Java Developers](https://medium.com/@johnmcclean/trampolining-a-practical-guide-for-awesome-java-developers-4b657d9c3076#.ecg7agr07)
 
-# Try : functional error handling
+## Sum types (one of x, on or off)
 
 * [Try functional exception handling for Java 8](https://github.com/aol/cyclops/wiki/Try-:-functional-exception-handling-for-Java-8)
 * [Try examples](https://github.com/aol/cyclops/wiki/Try-examples)
 * [When Functional Try outperforms Try / Catch](https://medium.com/@johnmcclean/when-functional-try-outperforms-try-catch-c44e83ec7939#.mkmc0ihgq)
+* [Feature Toggling](https://github.com/aol/cyclops/wiki/Enable-and-disable-production-features)
 
 # Streaming
+
+* [Streaming overview](https://github.com/aol/cyclops/wiki/Streams-in-cyclops-overview) : ReactiveSeq, Streamable and more
 
 ## Performance
 
@@ -33,6 +38,10 @@
 ## Pushing data into Streams
 
 * [StreamSource](https://github.com/aol/cyclops-react/wiki/StreamSource) for pushable Streams
+
+## Repeatable Streams (Streamable)
+
+* [Streamable](https://github.com/aol/cyclops/wiki/Mixins-:-Streamable)
 
 ## Plumbing Streams
 
@@ -47,6 +56,9 @@
 
 * [Applying Backpressure across Streams](https://medium.com/@johnmcclean/applying-back-pressure-across-streams-f8185ad57f3a#.szymzi9nj)
 
+## ReactiveSeq (powerful sequential Streaming)
+
+* [Asynchronous execution](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Asynchronous-Terminal-Operations)
 
 ## FutureStreams
 
