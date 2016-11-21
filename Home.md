@@ -79,6 +79,7 @@
 * [Scheduling Streams](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Scheduling-Streams-(ReactiveSeq,--jOO%CE%BB--Javaslang-JDK))
 * [Scheduling Streams example](https://medium.com/@johnmcclean/how-to-schedule-emission-from-a-stream-in-java-aa2dafda7c07#.6se0q2fpw) blog post
 * [Asynchronous execution](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Asynchronous-Terminal-Operations)
+* [For comprehensions](https://github.com/aol/cyclops/wiki/cyclops-streams---ReactiveSeq---for-comprehension-operators-(forEach2,-forEach3))
 * [ReactiveSeq examples](https://github.com/aol/cyclops/wiki/cyclops-streams-%3A-Streaming-examples/_edit)
 
 ## FutureStreams
@@ -171,7 +172,10 @@ cyclops-react has a number of abstractions for working with Monads
 
 # For Comprehensions
 
+Using the cyclops-react Do builder (prefer control.For) to the lower level Do.
+
 * [Extensible for comprehensions](https://github.com/aol/cyclops/wiki/Extensible-For-Comprehensions-for-Java-8) : used to build type specific For Comprehensions elsewhere
+* [For Comprehensions explained](https://github.com/aol/cyclops/wiki/For-Comprehensions-Explained)
 * [The neophytes guide to Java 8 : Welcome to the Future](https://medium.com/@johnmcclean/neophytes-guide-to-java-8-welcome-to-the-future-83f432ce82a9#.imr0kl369) - the syntax is better today
 * [Dependency injection with the Reader monad](https://medium.com/@johnmcclean/dependency-injection-using-the-reader-monad-in-java8-9056d9501c75#.gx6jrizbx) - cyclops now has it's own Reader monad.
 
