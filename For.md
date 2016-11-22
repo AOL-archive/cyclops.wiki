@@ -24,10 +24,11 @@ If we want to extract the persons name and zip, but only where the zip is presen
 ```java
 import static com.aol.cyclops.control.For.Publishers.each2;
 
-Maybe<String> nameAndZip = each2(person::getAddress,
-                                 Address:getZip,
-                                 (person,zip)->"Name:"p.getName()+"\nzip"+zip)
-                           .toMaybe();
+String nameAndZip = each2(person::getAddress,
+                          Address:getZip,
+                          (person,zip)-> "Name:" + person.getName()
+                                                 + "\nzip" + zip)
+                          .orElse("N/A");
 ```
 
 ### Example : merging Streams
