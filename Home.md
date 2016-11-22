@@ -46,6 +46,7 @@
 ## Lazy Evaluation
 
 * [Eval - monadic, tail recursive, lazy evaluation with caching](https://github.com/aol/cyclops-react/wiki/Eval)
+* [Brief introduction to Eval](https://docs.google.com/presentation/d/1vqaangBCl9ibzewE7KXzMhevjmMWBrAgJixi5cOqb_A/edit?usp=sharing)
 
 ## Recursion
 
@@ -191,8 +192,7 @@
 
 # AnyM - a functor for Monads
 
-* AnyMValue a monad for monadic values
-* AnyMSeq a monad for non-scalar monads
+AnyMValue a monad for monadic values. AnyMSeq a monad for non-scalar monads.
 
 * [AnyM intro](https://github.com/aol/cyclops-react/wiki/AnyM)
 * [AnyM creational methods](https://github.com/aol/cyclops/wiki/cyclops-moand-api-:-Creating-an-instanceof-AnyM)
