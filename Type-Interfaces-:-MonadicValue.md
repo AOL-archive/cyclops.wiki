@@ -1,4 +1,4 @@
-# The Visitable interface
+# The MonadicValue interface
 
 A [MonadicValue](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/types/MonadicValue.html) represents a Value that is also a monad. It has two sub-interfaces MonadicValue1 and MonadicValue2 which define flatMap methods for Monads with 1 type parameter and 2 type parameters respectively.
 
