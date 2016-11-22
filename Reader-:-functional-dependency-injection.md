@@ -1,6 +1,6 @@
 # Reader monad
 
-The Reader class allows us to transform functions, by composing them.
+The [Reader](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/control/Reader.html) class allows us to transform functions, by composing them.
 
 E.g given two functions, one that maps from T to R and another from R to R1..
 
@@ -51,3 +51,86 @@ class Service{
      }
 }
 ```
+
+### Further Reading
+
+For a more detailed example of how to use the Reader monad for dependency injection see [Dependency Injection using the Reader Monad in Java 8 ](https://medium.com/@johnmcclean/dependency-injection-using-the-reader-monad-in-java8-9056d9501c75#.s1mc28k4r)
+
+The current code for implementing the examples looks like this 
+
+```java
+          UserRepositoryImpl repo = new UserRepositoryImpl();
+	
+	
+	public Map<String,String> userInfo(String username) {
+		return run(new UserInfo().userInfo(username));
+	 }
+	private Map<String,String>  run( Reader<UserRepository, Map<String,String> > reader){
+			return reader.apply(repo);
+	}
+
+        static class UserInfo implements Users {
+
+	public Reader<UserRepository,Map<String,String>> userInfo(String username) {
+	   
+		For.reader(findUser(username))
+		   .reader(user ->getUser(user.getSupervisor().getId()))
+		 		.yield(user -> boss -> "user:"+username+" boss is "+boss.getName());
+		
+		
+		return For.reader(findUser(username))
+				 .reader(user -> getUser(user.getSupervisor().getId()))
+				 .yield(user -> boss -> buildMap(user,boss)).unwrap();
+		
+		
+	}
+
+	private Map<String,String>  buildMap(User user, User boss) {
+		return new HashMap<String,String> (){{
+				put("fullname",user.getName());
+				put("email",user.getEmail());
+				put("boss",boss.getName());
+				
+		}};
+	}
+       }
+      static interface Users {
+
+
+	 default  Reader<UserRepository,User> getUser(Integer id){
+	    return FluentFunctions.of( userRepository -> userRepository.get(id));
+	 }
+
+	 default Reader<UserRepository,User> findUser(String username) {
+		 return FluentFunctions.of(userRepository ->  userRepository.find(username));
+	 }
+	   
+	  
+	 
+        }
+	static class UserRepositoryImpl implements UserRepository{
+		int count = 0;
+		User boss = new User(10,"boss","boss@user.com",null);
+		@Override
+		public User get(int id) {
+			if(id==boss.getId())
+				return boss;
+			return new User(id,"user"+id,"user"+id+"@user.com",boss);
+		}
+
+		@Override
+		public User find(String username) {
+			return new User(count++,username,username+"@user.com",boss);
+		}
+		
+	}
+        @Value
+        public class User {
+	       int id;
+	       String name;
+	       String email;
+	       User supervisor;
+	
+         }
+```
+
