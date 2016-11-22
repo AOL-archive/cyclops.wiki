@@ -126,6 +126,11 @@ AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for 
 
 * [For intro](https://github.com/aol/cyclops-react/wiki/For)
 
+Related : For Comprehensions in Scala
+
+* [Sequence comprehensions in Scala](http://docs.scala-lang.org/tutorials/tour/sequence-comprehensions.html)
+* [How does Yield work?](http://docs.scala-lang.org/tutorials/FAQ/yield.html)
+
 # <a name="streaming">Streaming
 
 * [Streaming overview](https://github.com/aol/cyclops/wiki/Streams-in-cyclops-overview) : ReactiveSeq, Streamable and more
