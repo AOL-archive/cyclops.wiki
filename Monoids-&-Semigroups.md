@@ -25,7 +25,7 @@ The Monoid interface extends Semigroup but adds an additional method to get the 
 The [Monoids](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/Monoids.html) class defines a large number of Monoids including int multiplication which looks like this
 
 ```java
-static Monoid<Integer> intMult =  Monoid.of(1, Semigroups.intSum);
+static Monoid<Integer> intMult =  Monoid.of(1, Semigroups.intMult);
 ```
 
 The definition of a Monoid fits the interface used for folding / reduction in sequential data-structures such as Streams perfectly, and cyclops-react types will accept a Monoid object there.
