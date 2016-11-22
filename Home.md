@@ -250,6 +250,7 @@ AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for 
 * [OptionalT example](https://github.com/aol/cyclops-react/wiki/OptionalT)
 * [MaybeT example](https://github.com/aol/cyclops-react/wiki/MaybeT)
 * [FutureWT example](https://github.com/aol/cyclops-react/wiki/FutureWT)
+* [CompletableFutureT](https://github.com/aol/cyclops-react/wiki/CompletableFutureT)
 
 # <a name="forComp">For Comprehension Mechanics
 
