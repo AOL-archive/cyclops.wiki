@@ -17,6 +17,10 @@ OptionalTSeq represents an Optional that is nested inside another monad that res
 
 ### Other monad transformers in Cyclops
 
+* [MaybeT](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/control/monads/transformers/MaybeT.html)
+* [XorT](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/control/monads/transformers/XorT.html)
+* [CompletableFutureT](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/control/monads/transformers/CompletableFutureT.html)
+* [FutureWT](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/control/monads/transformers/FutureWT.html)
 * [StreamT](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/control/monads/transformers/StreamT.html)
 * [StreamableT](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/control/monads/transformers/StreamableT.html)
 * [CompletableFutureT](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/control/monads/transformers/CompletableFutureT.html)
