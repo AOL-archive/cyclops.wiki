@@ -10,14 +10,21 @@ We can perform a For comprehension with a Filter over a Flux type (from Pivotal'
 import static com.aol.cyclops.control.For.Publishers.each2;
 
 ListX<Tuple2<Integer,Integer>>  list;
-ListX<Tuple2<Integer,Integer>>  list2;
+
 
 list = each2(Flux.range(1,10), 
-             i-> ReactiveSeq.iterate(i,a->a+1).limit(10),
+             i-> ReactiveSeq.iterate(i,a->a+1)
+                            .limit(10),
              (a,b)->a+b<10,
              Tuple::tuple)
        .toListX();
-        
+
+
+```
+Ultimately this is syntax sugar for the code below, where we perform a nested map operation inside a flatMap operation.
+
+```java   
+ListX<Tuple2<Integer,Integer>>  list2;  
 list2 = Flux.range(1,10)
             .flatMap(i-> ReactiveSeq.iterate(i,a->a+1)
                                     .limit(10)
