@@ -1,24 +1,24 @@
 - [Getting Started](#gettingStarted)
-- [Some common features](#)
-- [Collections](#)
-- [Functions](#)
-- [Pattern matching and the visitor pattern](#)
-- [Control Structures](#)
-	- [Combiners](#)
-	- [Asynchronous execution](#)
-	- [Lazy Evaluation](#)
-	- [Recursion](#)
-	- [Sum Types (Try, Xor, Maybe, FeatureToggle)](#)
-	- [Product types](#)
-	- [Product & Sum types](#)
-- [Streaming](#)
-	- [Performance](#)
-	- [Pushing data into Streams](#)
-	- [Repeatable Streams (Streamable)](#)
-	- [Plumbing Streams](#)
-		- [Backpressure](#)
-	- [ReactiveSeq (powerful sequential Streaming)](#)
-	- [FutureStreams](#)
+- [Some common features](#common)
+- [Collections](#collections)
+- [Functions](#functions)
+- [Pattern matching and the visitor pattern](#patternMatching)
+- [Control Structures](#control)
+	- [Combiners](#combiners)
+	- [Asynchronous execution](#asyncExec)
+	- [Lazy Evaluation](#lazyEval)
+	- [Recursion](#recursion)
+	- [Sum Types (Try, Xor, Maybe, FeatureToggle)](#sum)
+	- [Product types](#product)
+	- [Product & Sum types](#productAndSum)
+- [Streaming](#streaming)
+	- [Performance](#performance)
+	- [Pushing data into Streams](#pushing)
+	- [Repeatable Streams (Streamable)](#repeating)
+	- [Plumbing Streams](#plumbing)
+		- [Backpressure](#backpressure)
+	- [ReactiveSeq (powerful sequential Streaming)](#reactiveSeq)
+	- [FutureStreams](#futureStreams)
 		- [Operators](#)
 			- [The tutorial (with videos)](#)
 			- [Examples](#)
@@ -39,16 +39,16 @@
 * [Adding cyclops-react dependency](https://github.com/aol/cyclops-react/wiki/Adding-cyclops-react-as-a-dependency)
 * [Adding the legacy cyclops-modules](https://github.com/aol/cyclops/wiki/A-guide-to-using-cyclops-as-independent-modules)
 
-# Some common features
+# <a name="common">Some common features
 * [custom conversions and operators](https://github.com/aol/cyclops-react/wiki/Custom-operators-and-type-conversions) Available on all types.
 
-# Collections
+# <a name="collections">Collections
 
 * [Working with persistent and mutable collections](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/Collections.adoc)
 * [Lazy Extended Collections](https://medium.com/@johnmcclean/faster-lazy-extended-powerful-jdk-collections-5a519ab582ae#.m6cbebjs5) - Fast and powerful
 * [Extending JDK 8 Collections](https://medium.com/@johnmcclean/extending-jdk-8-collections-8ae8d43dd75e#.3grjedpnb)
 
-# Functions
+# <a name="functions">Functions
 
 * [Working with Lambdas](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/lambdas.adoc)
 * [Fluent Functions in cyclops](https://medium.com/@johnmcclean/can-we-make-working-with-functions-easier-in-java-8-81ed9d1050f2#.ebtvdy31s) - blog post
@@ -62,34 +62,34 @@
 * [Memoization, Currying, Uncurrying and Type inferencing](https://github.com/aol/cyclops/wiki/Memoisation,-Currying,-Uncurrying-and-Type-Inferencing)
 * [4 flavours of Java 8 Functons](https://medium.com/@johnmcclean/4-flavours-of-java-8-functions-6cafbcf5bb4f#.h29gipajc) Blog post
 
-# Pattern matching and the visitor pattern
+# <a name="patternMatching">Pattern matching and the visitor pattern
 
 * [Built-in Visitor pattern](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
 * [Structural Pattern matching](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/pattern-matching.adoc)
 * [Matchables pre-canned matching](https://github.com/aol/cyclops-react/wiki/Matchables)
 * [Straightforward Structural Pattern Matching](https://medium.com/about-java/straightforward-structural-pattern-matching-d77155bac8da#.ibyghe671) - blog post
 
-# Control Structures
+# <a name="control">Control Structures
 
-## Combiners
+## <a name="combiners">Combiners
 
 * [Monoids & Semigroups](https://github.com/aol/cyclops-react/wiki/Monoids-&-Semigroups)
 
-## Asynchronous execution
+## <a name="asyncExec">Asynchronous execution
 
 * [FutureW - a better CompletableFuture API](https://github.com/aol/cyclops-react/wiki/FutureW)
 
-## Lazy Evaluation
+## <a name="lazyEval">Lazy Evaluation
 
 * [Eval - monadic, tail recursive, lazy evaluation with caching](https://github.com/aol/cyclops-react/wiki/Eval)
 * [Brief introduction to Eval](https://docs.google.com/presentation/d/1vqaangBCl9ibzewE7KXzMhevjmMWBrAgJixi5cOqb_A/edit?usp=sharing)
 
-## Recursion
+## <a name="recursion">Recursion
 
 * [Trampoline](https://github.com/aol/cyclops/wiki/Trampoline-:-Stackless-Recursion-for-Java-8)
 * [Trampolining: a practical guide for awesome Java Developers](https://medium.com/@johnmcclean/trampolining-a-practical-guide-for-awesome-java-developers-4b657d9c3076#.ecg7agr07)
 
-## Sum Types (Try, Xor, Maybe, FeatureToggle)
+## <a name="sum">Sum Types (Try, Xor, Maybe, FeatureToggle)
 
 * [Try functional exception handling for Java 8](https://github.com/aol/cyclops/wiki/Try-:-functional-exception-handling-for-Java-8)
 * [Why cyclops-react Try](http://softwareengineering.stackexchange.com/a/319440/229756)
@@ -101,38 +101,38 @@
 * [Validator : lazy active validator, works with Xor](https://github.com/aol/cyclops-react/wiki/Validator)
 * [Xor : exclusive Or, a right biased Either type](https://github.com/aol/cyclops-react/wiki/Xor)
 
-## Product types
+## <a name="product">Product types
 
 * [Tuples from jOOλ](http://www.jooq.org/products/jOO%CE%BB/javadoc/0.9.11/org/jooq/lambda/tuple/package-frame.html): Javadoc link. cyclops-react extends jooλ
 * [Power Tuples independent cyclops module](https://github.com/aol/cyclops/wiki/Power-Tuples)
 
-## Product & Sum types
+## <a name="productAndSum">Product & Sum types
 
 * [Ior](https://github.com/aol/cyclops-react/wiki/Ior)
 
-# Streaming
+# <a name="streaming">Streaming
 
 * [Streaming overview](https://github.com/aol/cyclops/wiki/Streams-in-cyclops-overview) : ReactiveSeq, Streamable and more
 * [A rational : Java 8 Streams 10 missing features](https://medium.com/@johnmcclean/java-8-streams-10-missing-features-ec82ee90b6c0)
 
-## Performance
+## <a name="performance">Performance
 
 * [Optimizing cyclops-react Streams](https://medium.com/@johnmcclean/optimizing-simple-react-streams-30b6929fafeb#.dfdqwc7tv)
 * [Fast Futures and Fast Future Pooling](https://github.com/aol/cyclops-react/wiki/FastFutures-and-FastFuture-Pooling) : Fast Futures ~2.5 faster than CompletableFutures in LazyFutureStreams
 
-## Pushing data into Streams
+## <a name="pushing">Pushing data into Streams
 
 * [StreamSource](https://github.com/aol/cyclops-react/wiki/StreamSource) for pushable Streams
 * [Pipes event bus](https://github.com/aol/cyclops-react/wiki/Pipes-:-an-event-bus)
 * [Pushing data into Java 8 Streams](http://jroller.com/ie/entry/pushing_data_into_java_8) - blog entry
 * [Stackoverflow answer showing how to do it with Queues](http://stackoverflow.com/a/28967294)
 
-## Repeatable Streams (Streamable)
+## <a name="repeatable">Repeatable Streams (Streamable)
 
 * [Streamable](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Streamable)
 * [Streamable as a mixin](https://github.com/aol/cyclops/wiki/Mixins-:-Streamable)
 
-## Plumbing Streams
+## <a name="plumbing">Plumbing Streams
 
 * [Queues explained](https://github.com/aol/cyclops-react/wiki/Queues-explained)
 * [Signals explained](https://github.com/aol/cyclops-react/wiki/Signals-Explained)
@@ -141,11 +141,11 @@
 * [Agrona wait free Queues ](https://github.com/aol/cyclops-react/wiki/Agrona-Wait-Free-Queues)
 * [Wait strategies for working with Wait Free Queues](https://github.com/aol/cyclops-react/wiki/Wait-Strategies-for-working-with-Wait-Free-Queues)
 
-### Backpressure
+### <a name="backpressure">Backpressure
 
 * [Applying Backpressure across Streams](https://medium.com/@johnmcclean/applying-back-pressure-across-streams-f8185ad57f3a#.szymzi9nj)
 
-## ReactiveSeq (powerful sequential Streaming)
+## <a name="reactiveSeq">ReactiveSeq (powerful sequential Streaming)
 
 * [Scheduling Streams](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Scheduling-Streams-(ReactiveSeq,--jOO%CE%BB--Javaslang-JDK))
 * [Scheduling Streams example](https://medium.com/@johnmcclean/how-to-schedule-emission-from-a-stream-in-java-aa2dafda7c07#.6se0q2fpw) blog post
@@ -153,7 +153,7 @@
 * [For comprehensions](https://github.com/aol/cyclops/wiki/cyclops-streams---ReactiveSeq---for-comprehension-operators-(forEach2,-forEach3))
 * [ReactiveSeq examples](https://github.com/aol/cyclops/wiki/cyclops-streams-%3A-Streaming-examples/_edit)
 
-## FutureStreams
+## <a name="futureStreams">FutureStreams
 
 * [LazyFutureStream overview](https://github.com/aol/cyclops-react/wiki/LazyFutureStream) : A powerful API for infinite parallel Streaming
 * [SimpleReactStream overview](https://github.com/aol/cyclops-react/wiki/1.-simple-react-overview) : an easy to use API for finite eager parellel Streaming
