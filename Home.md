@@ -291,6 +291,9 @@ ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implemen
 
 * [ApplicativeFunctor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ApplicativeFunctor)
 * [Functor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Functor)
+* [MonadicValue](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue)
+* [MonadicValue1](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue1)
+* [MonadicValue2](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue2)
 * [To](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-To)
 * [Traversable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Traversable)
 * [Value](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Value)
