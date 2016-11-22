@@ -292,6 +292,7 @@ ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implemen
 * [Functor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Functor)
 * [ApplicativeFunctor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ApplicativeFunctor)
 * [Zippable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Zippable)
+* [Traversable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Traversable)
 * [To](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-To)
 
 # <a name="forComp">For Comprehension Mechanics
