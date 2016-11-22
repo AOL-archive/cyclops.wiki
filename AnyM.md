@@ -97,5 +97,6 @@ String type = AnyM.fromStream(Stream.of(10))
 # Further reading 
 
 Sebastian Milles has put together a blog entry where he converts an advanced algorithm from Haskell to Java using cyclops-react AnyM. 
+
 [Deterministic and Non-Deterministic Finite State Machines with Cyclops
 ](http://sebastian-millies.blogspot.de/2015/11/deterministic-and-non-deterministic.html)
