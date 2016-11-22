@@ -36,3 +36,24 @@ Stream.of(Maybe.of(2)).filter(eqv(Eval.now(2)));
 
 Maybe.just(2).filter(eqv(Eval.later(()->2)); //Maybe[2]
 ```
+
+We can use Predicates when Pattern Matching
+
+```java
+import static com.aol.cyclops.control.Matchable.otherwise;
+import static com.aol.cyclops.control.Matchable.then;
+import static com.aol.cyclops.control.Matchable.when;
+import static com.aol.cyclops.util.function.Predicates.*;
+
+Matchables.match2(100,2)
+          .matches(c->c.is(when(Predicates.greaterThan(50),Predicates.lessThan(10)), ()->"large and small"), ()->"not large and small")
+          .get();
+//"large and small"
+
+Matchables.url(new URL("http://www.aol.com/path?q=hello"))
+                                     .on$12_45()
+                                     .matches(c->c.is(when(eq("http"),in("www.aol.com","aol.com"),any(),not(eq("q=hello!"))), then("correct")),otherwise("miss"));
+       
+//Eval["correct"]
+
+```
