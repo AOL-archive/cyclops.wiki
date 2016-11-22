@@ -13,6 +13,7 @@
 	- [Product & Sum types](#productAndSum)
 	- [AnyM - a functor for Monads](#anyM)
 	- [For : for comprehensions api](#forApi)
+	- [Reader : Functional Dependency Injection](#reader)
 - [Streaming](#streaming)
 	- [Performance](#performance)
 	- [Pushing data into Streams](#pushing)
@@ -139,6 +140,10 @@ Related : For Comprehensions in Scala
 Compose your own
 
 * [Low level For Comprehensions](#forComp)
+
+## <a name="reader">Reader monad
+
+* [Reader functional dependency injection](https://github.com/aol/cyclops-react/wiki/Reader-:-functional-dependency-injection)
 
 # <a name="streaming">Streaming
 
