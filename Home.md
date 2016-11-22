@@ -33,7 +33,7 @@
 - [Low level For Comprehensions](#forComp)
 - [Higher Kinded Types](#hkt)
 - [Type classes](#typeClasses)
-- [Integrations](#integratons)
+- [Integrations](#integrations)
 - [Functional & Reactive Microservices](#microservices)
 
 # <a name="gettingStarted">Getting Started
