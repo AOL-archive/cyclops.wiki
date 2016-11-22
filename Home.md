@@ -229,10 +229,10 @@ Using the cyclops-react Do builder (prefer control.For) to the lower level Do.
 
 Integrations include
 
-* AnyM support
-* For comprehension support
-* Higher Kinded Type encodings for 3rd party libraries
-* Lazy / faster collections by taking advantage of strengths of each library
+1. AnyM support
+2. For comprehension support
+3. Higher Kinded Type encodings for 3rd party libraries
+4. Lazy / faster collections by taking advantage of strengths of each library
 
 * [Javaslang](https://github.com/aol/cyclops/blob/master/cyclops-javaslang/readme.md)
 * [Guava](https://github.com/aol/cyclops/blob/master/cyclops-guava/readme.md)
