@@ -225,6 +225,14 @@ Using the cyclops-react Do builder (prefer control.For) to the lower level Do.
 
 * [Type classes](https://github.com/aol/cyclops/wiki/Type-classes)
 
+# Integrations
+
+* [Javaslang](https://github.com/aol/cyclops/blob/master/cyclops-javaslang/readme.md)
+* [Guava](https://github.com/aol/cyclops/blob/master/cyclops-guava/readme.md)
+* [Functional Java](https://github.com/aol/cyclops/blob/master/cyclops-functionaljava/readme.md)
+* [RxJava](https://github.com/aol/cyclops/blob/master/cyclops-rx/readme.md)
+* [Reactor](https://github.com/aol/cyclops/blob/master/cyclops-reactor/readme.md)
+
 # Functional & Reactive Microservices
 
 * [Microserver : micro-reactive](https://github.com/aol/micro-server/blob/master/micro-reactive/readme.md)
