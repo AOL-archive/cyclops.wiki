@@ -41,7 +41,9 @@
 * [Adding the legacy cyclops-modules](https://github.com/aol/cyclops/wiki/A-guide-to-using-cyclops-as-independent-modules)
 
 # <a name="common">Some common features
+
 * [custom conversions and operators](https://github.com/aol/cyclops-react/wiki/Custom-operators-and-type-conversions) Available on all types.
+* [Predicates for filtering](https://github.com/aol/cyclops-react/wiki/Predicates)
 
 # <a name="collections">Collections
 
@@ -65,6 +67,7 @@
 
 
 
+
 # <a name="control">Control Structures
 
 ## <a name="patternMatching">Pattern matching and the visitor pattern
@@ -72,6 +75,7 @@
 * [Built-in Visitor pattern](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
 * [Structural Pattern matching](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/pattern-matching.adoc)
 * [Matchables pre-canned matching](https://github.com/aol/cyclops-react/wiki/Matchables)
+* [Predicates for guards](https://github.com/aol/cyclops-react/wiki/Predicates)
 * [Straightforward Structural Pattern Matching](https://medium.com/about-java/straightforward-structural-pattern-matching-d77155bac8da#.ibyghe671) - blog post
 
 ## <a name="combiners">Combiners
@@ -135,6 +139,7 @@ Related : For Comprehensions in Scala
 
 * [Streaming overview](https://github.com/aol/cyclops/wiki/Streams-in-cyclops-overview) : ReactiveSeq, Streamable and more
 * [A rational : Java 8 Streams 10 missing features](https://medium.com/@johnmcclean/java-8-streams-10-missing-features-ec82ee90b6c0)
+
 
 ## <a name="performance">Performance
 
