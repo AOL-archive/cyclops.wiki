@@ -84,3 +84,10 @@ String type = AnyM.fromStream(Stream.of(10))
 
 //"seq"
 ```
+
+## Converting to other types
+
+1. AnyM#unwrap will return the wrapped monad, in general this should only be used locally within the same method that the AnyM is created so we can be sure of it's type.
+2. AnyMValue#toXXXX, AnyMSeq#toXXX there are a large range of conversion operators available on the AnyMValue and AnyMSeq types that can convert AnyM's to JDK or cyclops-react monadic types
+3. AnyM#collect  JDK 8 collectors can be used to convert an AnyM from one type to another
+4. AnyM#to The to method allows both custom operators and custom converters to be used to convert an AnyM to another type
