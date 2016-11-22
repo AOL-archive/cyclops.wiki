@@ -31,6 +31,7 @@
 			- [Acting on Futures or Acting on Results](#fsActingOnFutures)
 			- [Configuration](#fsConfigruation)
 - [Monad transformers via AnyM](#monadTransformers)
+- [Type Interfaces in cyclops-react](#typeInterfaces)
 - [Low level For Comprehensions](#forComp)
 - [Higher Kinded Types](#hkt)
 - [Type classes](#typeClasses)
@@ -285,6 +286,10 @@ ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implemen
 * [MaybeT example](https://github.com/aol/cyclops-react/wiki/MaybeT)
 * [FutureWT example](https://github.com/aol/cyclops-react/wiki/FutureWT)
 * [CompletableFutureT](https://github.com/aol/cyclops-react/wiki/CompletableFutureT)
+
+#  <a name="typeInterfaces">Type Interfaces in cyclops-react
+
+* [Functor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Functor)
 
 # <a name="forComp">For Comprehension Mechanics
 
