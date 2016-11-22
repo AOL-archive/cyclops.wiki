@@ -12,6 +12,7 @@
 	- [Product types](#product)
 	- [Product & Sum types](#productAndSum)
 	- [AnyM - a functor for Monads](#anyM)
+	- [For : for comprehensions api](#forApi)
 - [Streaming](#streaming)
 	- [Performance](#performance)
 	- [Pushing data into Streams](#pushing)
@@ -121,6 +122,9 @@ AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for 
 * [AnyM for comprehensions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
 * [Introduction to the cyclops-monad API](https://medium.com/@johnmcclean/introducing-the-cyclops-monad-api-a7a6b7967f4d#.7r6hyotds)
 
+## <a name="forApi">For comprehension API
+
+* [For intro](https://github.com/aol/cyclops-react/wiki/For)
 
 # <a name="streaming">Streaming
 
