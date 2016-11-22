@@ -22,7 +22,7 @@ class Address{
 ```
 If we want to extract the persons name and zip, but only where the zip is present we could make use of Maybe#flatMap. With for comprehensions this becomes neater 
 ```java
-import static com.aol.cyclops.control.For.Publishers.each2;
+import static com.aol.cyclops.control.For.Values.each2;
 
 String nameAndZip = each2(person::getAddress,
                           Address:getZip,
