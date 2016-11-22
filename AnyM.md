@@ -17,7 +17,7 @@ AnyMValue<Integer> tryMonad = AnyM.fromTry(Try.success(20));
 AnyMValue<Integer> optMonad = AnyM.fromOptional(Optional.of(10));
 ```
 
-1. using flatMap (monad methods)
+* using flatMap (monad methods)
 
 ```java
 intMonad.flatMap(i->tryMonad.map(s->s+i))
@@ -25,7 +25,7 @@ intMonad.flatMap(i->tryMonad.map(s->s+i))
 
 //AnyMValue[60]
 ```
-2. using combine (Applicative Functor methods)
+* using combine (Applicative Functor methods)
 
 ```java
 intMonad.combine(tryMonad,s->(s+i)*2);
@@ -33,6 +33,54 @@ intMonad.combine(tryMonad,s->(s+i)*2);
 //AnyMValue[60]
 ```
 
+# Seq Example
+
+We can use AnyM to inject the ability to schedule emission from a Functional Java (or Javaslang Stream), for example 
+
+```java
+import static com.aol.cyclops.functionaljava.FJ.stream;
+
+
+stream(Stream.stream(1,2,3)).schedule("* * * * * ?", Executors.newScheduledThreadPool(1))
+                            .connect()
+                            .forEach(System.out::println)
+```
 ## Class diagram
 
 ![class hierarchy](https://cloud.githubusercontent.com/assets/9964792/20522600/11de4998-b0a9-11e6-800a-a17e311f4a3f.png)
+
+## The reason for the separation
+
+AnyM types need to accept AnyM as a return type from the transforming function in a flatMap operation. For monads that store a single value this means making a decision about what data to accept from non-scalar monads (monads that represent a sequence of values). Truncating the sequence may cause some runtime surprises for users, so we separated AnyM into AnyMValue and AnyMSeq.
+
+## AnyM::flatMapFirst
+
+If you wish to abstract across both Values and Sequences the method flatMapFirst method will only accept the first element from a sequence when performing a flattening transform into a value. E.g.
+
+```java
+AnyM.fromOptional(Optional.of(10))
+    .flatMapFirst(i->AnyM.fromStream(ReactiveSeq.range(0,i));
+
+//AnyM[0]
+
+AnyM.fromStream(Stream.of(10))
+    .flatMapFirst(i->AnyM.fromStream(ReactiveSeq.range(0,i));
+
+//AnyM[0..10]
+```
+
+## Converting from AnyM to AnyMValue / AnyMSeq
+
+The visit method on AnyM allows users to safely determine whether this AnyM type is a value or a seq (without instanceofing or casting) e.g.
+
+```java
+String type = AnyM.fromOptional(Optional.of(10))
+                  .visit(v->"value",s->"seq");
+
+//"value"
+
+String type = AnyM.fromStream(Stream.of(10))
+                  .visit(v->"value",s->"seq");
+
+//"seq"
+```
