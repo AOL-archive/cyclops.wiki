@@ -11,6 +11,7 @@
 	- [Sum Types (Try, Xor, Maybe, FeatureToggle)](#sum)
 	- [Product types](#product)
 	- [Product & Sum types](#productAndSum)
+        - [AnyM - a functor for Monads](#anyM)
 - [Streaming](#streaming)
 	- [Performance](#performance)
 	- [Pushing data into Streams](#pushing)
@@ -26,7 +27,6 @@
 			- [Performance](#fsPerformance)
 			- [Acting on Futures or Acting on Results](#fsActingOnFutures)
 			- [Configuration](#fsConfigruation)
-- [AnyM - a functor for Monads](#anyM)
 - [Monad transformers via AnyM](#monadTransformers)
 - [For Comprehensions](#forComp)
 - [Higher Kinded Types](#hkt)
@@ -109,6 +109,16 @@
 ## <a name="productAndSum">Product & Sum types
 
 * [Ior](https://github.com/aol/cyclops-react/wiki/Ior)
+
+## <a name="anyM">Abstract over monads
+
+AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for monadic values. AnyMSeq a monad for non-scalar monads.
+
+* [AnyM intro](https://github.com/aol/cyclops-react/wiki/AnyM)
+* [AnyM creational methods](https://github.com/aol/cyclops/wiki/cyclops-moand-api-:-Creating-an-instanceof-AnyM)
+* [AnyM for comprehensions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
+* [Introduction to the cyclops-monad API](https://medium.com/@johnmcclean/introducing-the-cyclops-monad-api-a7a6b7967f4d#.7r6hyotds)
+
 
 # <a name="streaming">Streaming
 
@@ -229,14 +239,6 @@
 * [Separating task executors](https://github.com/aol/cyclops-react/wiki/Separating-Task-Executors)
 
 
-# <a name="anyM">AnyM - a functor for Monads
-
-AnyMValue a monad for monadic values. AnyMSeq a monad for non-scalar monads.
-
-* [AnyM intro](https://github.com/aol/cyclops-react/wiki/AnyM)
-* [AnyM creational methods](https://github.com/aol/cyclops/wiki/cyclops-moand-api-:-Creating-an-instanceof-AnyM)
-* [AnyM for comprehensions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
-* [Introduction to the cyclops-monad API](https://medium.com/@johnmcclean/introducing-the-cyclops-monad-api-a7a6b7967f4d#.7r6hyotds)
 
 #  <a name="monadTransformers">Monad transformers via AnyM
 
