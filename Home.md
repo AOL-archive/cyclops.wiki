@@ -11,7 +11,7 @@
 	- [Sum Types (Try, Xor, Maybe, FeatureToggle)](#sum)
 	- [Product types](#product)
 	- [Product & Sum types](#productAndSum)
-        - [AnyM - a functor for Monads](#anyM)
+	- [AnyM - a functor for Monads](#anyM)
 - [Streaming](#streaming)
 	- [Performance](#performance)
 	- [Pushing data into Streams](#pushing)
