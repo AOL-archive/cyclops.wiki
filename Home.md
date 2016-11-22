@@ -189,10 +189,12 @@
 * [Separating task executors](https://github.com/aol/cyclops-react/wiki/Separating-Task-Executors)
 
 
-# AnyM - monad wrapper
+# AnyM - a functor for Monads
 
-cyclops-react has a number of abstractions for working with Monads
+* AnyMValue a monad for monadic values
+* AnyMSeq a monad for non-scalar monads
 
+* [AnyM intro](https://github.com/aol/cyclops-react/wiki/AnyM)
 * [AnyM creational methods](https://github.com/aol/cyclops/wiki/cyclops-moand-api-:-Creating-an-instanceof-AnyM)
 * [AnyM for comprehensions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
 * [Introduction to the cyclops-monad API](https://medium.com/@johnmcclean/introducing-the-cyclops-monad-api-a7a6b7967f4d#.7r6hyotds)
