@@ -8,6 +8,30 @@ We split the AnyM type into 2 sub-types AnyMValue and AnyMSeq. AnyMValue represe
 
 AnyM itself is not a monad, we can't safely represent the flatMap method on it, but it's two sub-types are. Both AnyMValue and AnyMSeq implement flatMap.
 
+## Value Example
+
+Use AnyM to combine Optionality (Optional) and Exception handling (Try). AnyM can be used to augment functionality missing from the original implementation (for example Applicative like combining in java.util.Optional or monadic flatMapping in guava's Optional).
+
+
+AnyMValue<Integer> tryMonad = AnyM.fromTry(Try.success(20));
+AnyMValue<Integer> optMonad = AnyM.fromOptional(Optional.of(10));
+
+1. using flatMap (monad methods)
+
+```java
+intMonad.flatMap(i->tryMonad.map(s->s+i))
+        .map(i->i*2);
+
+//AnyMValue[60]
+```
+2. using combine (Applicative Functor methods)
+
+```java
+intMonad.combine(tryMonad,s->(s+i)*2);
+       
+//AnyMValue[60]
+```
+
 ## Class diagram
 
 ![class hierarchy](https://cloud.githubusercontent.com/assets/9964792/20522600/11de4998-b0a9-11e6-800a-a17e311f4a3f.png)
