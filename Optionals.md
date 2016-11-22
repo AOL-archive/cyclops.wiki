@@ -54,3 +54,12 @@ private int add(int a, int b) {
 }
 ```
 
+```java
+
+Optionals.combine(Optional.of(10),Optional.of(20), this::add)
+//Optional[30]
+
+private int add(int a, int b) {
+       return a + b;
+}
+```
