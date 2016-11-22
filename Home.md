@@ -19,20 +19,20 @@
 		- [Backpressure](#backpressure)
 	- [ReactiveSeq (powerful sequential Streaming)](#reactiveSeq)
 	- [FutureStreams](#futureStreams)
-		- [Operators](#)
-			- [The tutorial (with videos)](#)
-			- [Examples](#)
-		- [FutureStream concepts](#)
-			- [Performance](#)
-			- [Acting on Futures or Acting on Results](#)
-			- [Configuration](#)
-- [AnyM - a functor for Monads](#)
-- [Monad transformers via AnyM](#)
-- [For Comprehensions](#)
-- [Higher Kinded Types](#)
-- [Type classes](#)
-- [Integrations](#)
-- [Functional & Reactive Microservices](#)
+		- [Operators](#fsOperators)
+			- [The tutorial (with videos)](#fsTutorial)
+			- [Examples](#fsExamples)
+		- [FutureStream concepts](#fsConcepts)
+			- [Performance](#fsPerformance)
+			- [Acting on Futures or Acting on Results](#fsActingOnFutures)
+			- [Configuration](#fsConfigruation)
+- [AnyM - a functor for Monads](#anyM)
+- [Monad transformers via AnyM](#monadTransformers)
+- [For Comprehensions](#forComp)
+- [Higher Kinded Types](#hkt)
+- [Type classes](#typeClasses)
+- [Integrations](#integratons)
+- [Functional & Reactive Microservices](#microservices)
 
 # <a name="gettingStarted">Getting Started
 
@@ -161,7 +161,7 @@
 * [A simple API (simple-react) and a rich api (LazyFutureStream](https://github.com/aol/cyclops-react/wiki/A-simple-API,-and-a-Rich-API)
 * [Asynchronous terminal operations](https://github.com/aol/cyclops-react/wiki/Asynchronous-terminal-operations)
 
-### Operators
+### <a name="fsOperators">Operators
 
 * [Batching, time control, sharding, zipping](https://github.com/aol/cyclops-react/wiki/Batching,-Time-Control,-Sharding-and-Zipping-Operators)
 * [onFail](https://github.com/aol/cyclops-react/wiki/Error-handling-with-onFail)
@@ -171,7 +171,7 @@
 * [Take, Skip and Sample](https://github.com/aol/cyclops-react/wiki/Take,-Skip-and-Sample)
 * [Scheduling](https://github.com/aol/cyclops-react/wiki/Scheduling-Streams)
 
-#### The tutorial (with videos)
+#### <a name="fsTutorial">The tutorial (with videos)
 
 * [getting started](https://medium.com/@johnmcclean/reactive-programming-with-java-8-and-simple-react-getting-started-b2e34a5f80db#.ablu1d3y4)
 * [error handling](https://medium.com/@johnmcclean/reactive-programming-with-java-8-and-simple-react-error-handling-b184b2197c7e)
@@ -188,7 +188,7 @@
 * [stream operations](https://medium.com/@johnmcclean/reactive-programming-with-java-8-and-simple-react-stream-operations-4e79df564735#.omuvs8b7d)
 * [sequence operations](https://medium.com/@johnmcclean/reactive-programming-with-java-8-and-simple-react-sequence-operations-88e36032245f)
 
-#### Examples
+#### <a name="fsExamples">Examples
 
 * [Getting started example](https://github.com/aol/cyclops-react/wiki/Getting-started-with-a-simple-example)
 * [Building a non-blocking NIO Rest Client](https://github.com/aol/cyclops-react/wiki/Example-:-Building-a-non-blocking-NIO-rest-client)
@@ -202,7 +202,7 @@
 * [JDBC Processing](https://medium.com/@johnmcclean/jdbc-processing-options-with-cyclops-react-49d62b02f775#.9cqwlbzf1)
 
 
-### FutureStream concepts
+### <a name="fsConcepts">FutureStream concepts
 
 * [Understanding LazyFutureStreams behavior](https://github.com/aol/cyclops-react/wiki/Understanding-LazyFutureStreams-behaviour)
 * [Quick overview of SimpleReactStream](https://github.com/aol/cyclops-react/wiki/What-does-SimpleReact-do%3F)
@@ -210,18 +210,18 @@
 * [Let the illusion die](https://medium.com/@johnmcclean/let-the-illusion-die-ad2318282bf8#.x90xktmqe) Build your own FutureStreams
 * [FutureStream comparison matrix](https://github.com/aol/cyclops-react/wiki/Feature-comparison-matrix) : note EagerFutureStream is discontinued
 
-#### Performance
+#### <a name="fsPerformance">Performance
 
 * [Automatic optimization](https://github.com/aol/cyclops-react/wiki/Automatic-Optimization-%5BautoOptimize%5D)
 * [Async vs sync **future** execution](https://github.com/aol/cyclops-react/wiki/async-and-sync-execution)
 * [Automemoize](https://github.com/aol/cyclops-react/wiki/autoMemoize-(automatic-caching))
 
-#### Acting on Futures or Acting on Results
+#### <a name="actingOnFutures">Acting on Futures or Acting on Results
 
 * [Operating on futures](https://github.com/aol/cyclops-react/wiki/LazyFutureStream-operations-on-underlying-futures)
 * [Acting on Futures](https://github.com/aol/cyclops-react/wiki/Acting-on-Futures-(actOnFutures-operator))
 
-#### Configuration
+#### <a name="fsConfiguration">Configuration
 
 * [React pools - elastic thread pools](https://github.com/aol/cyclops-react/wiki/ReactPools)
 * [Fine Tuning SimpleReact](https://github.com/aol/cyclops-react/wiki/Fine-tuning-SimpleReact)
@@ -229,7 +229,7 @@
 * [Separating task executors](https://github.com/aol/cyclops-react/wiki/Separating-Task-Executors)
 
 
-# AnyM - a functor for Monads
+# <a name="anyM">AnyM - a functor for Monads
 
 AnyMValue a monad for monadic values. AnyMSeq a monad for non-scalar monads.
 
@@ -238,11 +238,11 @@ AnyMValue a monad for monadic values. AnyMSeq a monad for non-scalar monads.
 * [AnyM for comprehensions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
 * [Introduction to the cyclops-monad API](https://medium.com/@johnmcclean/introducing-the-cyclops-monad-api-a7a6b7967f4d#.7r6hyotds)
 
-#  Monad transformers via AnyM
+#  <a name="monadTransformers">Monad transformers via AnyM
 
 * [OptionalT example](https://github.com/aol/cyclops/wiki/cyclops-monad-api-:-Monad-Transformer-OptionalT-overview-and-examples)
 
-# For Comprehensions
+# <a name="forComp">For Comprehensions
 
 Using the cyclops-react Do builder (prefer control.For) to the lower level Do.
 
@@ -251,17 +251,17 @@ Using the cyclops-react Do builder (prefer control.For) to the lower level Do.
 * [The neophytes guide to Java 8 : Welcome to the Future](https://medium.com/@johnmcclean/neophytes-guide-to-java-8-welcome-to-the-future-83f432ce82a9#.imr0kl369) - the syntax is better today
 * [Dependency injection with the Reader monad](https://medium.com/@johnmcclean/dependency-injection-using-the-reader-monad-in-java8-9056d9501c75#.gx6jrizbx) - cyclops now has it's own Reader monad.
 
-# Higher Kinded Types
+# <a name="hkt">Higher Kinded Types
 
 * [Higher Kinded Types in cyclops](https://github.com/aol/cyclops/wiki/Higher-Kinded-Types)
 
-# Type classes 
+# <a name="typeClasses">Type classes 
 
 [monad,applicative, functor, unit, monadPlus based on HKT]
 
 * [Type classes](https://github.com/aol/cyclops/wiki/Type-classes)
 
-# Integrations
+# <a name="integrations">Integrations
 
 Integrations include
 
@@ -276,6 +276,6 @@ Integrations include
 * [RxJava](https://github.com/aol/cyclops/blob/master/cyclops-rx/readme.md)
 * [Reactor](https://github.com/aol/cyclops/blob/master/cyclops-reactor/readme.md)
 
-# Functional & Reactive Microservices
+# <a name="microservices">Functional & Reactive Microservices
 
 * [Microserver : micro-reactive](https://github.com/aol/micro-server/blob/master/micro-reactive/readme.md)
