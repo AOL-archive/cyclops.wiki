@@ -1,4 +1,4 @@
-- [Getting Started](#)
+- [Getting Started](#gettingStarted)
 - [Some common features](#)
 - [Collections](#)
 - [Functions](#)
@@ -34,7 +34,7 @@
 - [Integrations](#)
 - [Functional & Reactive Microservices](#)
 
-# Getting Started
+# Getting Started<a name="gettingStarted">
 
 * [Adding cyclops-react dependency](https://github.com/aol/cyclops-react/wiki/Adding-cyclops-react-as-a-dependency)
 * [Adding the legacy cyclops-modules](https://github.com/aol/cyclops/wiki/A-guide-to-using-cyclops-as-independent-modules)
