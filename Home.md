@@ -87,6 +87,9 @@
 ## Pushing data into Streams
 
 * [StreamSource](https://github.com/aol/cyclops-react/wiki/StreamSource) for pushable Streams
+* [Pipes event bus](https://github.com/aol/cyclops-react/wiki/Pipes-:-an-event-bus)
+* [Pushing data into Java 8 Streams](http://jroller.com/ie/entry/pushing_data_into_java_8) - blog entry
+* [Stackoverflow answer showing how to do it with Queues](http://stackoverflow.com/a/28967294)
 
 ## Repeatable Streams (Streamable)
 
