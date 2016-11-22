@@ -289,7 +289,10 @@ ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implemen
 
 #  <a name="typeInterfaces">Type Interfaces in cyclops-react
 
+cyclops-react Types are defined in the [types](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/types/package-frame.html) package and sub-packages
+
 * [ApplicativeFunctor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ApplicativeFunctor)
+* [Filterable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Filterable)
 * [Functor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Functor)
 * [MonadicValue](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue)
 * [MonadicValue1](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue1)
