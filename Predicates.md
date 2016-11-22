@@ -21,11 +21,18 @@ Predicates compose
 import static com.aol.cyclops.util.function.Predicates.*;
 
 ReactiveSeq.of(1,2,3).filter(anyOf(not(in(2,3,4)),in(1,10,20)));
+
 ListX.of(1,2,3).filter(anyOf(not(greaterThan(2)),in(1,10,20)));
+
 PStackX.of(1,2,3).filter(anyOf(not(greaterThanOrEquals(2)),in(1,10,20)));
+
 QueueX.of(1,2,3).filter(anyOf(not(lessThan(2)),in(1,10,20)));
+
 ReactiveSeq.of(1,2,3).filter(anyOf(not(lessThanOrEquals(2)),in(1,10,20)));
+
 ReactiveSeq.of(1,2,3).filter(anyOf(not(eq(2)),in(1,10,20)));
+
 Stream.of(Maybe.of(2)).filter(eqv(Eval.now(2)));
-Maybe.of(2).filter(eqv(Eval.later(()->2)); //Maybe[2]
+
+Maybe.just(2).filter(eqv(Eval.later(()->2)); //Maybe[2]
 ```
