@@ -199,7 +199,7 @@ AnyMValue a monad for monadic values. AnyMSeq a monad for non-scalar monads.
 * [AnyM for comprehensions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
 * [Introduction to the cyclops-monad API](https://medium.com/@johnmcclean/introducing-the-cyclops-monad-api-a7a6b7967f4d#.7r6hyotds)
 
-# AnyMT - monad transformers
+#  Monad transformers via AnyM
 
 * [OptionalT example](https://github.com/aol/cyclops/wiki/cyclops-monad-api-:-Monad-Transformer-OptionalT-overview-and-examples)
 
