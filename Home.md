@@ -85,6 +85,7 @@
 
 ## <a name="asyncExec">Asynchronous execution
 
+* [CompletableFutures for working with CompletableFutues](https://github.com/aol/cyclops-react/wiki/CompletableFutures)
 * [FutureW - a better CompletableFuture API](https://github.com/aol/cyclops-react/wiki/FutureW)
 
 ## <a name="lazyEval">Lazy Evaluation
