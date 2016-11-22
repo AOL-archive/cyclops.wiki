@@ -216,6 +216,12 @@ Using the cyclops-react Do builder (prefer control.For) to the lower level Do.
 
 * [Higher Kinded Types in cyclops](https://github.com/aol/cyclops/wiki/Higher-Kinded-Types)
 
-# Type classes [monad,applicative, functor, unit, monadPlus]
+# Type classes 
+
+[monad,applicative, functor, unit, monadPlus based on HKT]
 
 * [Type classes](https://github.com/aol/cyclops/wiki/Type-classes)
+
+# Functional & Reactive Microservices
+
+* [Microserver : micro-reactive](https://github.com/aol/micro-server/blob/master/micro-reactive/readme.md)
