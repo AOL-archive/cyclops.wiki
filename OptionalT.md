@@ -82,11 +82,11 @@ valueT.flatMapT(i->MaybeT.fromOptional(Optional.of(Maybe.just(i*2)));
 
 AnyM types also have a full range of fold / reduce operators available, which means that data can often be extracted in useful form **without** conversion back to an unwrapped monadic form.
 
-E.g. to sum all the values in any Sequence type we can write a generic method like so ->
+E.g. to sum all the values in an OptionalT we can write a generic method like so ->
 
 ```java
 
-public int sumValues(OptionalT<Integer> sequence){
+public int sumValues(OptionalTValue<Integer> sequence){
      return sequence.reduce(Monoids.intSum);
 }  
 
