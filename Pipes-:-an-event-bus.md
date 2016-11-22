@@ -6,6 +6,10 @@ Connected Streams will not be able to complete collect or reduce style methods u
 
 I.e. connected Streams remain connected until either the Adapter is closed, or they disconnect (due to a limit for example).
 
+### Examples
+
+```java
+
 //create a Pipes instance to manage inter-thread communication
 Pipes<String, Integer> bus = Pipes.of();
 
@@ -30,3 +34,4 @@ LazyFutureStream<Integer> futureStream =  bus.futureStream("reactor", new LazyRe
 //read data and print it out the console.
 futureStream.map(i->"fan-out to handle blocking I/O:" + Thread.currentThread().getId() + ":"+i)
                    .forEach(System.out::println);
+```
