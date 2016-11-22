@@ -2,7 +2,32 @@
 
 The For class in cyclops-react provides For comprehensions for Publishers, Values and access to the lower level Do builder for other types (iterable, reader, future, optional, Stream anyM).
 
+For allows us to simplify deeply nested map / flatMap operations. One specialization that this covers is the simplification of nested loops (as we can loop through every element in two lists by flatMapping the first list, and mapping over the second list inside that flatMap operation). But For Comprehensions can be used everywhere you find yourself nesting flatMap and map operations.
+
 ## Examples
+
+### Example the functional elvis operator
+
+Imagine we have a Person class
+
+```java
+class Person{
+   public String getName();
+   public Maybe<Address> getAddress();
+}
+class Address{
+  public Maybe<ZipCode> getZip();
+}
+
+```
+If we want to extract the persons name and zip, but only where the zip is present we could make use of Maybe#flatMap. With for comprehensions this becomes neater 
+```java
+Maybe<String> nameAndZip = For.Values.each2(person::getAddress,
+                                            Address:getZip,
+                                            (person,zip)->"Name:"p.getName()+"\nzip"+zip);
+```
+
+### Example : merging Streams
 
 We can perform a For comprehension with a Filter over a Flux type (from Pivotal's Reactor project) and a cyclops-react ReactiveSeq. This will visit every element of both Streams. In this example we will filter out any combination where the total is less than 10.
 
