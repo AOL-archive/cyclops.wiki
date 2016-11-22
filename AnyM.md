@@ -1,6 +1,8 @@
 # Overview
 
-AnyM is a special type of functor in cyclops-react. It is a functor that abstracts over monads (and has two monadic sub-types AnyMValue and AnyMSeq). That is, it is an interface that can wrap any monad type. This allows us to write common code that can accept an Optional, CompletableFuture, Stream or List from the JDK as well as any of the cyclops-react datatypes (extended collections, LazyFutureStreams, FutureW, Try, Xor, Ior, FeatureToggle, Reader or Maybe). Via the cyclops integration modules we can also abstract over types from Javaslang, Functional Java, RxJava, Reactor and Guava.
+AnyM is a special type of functor in cyclops-react. It is a functor that abstracts over monads (and has two monadic sub-types AnyMValue and AnyMSeq). 
+
+That is, it is an interface that can wrap any monad type. This allows us to write common code that can accept an Optional, CompletableFuture, Stream or List from the JDK as well as any of the cyclops-react datatypes (extended collections, LazyFutureStreams, FutureW, Try, Xor, Ior, FeatureToggle, Reader or Maybe). Via the cyclops integration modules we can also abstract over types from Javaslang, Functional Java, RxJava, Reactor and Guava.
 
 ## Values and sequences
 
@@ -91,3 +93,9 @@ String type = AnyM.fromStream(Stream.of(10))
 2. AnyMValue#toXXXX, AnyMSeq#toXXX there are a large range of conversion operators available on the AnyMValue and AnyMSeq types that can convert AnyM's to JDK or cyclops-react monadic types
 3. AnyM#collect  JDK 8 collectors can be used to convert an AnyM from one type to another
 4. AnyM#to The to method allows both custom operators and custom converters to be used to convert an AnyM to another type
+
+# Further reading 
+
+Sebastian Milles has put together a blog entry where he converts an advanced algorithm from Haskell to Java using cyclops-react AnyM. 
+[Deterministic and Non-Deterministic Finite State Machines with Cyclops
+](http://sebastian-millies.blogspot.de/2015/11/deterministic-and-non-deterministic.html)
