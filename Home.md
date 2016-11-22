@@ -66,9 +66,6 @@
 * [Memoization, Currying, Uncurrying and Type inferencing](https://github.com/aol/cyclops/wiki/Memoisation,-Currying,-Uncurrying-and-Type-Inferencing)
 * [4 flavours of Java 8 Functons](https://medium.com/@johnmcclean/4-flavours-of-java-8-functions-6cafbcf5bb4f#.h29gipajc) Blog post
 
-
-
-
 # <a name="control">Control Structures
 
 ## <a name="patternMatching">Pattern matching and the visitor pattern
@@ -111,7 +108,7 @@
 * [Validator : lazy active validator, works with Xor](https://github.com/aol/cyclops-react/wiki/Validator)
 * [Xor : exclusive Or, a right biased Either type](https://github.com/aol/cyclops-react/wiki/Xor)
 
-## <a name="product">Product types
+## <a name="product">Product types (Tuples)
 
 * [Tuples from jOOλ](http://www.jooq.org/products/jOO%CE%BB/javadoc/0.9.11/org/jooq/lambda/tuple/package-frame.html): Javadoc link. cyclops-react extends jooλ
 * [Power Tuples independent cyclops module](https://github.com/aol/cyclops/wiki/Power-Tuples)
@@ -120,7 +117,7 @@
 
 * [Ior](https://github.com/aol/cyclops-react/wiki/Ior)
 
-## <a name="anyM">Abstract over monads
+## <a name="anyM">Abstract over monads (AnyM)
 
 AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for monadic values. AnyMSeq a monad for non-scalar monads.
 
@@ -128,6 +125,7 @@ AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for 
 * [AnyM creational methods](https://github.com/aol/cyclops/wiki/cyclops-moand-api-:-Creating-an-instanceof-AnyM)
 * [AnyM for comprehensions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
 * [Introduction to the cyclops-monad API](https://medium.com/@johnmcclean/introducing-the-cyclops-monad-api-a7a6b7967f4d#.7r6hyotds)
+* [cyclops-react organizes the cambrian expolsion of Java 8 libraries](https://blog.jooq.org/2016/05/12/cyclops-react-organises-the-cambrian-explosion-of-java-8-libraries/)
 
 ## <a name="forApi">For comprehension API
 
