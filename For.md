@@ -24,7 +24,8 @@ If we want to extract the persons name and zip, but only where the zip is presen
 ```java
 Maybe<String> nameAndZip = For.Values.each2(person::getAddress,
                                             Address:getZip,
-                                            (person,zip)->"Name:"p.getName()+"\nzip"+zip);
+                                            (person,zip)->"Name:"p.getName()+"\nzip"+zip)
+                                            .toMaybe();
 ```
 
 ### Example : merging Streams
