@@ -19,6 +19,7 @@
 	- [Repeatable Streams (Streamable)](#repeating)
 	- [Plumbing Streams](#plumbing)
 		- [Backpressure](#backpressure)
+	- [Features inherited from jooλ](#jooλ) 
 	- [ReactiveSeq (powerful sequential Streaming)](#reactiveSeq)
 	- [FutureStreams](#futureStreams)
 		- [Operators](#fsOperators)
@@ -171,7 +172,7 @@ Related : For Comprehensions in Scala
 
 * [Applying Backpressure across Streams](https://medium.com/@johnmcclean/applying-back-pressure-across-streams-f8185ad57f3a#.szymzi9nj)
 
-## Features inherited from jooλ 
+## <a name="jooλ">Features inherited from jooλ 
 
 ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implement jooλ Collection API.
 
