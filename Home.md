@@ -28,7 +28,7 @@
 			- [Acting on Futures or Acting on Results](#fsActingOnFutures)
 			- [Configuration](#fsConfigruation)
 - [Monad transformers via AnyM](#monadTransformers)
-- [For Comprehensions](#forComp)
+- [Low level For Comprehensions](#forComp)
 - [Higher Kinded Types](#hkt)
 - [Type classes](#typeClasses)
 - [Integrations](#integratons)
@@ -246,9 +246,9 @@ AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for 
 
 * [OptionalT example](https://github.com/aol/cyclops/wiki/cyclops-monad-api-:-Monad-Transformer-OptionalT-overview-and-examples)
 
-# <a name="forComp">For Comprehensions
+# <a name="forComp">For Comprehension Mechanics
 
-Using the cyclops-react Do builder (prefer control.For) to the lower level Do.
+Using the cyclops-react Do builder. In general prefer using com.aol.cyclops.control.For to the lower level Do. Do is useful for building your own For Comprehension interpreter.
 
 * [Extensible for comprehensions](https://github.com/aol/cyclops/wiki/Extensible-For-Comprehensions-for-Java-8) : used to build type specific For Comprehensions elsewhere
 * [For Comprehensions explained](https://github.com/aol/cyclops/wiki/For-Comprehensions-Explained)
