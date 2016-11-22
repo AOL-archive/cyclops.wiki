@@ -8,7 +8,7 @@ In cyclops-react it has the following methods
 * zip : *lazily* combines the current ApplicativeFunctor with another Iterable or Publisher using the user supplied function
 * applyFunctions : allows us to embed a method reference or function with a varying number of parameters inside the current Applicative partially applying it's current value as the first parameter. Subsequent parameters can be added via the ap method. When all parameters have been added the function is *eagerly* applied.
 
-## Example
+## Examples
 
 ```java
 FutureW.ofSupplier(this::loadData,exec)
