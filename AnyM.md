@@ -12,9 +12,10 @@ AnyM itself is not a monad, we can't safely represent the flatMap method on it, 
 
 Use AnyM to combine Optionality (Optional) and Exception handling (Try). AnyM can be used to augment functionality missing from the original implementation (for example Applicative like combining in java.util.Optional or monadic flatMapping in guava's Optional).
 
-
+```java
 AnyMValue<Integer> tryMonad = AnyM.fromTry(Try.success(20));
 AnyMValue<Integer> optMonad = AnyM.fromOptional(Optional.of(10));
+```
 
 1. using flatMap (monad methods)
 
