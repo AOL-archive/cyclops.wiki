@@ -2,8 +2,8 @@
 - [Some common features](#common)
 - [Collections](#collections)
 - [Functions](#functions)
-- [Pattern matching and the visitor pattern](#patternMatching)
 - [Control Structures](#control)
+	- [Pattern matching and the visitor pattern](#patternMatching)
 	- [Combiners](#combiners)
 	- [Asynchronous execution](#asyncExec)
 	- [Lazy Evaluation](#lazyEval)
@@ -62,14 +62,16 @@
 * [Memoization, Currying, Uncurrying and Type inferencing](https://github.com/aol/cyclops/wiki/Memoisation,-Currying,-Uncurrying-and-Type-Inferencing)
 * [4 flavours of Java 8 Functons](https://medium.com/@johnmcclean/4-flavours-of-java-8-functions-6cafbcf5bb4f#.h29gipajc) Blog post
 
-# <a name="patternMatching">Pattern matching and the visitor pattern
+
+
+# <a name="control">Control Structures
+
+## <a name="patternMatching">Pattern matching and the visitor pattern
 
 * [Built-in Visitor pattern](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
 * [Structural Pattern matching](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/pattern-matching.adoc)
 * [Matchables pre-canned matching](https://github.com/aol/cyclops-react/wiki/Matchables)
 * [Straightforward Structural Pattern Matching](https://medium.com/about-java/straightforward-structural-pattern-matching-d77155bac8da#.ibyghe671) - blog post
-
-# <a name="control">Control Structures
 
 ## <a name="combiners">Combiners
 
