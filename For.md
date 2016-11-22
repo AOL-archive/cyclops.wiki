@@ -83,3 +83,5 @@ list = each4(Flux.range(1,10),
              Tuple::tuple)
             .toListX();
 ```
+
+The return type of For operations is a monad wrapper AnyM for more details on how to use AnyM and extract it's values see this page [AnyM intro](https://github.com/aol/cyclops-react/wiki/AnyM).
