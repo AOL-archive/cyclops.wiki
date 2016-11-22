@@ -171,6 +171,19 @@ Related : For Comprehensions in Scala
 
 * [Applying Backpressure across Streams](https://medium.com/@johnmcclean/applying-back-pressure-across-streams-f8185ad57f3a#.szymzi9nj)
 
+## Features inherited from jooλ 
+
+ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implement jooλ Collection API.
+
+* [Rationale for Seq](https://blog.jooq.org/2014/09/10/when-the-java-8-streams-api-is-not-enough/)
+* [Combining collectors](https://blog.jooq.org/2016/08/29/using-joo%CE%BB-to-combine-several-java-8-collectors-into-one/)
+* [Windowing functions in Java](https://blog.jooq.org/2016/01/06/2016-will-be-the-year-remembered-as-when-java-finally-had-window-functions/)
+* [Windowing functions example](https://blog.jooq.org/2016/01/26/how-to-pattern-match-files-and-display-adjacent-lines-in-java/)
+* [Group by and SQL Aggregrations in Java 8](https://blog.jooq.org/2015/01/23/how-to-translate-sql-group-by-and-aggregations-to-java-8/)
+* [Generating an Alphbetical sequence](https://blog.jooq.org/2015/09/09/how-to-use-java-8-functional-programming-to-generate-an-alphabetic-sequence/)
+* [Common SQL clauses Stream equivalents](https://blog.jooq.org/2015/08/13/common-sql-clauses-and-their-equivalents-in-java-8-streams/)
+* [jooq blog on jooλ](https://blog.jooq.org/tag/joo%CE%BB/)
+
 ## <a name="reactiveSeq">ReactiveSeq (powerful sequential Streaming)
 
 * [Scheduling Streams](https://github.com/aol/cyclops/wiki/cyclops-streams-:-Scheduling-Streams-(ReactiveSeq,--jOO%CE%BB--Javaslang-JDK))
