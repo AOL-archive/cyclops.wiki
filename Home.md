@@ -8,7 +8,7 @@
 	- [Asynchronous execution](#)
 	- [Lazy Evaluation](#)
 	- [Recursion](#)
-	- [Sum Types (Try, Xor, Maybe, FeatureToggle]](#)
+	- [Sum Types (Try, Xor, Maybe, FeatureToggle)](#)
 	- [Product types](#)
 	- [Product & Sum types](#)
 - [Streaming](#)
@@ -89,7 +89,7 @@
 * [Trampoline](https://github.com/aol/cyclops/wiki/Trampoline-:-Stackless-Recursion-for-Java-8)
 * [Trampolining: a practical guide for awesome Java Developers](https://medium.com/@johnmcclean/trampolining-a-practical-guide-for-awesome-java-developers-4b657d9c3076#.ecg7agr07)
 
-## Sum Types (Try, Xor, Maybe, FeatureToggle]
+## Sum Types (Try, Xor, Maybe, FeatureToggle)
 
 * [Try functional exception handling for Java 8](https://github.com/aol/cyclops/wiki/Try-:-functional-exception-handling-for-Java-8)
 * [Why cyclops-react Try](http://softwareengineering.stackexchange.com/a/319440/229756)
