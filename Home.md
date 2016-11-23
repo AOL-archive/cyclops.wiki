@@ -201,6 +201,7 @@ See also
 
 * [ReactiveTask](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ReactiveTask)
 * [HotStream](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-HotStream)
+* [PausableHotStream](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-PausableHotStream)
 
 ## <a name="rsSubscribers">Reactive Streams Publishers
 
@@ -381,6 +382,7 @@ cyclops-react Types are defined in the [types](http://static.javadoc.io/com.aol.
 * [MonadicValue](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue)
 * [MonadicValue1](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue1)
 * [MonadicValue2](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue2)
+* [PausableHotStream](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-PausableHotStream)
 * [ReactiveTask](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ReactiveTask)
 * [To](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-To)
 * [Traversable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Traversable)
