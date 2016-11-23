@@ -22,3 +22,8 @@ HotStream contains the following methods
 ## Used in
 
 ReactiveSeq<T>, LazyFutureStream<T>
+
+## Subtypes
+
+PausableHotStream<T>, NonPausabelHotStream<T>
+
