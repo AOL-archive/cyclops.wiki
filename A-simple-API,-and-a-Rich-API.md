@@ -194,7 +194,7 @@ And we have also implemented Seq, which adds the following functions
 * spliterator()
 * forEach(Consumer<? super T>)
 
-#com.aol.cyclops.sequence.SequenceM
+#com.aol.cyclops.sequence.ReactiveSeq
 ```java
 * flatten()
 * Optional<List<T>> toOptional();
@@ -202,28 +202,28 @@ And we have also implemented Seq, which adds the following functions
 * cycle(int times)
 * cycle()
 * cycle(Monoid<T> m, int times) ;
-* <R> SequenceM<R> cycle(Class<R> monadC, int times);
-* SequenceM<T> cycleWhile(Predicate<? super T> predicate);
-* SequenceM<T> cycleUntil(Predicate<? super T> predicate);
-* <U> SequenceM<Tuple2<T, U>> zipStream(Stream<U> other);
-* <S,U> SequenceM<Tuple3<T,S,U>> zip3(Stream<? extends S> second,Stream<? extends U> third);
-*  <T2,T3,T4> SequenceM<Tuple4<T,T2,T3,T4>> zip4(Stream<T2> second,Stream<T3> third,Stream<T4> fourth);
-* <S, R> SequenceM<R> zipSequence(SequenceM<? extends S> second,
+* <R> ReactiveSeq<R> cycle(Class<R> monadC, int times);
+* ReactiveSeq<T> cycleWhile(Predicate<? super T> predicate);
+* ReactiveSeq<T> cycleUntil(Predicate<? super T> predicate);
+* <U> ReactiveSeq<Tuple2<T, U>> zipStream(Stream<U> other);
+* <S,U> ReactiveSeq<Tuple3<T,S,U>> zip3(Stream<? extends S> second,Stream<? extends U> third);
+*  <T2,T3,T4> ReactiveSeq<Tuple4<T,T2,T3,T4>> zip4(Stream<T2> second,Stream<T3> third,Stream<T4> fourth);
+* <S, R> ReactiveSeq<R> zipSequence(ReactiveSeq<? extends S> second,
 * 			BiFunction<? super T, ? super S, ? extends R> zipper)
-* <S, R> SequenceM<R> zipAnyM(AnyM<? extends S> second,
+* <S, R> ReactiveSeq<R> zipAnyM(AnyM<? extends S> second,
 * 			BiFunction<? super T, ? super S, ? extends R> zipper) ;
-*  <S, R> SequenceM<R> zipStream(BaseStream<? extends S,? extends BaseStream<? extends S,?>> second,
+*  <S, R> ReactiveSeq<R> zipStream(BaseStream<? extends S,? extends BaseStream<? extends S,?>> second,
 * 			BiFunction<? super T, ? super S, ? extends R> zipper);
-* Tuple2<SequenceM<T>,SequenceM<T>> duplicateSequence();
-* Tuple3<SequenceM<T>,SequenceM<T>,SequenceM<T>> triplicate();
-* Tuple4<SequenceM<T>,SequenceM<T>,SequenceM<T>,SequenceM<T>> quadruplicate();
-* Tuple2<Optional<T>,SequenceM<T>> splitSequenceAtHead();
-* Tuple2<SequenceM<T>,SequenceM<T>> splitBy(Predicate<T> splitter);
-* SequenceM<List<T>> sliding(int windowSize);
-* SequenceM<List<T>> sliding(int windowSize,int increment);
-* SequenceM<List<T>> grouped(int groupSize);
-* SequenceM<T> scanLeft(Monoid<T> monoid);
-* SequenceM<T> scanRight(Monoid<T> monoid);
+* Tuple2<ReactiveSeq<T>,ReactiveSeq<T>> duplicateSequence();
+* Tuple3<ReactiveSeq<T>,ReactiveSeq<T>,ReactiveSeq<T>> triplicate();
+* Tuple4<ReactiveSeq<T>,ReactiveSeq<T>,ReactiveSeq<T>,ReactiveSeq<T>> quadruplicate();
+* Tuple2<Optional<T>,ReactiveSeq<T>> splitSequenceAtHead();
+* Tuple2<ReactiveSeq<T>,ReactiveSeq<T>> splitBy(Predicate<T> splitter);
+* ReactiveSeq<List<T>> sliding(int windowSize);
+* ReactiveSeq<List<T>> sliding(int windowSize,int increment);
+* ReactiveSeq<List<T>> grouped(int groupSize);
+* ReactiveSeq<T> scanLeft(Monoid<T> monoid);
+* ReactiveSeq<T> scanRight(Monoid<T> monoid);
 * boolean xMatch(int num, Predicate<? super T> c);
 * HeadAndTail<T> headAndTail();
 *  Optional<HeadAndTail<T>> headAndTailOptional();
@@ -255,56 +255,57 @@ And we have also implemented Seq, which adds the following functions
 * Collection<T> toLazyCollection();
 *  Collection<T> toConcurrentLazyCollection();
 *  Streamable<T> toConcurrentLazyStreamable();
-* SequenceM<T> appendStream(Stream<T> stream);
-* SequenceM<T> prependStream(Stream<T> stream);
-* SequenceM<T> append(T... values);
-* SequenceM<T> prepend(T... values) ;
-* SequenceM<T> insertAt(int pos, T... values);
-* SequenceM<T> deleteBetween(int start,int end);
-* SequenceM<T> insertStreamAt(int pos, Stream<T> stream);
+* ReactiveSeq<T> appendStream(Stream<T> stream);
+* ReactiveSeq<T> prependStream(Stream<T> stream);
+* ReactiveSeq<T> append(T... values);
+* ReactiveSeq<T> prepend(T... values) ;
+* ReactiveSeq<T> insertAt(int pos, T... values);
+* ReactiveSeq<T> deleteBetween(int start,int end);
+* ReactiveSeq<T> insertStreamAt(int pos, Stream<T> stream);
 * FutureOperations<T> futureOperations(Executor exec);
 * boolean endsWith(Iterable<T> iterable);
 * boolean endsWith(Stream<T> stream);
-* SequenceM<T> skip(long time, final TimeUnit unit);
-* SequenceM<T> limit(long time, final TimeUnit unit);
-* SequenceM<T> skipLast(int num);
-* SequenceM<T> limitLast(int num);
+* ReactiveSeq<T> skip(long time, final TimeUnit unit);
+* ReactiveSeq<T> limit(long time, final TimeUnit unit);
+* ReactiveSeq<T> skipLast(int num);
+* ReactiveSeq<T> limitLast(int num);
 * HotStream<T> hotStream(Executor e);
 * T firstValue();
 * T single()
 * Optional<T> elementAt(long index)
-* Tuple2<T,SequenceM<T>> get(long index)
-* SequenceM<Tuple2<T,Long>> elapsed()
-* SequenceM<Tuple2<T,Long>> timestamp()
+* Tuple2<T,ReactiveSeq<T>> get(long index)
+* ReactiveSeq<Tuple2<T,Long>> elapsed()
+* ReactiveSeq<Tuple2<T,Long>> timestamp()
 * <T> CyclopsSubscriber<T> subscriber()
-* SequenceM<T> xPer(int x, long time, TimeUnit t);
-* SequenceM<T> onePer(long time, TimeUnit t);
-* SequenceM<T> fixedDelay(long l, TimeUnit unit);
-* SequenceM<T> jitter(long maxJitterPeriodInNanos);
-* SequenceM<T> debounce(long time, TimeUnit t);
-* SequenceM<List<T>> batchBySizeAndTime(int size, long time, TimeUnit t);
-* <C extends Collection<T>> SequenceM<C> batchBySizeAndTime(int size,long time, TimeUnit unit, Supplier<C> factory);
-* SequenceM<List<T>> batchByTime(long time, TimeUnit t);
-* <C extends Collection<T>> SequenceM<C> batchByTime(long time, TimeUnit unit, Supplier<C> factory);
-* SequenceM<List<T>> batchBySize(int size);
-* <C extends Collection<T>>SequenceM<C> batchBySize(int size, Supplier<C> supplier);
-* SequenceM<Streamable<T>> windowBySizeAndTime(int maxSize, long maxTime, TimeUnit maxTimeUnit);
-* SequenceM<Streamable<T>> windowWhile(Predicate<T> predicate);
-* SequenceM<Streamable<T>> windowUntil(Predicate<T> predicate);
-* SequenceM<Streamable<T>> windowStatefullyWhile(BiPredicate<Streamable<T>,T> predicate);
-* SequenceM<Streamable<T>> windowByTime(long time, TimeUnit t);
-* SequenceM<List<T>> batchUntil(Predicate<T> predicate);
-* SequenceM<List<T>> batchWhile(Predicate<T> predicate);
-* <C extends Collection<T>>  SequenceM<C> batchWhile(Predicate<T> predicate, Supplier<C> factory);
-* <C extends Collection<T>>  SequenceM<C> batchUntil(Predicate<T> predicate, Supplier<C> factory);
-* SequenceM<T> recover(final Function<Throwable, T> fn);
-* <EX extends Throwable> SequenceM<T> recover(Class<EX> exceptionClass, final Function<EX, T> fn);
-* <R> SequenceM<R> retry(Function<T,R> fn)
+* ReactiveSeq<T> xPer(int x, long time, TimeUnit t);
+* ReactiveSeq<T> onePer(long time, TimeUnit t);
+* ReactiveSeq<T> fixedDelay(long l, TimeUnit unit);
+* ReactiveSeq<T> jitter(long maxJitterPeriodInNanos);
+* ReactiveSeq<T> debounce(long time, TimeUnit t);
+* ReactiveSeq<List<T>> batchBySizeAndTime(int size, long time, TimeUnit t);
+* <C extends Collection<T>> ReactiveSeq<C> batchBySizeAndTime(int size,long time, TimeUnit unit, Supplier<C> factory);
+* ReactiveSeq<List<T>> batchByTime(long time, TimeUnit t);
+* <C extends Collection<T>> ReactiveSeq<C> batchByTime(long time, TimeUnit unit, Supplier<C> factory);
+* ReactiveSeq<List<T>> batchBySize(int size);
+* <C extends Collection<T>>ReactiveSeq<C> batchBySize(int size, Supplier<C> supplier);
+* ReactiveSeq<Streamable<T>> windowBySizeAndTime(int maxSize, long maxTime, TimeUnit maxTimeUnit);
+* ReactiveSeq<Streamable<T>> windowWhile(Predicate<T> predicate);
+* ReactiveSeq<Streamable<T>> windowUntil(Predicate<T> predicate);
+* ReactiveSeq<Streamable<T>> windowStatefullyWhile(BiPredicate<Streamable<T>,T> predicate);
+* ReactiveSeq<Streamable<T>> windowByTime(long time, TimeUnit t);
+* ReactiveSeq<List<T>> batchUntil(Predicate<T> predicate);
+* ReactiveSeq<List<T>> batchWhile(Predicate<T> predicate);
+* <C extends Collection<T>>  ReactiveSeq<C> batchWhile(Predicate<T> predicate, Supplier<C> factory);
+* <C extends Collection<T>>  ReactiveSeq<C> batchUntil(Predicate<T> predicate, Supplier<C> factory);
+* ReactiveSeq<T> recover(final Function<Throwable, T> fn);
+* <EX extends Throwable> ReactiveSeq<T> recover(Class<EX> exceptionClass, final Function<EX, T> fn);
+* <R> ReactiveSeq<R> retry(Function<T,R> fn)
 ```
 
 
-## Additional operators (RxJava inspired)
+## Other operators
 
+(many of these are also available on ReactiveSeq also)
 ***
 
 
