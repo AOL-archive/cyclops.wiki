@@ -61,7 +61,33 @@ FutureW<PSetX<Integer>> futures = FutureW.accumulateSuccess(ListX.of(just,none,F
 assertThat(futures.get(),equalTo(PSetX.of(10,1)));
 ```
 
+## Recover / orElse /coflatMap
+
+Recover orElse and coflatMap can be used to manage FutureW's that aren't present and provide a default value.
+
+```java
+FutureW.ofResult(10)
+       .recover(-1); //FutureW[10]
+FutureW.ofError(new RuntimeException())
+       .recover(-1); //FutureW[-1]
+ 
+
+int result = FutureW.ofError(new RuntimeException())
+                    .orElse(-1); //-1
+
+FutureW.ofError(new RuntimeException())
+       .coflatMap(ft->ft.visit(v->v,e->-1).get()); //FutureW[-1]
+```
+
 ### Pattern matching
+
+Async pattern matching (v1.1.0 of cyclops-react) In cyclops we can use the visit operator to pattern match on the state the FutureW is in.
+
+```java
+FutureW.ofResult(10)
+        .visit(success->success+5,error->-1) // visit returns a FutureW for continued processing
+        .map(i->i*2); 
+```
 
 ```java
 import static com.aol.cyclops.control.Matchable.otherwise;
