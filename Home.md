@@ -14,6 +14,9 @@
 	- [AnyM - a functor for Monads](#anyM)
 	- [For : for comprehensions api](#forApi)
 	- [Reader : Functional Dependency Injection](#reader)
+- [Reactive Streams](#reactiveStreams)
+	- [Reactive Streams Subscribers](#rsPublishers)
+	- [Reactive Streams Subscribers](#rsSubscribers)
 - [Streaming](#streaming)
 	- [Performance](#performance)
 	- [Pushing data into Streams](#pushing)
@@ -145,6 +148,18 @@ Compose your own
 ## <a name="reader">Reader monad
 
 * [Reader functional dependency injection](https://github.com/aol/cyclops-react/wiki/Reader-:-functional-dependency-injection)
+
+# <a name="reactiveStreams">Reactive Streams
+
+## <a name="rsSubscribers">Reactive Streams Publishers
+
+All cyclops-react data types implement Reactive Streams Publisher (e.g. extended collections, AnyM, Xor, Ior, Try, Maybe, FutureW, ReactiveSeq, LazyFutureStream and more).
+
+* [Example : Reactive Streams Publisher & Subscriber](https://github.com/aol/cyclops-react/wiki/A-Reactive-Streams-Publisher-or-Subscriber)
+
+## <a name="rsSubscribers">Reactive Streams Subscribers
+
+* [ValueSubscriber - subscribe for a single value](https://github.com/aol/cyclops-react/wiki/Reactive-Streams-:-ValueSubscriber)
 
 # <a name="streaming">Streaming
 
