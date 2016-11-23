@@ -163,6 +163,7 @@ All cyclops-react data types implement Reactive Streams Publisher (e.g. extended
 
 # <a name="streaming">Streaming
 
+* [Working with Streams](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc))
 * [Streaming overview](https://github.com/aol/cyclops/wiki/Streams-in-cyclops-overview) : ReactiveSeq, Streamable and more
 * [A rational : Java 8 Streams 10 missing features](https://medium.com/@johnmcclean/java-8-streams-10-missing-features-ec82ee90b6c0)
 
