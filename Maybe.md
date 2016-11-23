@@ -68,3 +68,16 @@ Maybe<Integer> maybes = Maybe.accumulateJust(Monoids.intSum,ListX.of(just, none,
 //Maybe.just(11)
 ```
 ## Recursion
+
+Maybe's functor and monad operations have built in trampolines for stack safe recursion
+
+```java
+@Test
+public void fib() {
+        System.out.println(fibonacci(just(tuple(100_000, 1l, 0l))));
+}
+
+public Maybe<Long> fibonacci(Maybe<Tuple3<Integer, Long, Long>> fib) {
+        return fib.flatMap(t -> t.v1 == 0 ? just(t.v3) : fibonacci(just(tuple(t.v1 - 1, t.v2 + t.v3, t.v2))));
+}
+```
