@@ -22,6 +22,10 @@ AnyM is a mechanism whereby we can abstract over any Java Functor and Monad type
 
 The encoding of Derive4j HKTs allows cyclops-react to accept 3rd party types encoded in such a manner into it's APIs in way that maintains full type information.
 
+## Recommended libaries
+
+Lombok, Derive4j and Immutables can significantly reduce boiler plate code in Java - particularly when generating case classes and Algebraic Data Types. [Lombok's val](https://projectlombok.org/features/val.html) also helps with Java's verbosity when working with large generic signatutes.
+
 ## Further reading
 
 * [Introduction to cyclops-react](http://www.slideshare.net/JohnMcClean2/introduction-to-cyclopsreact)
