@@ -14,6 +14,10 @@ Very many Java classes implement Iterable (not only JDK collections but also Jav
 
 The Reactive Streams API defines a standard for interoperability between data producers and data consumers. By implementing Reactive Streams Publishers across our types we ensure that libraries such as Pivotal's Reactor and RxJava 2 can reuse them out of the box. Likewise we can further maximize interoperability by accepting Publishers within our APIs too.
 
+## Fluent type conversion & custom operators
+
+Interopability is further maximized when libraries support Fluent conversion between types of one kind to another. In cyclops this is achieved by the [To interface](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-To). 
+
 ## AnyM
 
 AnyM is a mechanism whereby we can abstract over any Java Functor and Monad types, this is done by writing once only, if neccessary, an Adapter that help cyclops execute the appropriate map and flatMap methods.
