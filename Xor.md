@@ -13,6 +13,8 @@ No 'projections' are provided, swap() and secondaryXXXX alternative methods can 
 
 ## Examples 
 
+### A member variable
+
 Xor is used to represent values that can be one of two states (for example a validation result, either everything is ok - or we have an error).
 It can be used to avoid a common design anti-pattern where an Object has two fields one of which is always null (or worse, both are defined as Optionals).
 
@@ -38,7 +40,9 @@ Xor's have two states
 
 To operate on the Secondary type first call swap() or use secondary analogs of the main operators.
 
-Instantiating an Xor - Primary
+### Instantiating 
+
+Instantiating  an Xor - Primary
 
 ```java
 Xor.primary("hello").map(v->v+" world") 
@@ -50,6 +54,8 @@ Instantiating an Xor - Secondary
 Xor.secondary("hello").map(v->v+" world") 
 //Xor.seconary["hello"]
 ```
+
+### Accumulate Secondary
 
 Xor can operate (via map/flatMap) as a Functor / Monad and via combine as an ApplicativeFunctor
 
@@ -68,4 +74,34 @@ fail1.swap().combine((a,b)->a+b)
             .combine(Xor.<String,String>primary("success").swap())
    
 //failed1failed2
+```
+
+Conversely accumulatePrimary is also available.
+
+### Applicative Functor
+
+Combine values of any type asynchronously
+
+```java
+
+Xor.primary(10)
+   .combine(Maybe.just(10),(a,b)->a+b);
+//Primary[20]
+
+```
+
+## orElse / coflatMap
+
+orElse and coflatMap can be used to manage Xor's that aren't present and provide a default value.
+
+```java
+
+int result = Xor.priamry(10)
+                .orElse(-1); //10
+
+int result = Xor.secondary("hello")
+                .orElse(-1); //-1
+
+Xor.secondary()
+    .coflatMap(xor->xor.visit(s->10,p->p); //Xor.Primary[10]
 ```
