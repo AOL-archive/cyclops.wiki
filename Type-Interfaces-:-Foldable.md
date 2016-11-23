@@ -2,6 +2,8 @@
 
 The [Foldable](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/types/Foldable.html) interface represents a type that can be reduced by a combining function, potentially with additional parameters to a single value.
 
+*Note* for terminating folds for infinite data structures see combine on [Traversable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Traversable]
+
 In cyclops-react it has the following methods
 
 * endsWith - returns true if the last value/s in the foldable match those supplied
