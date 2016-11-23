@@ -44,6 +44,27 @@ Maybe.just(10)
 ```
 ## Sequence
 
+Sequence takes a List or Stream of Maybe's and converts it to a Maybe with a List or Stream.
+```java
+Maybe<Integer> just = Maybe.just(10);
+Maybe<Integer> none = Maybe.none();
+
+Maybe<ListX<Integer>> maybes = Maybe.sequence(ListX.of(just, none, Maybe.just(1)));
+//Maybe.none();
+
+Maybe<ListX<Integer>> maybes = Maybe.sequenceJust(ListX.of(just, none, Maybe.just(1)));
+//Maybe.just(ListX.of(10, 1));
+```
+
 ## Accumulating
 
+Accumulate allows us to accumulate the present values in a List of Maybes.
+
+```java
+Maybe<Integer> just = Maybe.just(10);
+Maybe<Integer> none = Maybe.none();
+
+Maybe<Integer> maybes = Maybe.accumulateJust(Monoids.intSum,ListX.of(just, none, Maybe.just(1)));
+//Maybe.just(11)
+```
 ## Recursion
