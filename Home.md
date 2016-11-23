@@ -197,6 +197,11 @@ Compose your own
 
 # <a name="reactiveStreams">Reactive Streams
 
+See also 
+
+* [ReactiveTask](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ReactiveTask)
+* [HotStream](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-HotStream)
+
 ## <a name="rsSubscribers">Reactive Streams Publishers
 
 All cyclops-react data types implement Reactive Streams Publisher (e.g. extended collections, AnyM, Xor, Ior, Try, Maybe, FutureW, ReactiveSeq, LazyFutureStream and more).
@@ -364,6 +369,8 @@ ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implemen
 
 cyclops-react Types are defined in the [types](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/types/package-frame.html) package and sub-packages
 
+
+
 * [ApplicativeFunctor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ApplicativeFunctor)
 * [BiFunctor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-BiFunctor)
 * [Combiner](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Combiner)
@@ -371,10 +378,10 @@ cyclops-react Types are defined in the [types](http://static.javadoc.io/com.aol.
 * [Filterable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Filterable)
 * [Foldable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Foldable)
 * [Functor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Functor)
-* [HotStream](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-HotStream)
 * [MonadicValue](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue)
 * [MonadicValue1](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue1)
 * [MonadicValue2](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue2)
+* [ReactiveTask](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ReactiveTask)
 * [To](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-To)
 * [Traversable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Traversable)
 * [Value](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Value)
