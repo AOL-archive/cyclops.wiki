@@ -13,6 +13,8 @@ Eval extends the following cyclops types (and others) [ApplicativeFunctor](https
 
 ## Example
 
+Eval.later memoizes or caches the result of it's evaluation while Eval.always always evaluates it.
+
 ```java
 public void expensive(){
        Eval<Integer> myExpensiveValue= cache? Eval.later(()->expensiveValue()); 
@@ -40,4 +42,41 @@ public void fib3(){
 public Eval<Long> fibonacci(Eval<Tuple3<Integer,Long,Long>> fib)  {
     return fib.flatMap(t->t.v1 ==  0 ? Eval.now(t.v3) : fibonacci(Eval.now(tuple(t.v1-1,t.v2+t.v3,t.v2))));
 }
+```
+
+##  orElse /coflatMap
+
+orElse and coflatMap can be used to manage Maybe's that aren't present and provide a default value.
+```java
+
+ 
+
+int result = Eval.now(null)
+                  .orElse(-1); //-1
+
+Eval.now(null)
+     .coflatMap(eval->eval.visit(v->v,()->-1); //Eval[-1]
+```
+### Applicative Functor
+
+Combine values of any type asynchronously
+
+```java
+
+Eval.later(()->10)
+       .combine(Xor.primary(10),(a,b)->a+b);
+//Eval.later[20] (lazy / caching op)
+
+```
+
+## Accumulating
+
+Accumulate allows us to accumulate the present values in a List of Maybes.
+
+```java
+Eval<Integer> just = Eval.now(10);
+
+
+Eval<Integer> maybes = Maybe.accumulateJust(Monoids.intSum,ListX.of(just,  Maybe.just(1)));
+//Eval.just(11)
 ```
