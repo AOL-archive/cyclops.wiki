@@ -157,7 +157,7 @@
 ## <a name="sumMaybe">Maybe
 
 * [Maybe: just (like Haskell) / none](https://github.com/aol/cyclops-react/wiki/Maybe)
-* [Maybe: A lazy tail-recursive version of Optional](https://medium.com/@johnmcclean/future-java-today-9eef0e4dd126#.7274sd23t)
+* [Maybe: Future Java Today](https://medium.com/@johnmcclean/future-java-today-9eef0e4dd126#.7274sd23t)
 
 ## <a name="sumTry">Try
 
