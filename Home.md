@@ -1,4 +1,5 @@
 - [Getting Started](#gettingStarted)
+- [Project Goals](#projectGoals)
 - [Some common features](#common)
 - [Collections](#collections)
 - [Functions](#functions)
@@ -95,6 +96,11 @@
 
 * [Adding cyclops-react dependency](https://github.com/aol/cyclops-react/wiki/Adding-cyclops-react-as-a-dependency)
 * [Adding the legacy cyclops-modules](https://github.com/aol/cyclops/wiki/A-guide-to-using-cyclops-as-independent-modules)
+
+# <a name="projectGoals">Project Goals
+
+* [Project Goals](https://github.com/aol/cyclops-react/wiki/Project-goals)
+* [Interoperability](https://github.com/aol/cyclops-react/wiki/Interoperability)
 
 # <a name="common">Some common features
 
