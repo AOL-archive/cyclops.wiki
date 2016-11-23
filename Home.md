@@ -34,9 +34,19 @@
 		- [to take / drop / cycle](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_limit_skip_take_drop_cycle)
 		- [to flatMap ops](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_flatmap_operators_flatten)
 		- [to map ops](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_map_operators_map_cast)
-
+		- [to for comprehensions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_for_comprehensions)
+		- [to empty stream handling](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_empty_stream_handling)
+		- [to stream with a single value](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_stream_with_a_single_value)
+		- [to alt filter ops](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_filtering_filter_remove_oftype)
+		- [to scanLeft / scanRight](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_scanleft_scanright)
+		- [to assertions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_assertions)
+		- [to folds](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_foldleft_foldright_join_reduce)
+		- [to conversions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_conversions)
+		- [to async ops](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc#_async_terminal_operations)
 	- [Performance](#performance)
 	- [Pushing data into Streams](#pushing)
+		- [StreamSource](#streamSource)
+		- [Pipes](#pipes)
 	- [Repeatable Streams (Streamable)](#repeating)
 	- [Plumbing Streams](#plumbing)
 		- [Backpressure](#backpressure)
@@ -180,7 +190,8 @@ All cyclops-react data types implement Reactive Streams Publisher (e.g. extended
 
 # <a name="streaming">Streaming
 
-* [Working with Streams](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc))
+
+* [Introduction to cyclops-react Streams](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/streams.adoc))
 * [Streaming overview](https://github.com/aol/cyclops/wiki/Streams-in-cyclops-overview) : ReactiveSeq, Streamable and more
 * [A rational : Java 8 Streams 10 missing features](https://medium.com/@johnmcclean/java-8-streams-10-missing-features-ec82ee90b6c0)
 
@@ -192,10 +203,16 @@ All cyclops-react data types implement Reactive Streams Publisher (e.g. extended
 
 ## <a name="pushing">Pushing data into Streams
 
-* [StreamSource](https://github.com/aol/cyclops-react/wiki/StreamSource) for pushable Streams
-* [Pipes event bus](https://github.com/aol/cyclops-react/wiki/Pipes-:-an-event-bus)
-* [Pushing data into Java 8 Streams](http://jroller.com/ie/entry/pushing_data_into_java_8) - blog entry
 * [Stackoverflow answer showing how to do it with Queues](http://stackoverflow.com/a/28967294)
+
+## <a name="streamSource">StreamSource
+
+* [StreamSource](https://github.com/aol/cyclops-react/wiki/StreamSource) for pushable Streams
+* [Pushing data into Java 8 Streams](http://jroller.com/ie/entry/pushing_data_into_java_8) - blog entry
+
+## <a name="streamSource">Pipes
+
+* [Pipes event bus](https://github.com/aol/cyclops-react/wiki/Pipes-:-an-event-bus)
 
 ## <a name="repeatable">Repeatable Streams (Streamable)
 
