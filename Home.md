@@ -29,7 +29,7 @@
 		- [FutureStream concepts](#fsConcepts)
 			- [Performance](#fsPerformance)
 			- [Acting on Futures or Acting on Results](#fsActingOnFutures)
-			- [Configuration](#fsConfigruation)
+			- [Configuration](#fsConfiguration)
 - [Monad transformers via AnyM](#monadTransformers)
 - [Type Interfaces in cyclops-react](#typeInterfaces)
 - [Low level For Comprehensions](#forComp)
