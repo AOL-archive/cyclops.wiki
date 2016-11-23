@@ -27,9 +27,11 @@
 		- [Xor](#sumXor)
 	- [Product types (Tuples)](#product)
 	- [Product & Sum types (Ior)](#productAndSum)
+	- [Monads (pt 1)](#monads)
 	- [AnyM - a functor for Monads](#anyM)
-	- [For : for comprehensions api](#forApi)
-	- [Reader : Functional Dependency Injection](#reader)
+		- [Monad transformers via AnyM](#monadTransformers)
+		- [For : for comprehensions api](#forApi)
+		- [Reader : Functional Dependency Injection](#reader)
 	- [Structural Pattern matching and the visitor pattern](#patternMatching)
 		- [An introduction](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/pattern-matching.adoc)
 			- [to is/has](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/pattern-matching.adoc#_is_has)
@@ -86,7 +88,6 @@
 			- [Performance](#fsPerformance)
 			- [Acting on Futures or Acting on Results](#fsActingOnFutures)
 			- [Configuration](#fsConfiguration)
-- [Monad transformers via AnyM](#monadTransformers)
 - [Type Interfaces in cyclops-react](#typeInterfaces)
 - [Low level For Comprehensions](#forComp)
 - [Higher Kinded Types](#hkt)
@@ -203,7 +204,9 @@ See FutureStreams below for more advanced - infinite lazy Streams of Futures wit
 
 * [Ior](https://github.com/aol/cyclops-react/wiki/Ior)
 
-## <a name="anyM">Abstract over monads (AnyM)
+## <a name="monads">Monads
+
+## <a name="anyM">A Functor for monads (AnyM)
 
 AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for monadic values. AnyMSeq a monad for non-scalar monads.
 
@@ -212,6 +215,16 @@ AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for 
 * [AnyM for comprehensions](https://github.com/aol/cyclops/wiki/cyclops-monad-api-:---AnyM---for-comprehension-operators-(forEach2,-forEach3))
 * [Introduction to the cyclops-monad API](https://medium.com/@johnmcclean/introducing-the-cyclops-monad-api-a7a6b7967f4d#.7r6hyotds)
 * [cyclops-react organizes the cambrian expolsion of Java 8 libraries](https://blog.jooq.org/2016/05/12/cyclops-react-organises-the-cambrian-explosion-of-java-8-libraries/)
+
+#  <a name="monadTransformers">Monad transformers via AnyM
+
+[AnyM Refresher](https://github.com/aol/cyclops-react/wiki/AnyM)
+
+* [ListT example](https://github.com/aol/cyclops-react/wiki/ListT)
+* [OptionalT example](https://github.com/aol/cyclops-react/wiki/OptionalT)
+* [MaybeT example](https://github.com/aol/cyclops-react/wiki/MaybeT)
+* [FutureWT example](https://github.com/aol/cyclops-react/wiki/FutureWT)
+* [CompletableFutureT](https://github.com/aol/cyclops-react/wiki/CompletableFutureT)
 
 ## <a name="forApi">For comprehension API
 
@@ -392,15 +405,6 @@ ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implemen
 * [Separating task executors](https://github.com/aol/cyclops-react/wiki/Separating-Task-Executors)
 
 
-#  <a name="monadTransformers">Monad transformers via AnyM
-
-[AnyM Refresher](https://github.com/aol/cyclops-react/wiki/AnyM)
-
-* [ListT example](https://github.com/aol/cyclops-react/wiki/ListT)
-* [OptionalT example](https://github.com/aol/cyclops-react/wiki/OptionalT)
-* [MaybeT example](https://github.com/aol/cyclops-react/wiki/MaybeT)
-* [FutureWT example](https://github.com/aol/cyclops-react/wiki/FutureWT)
-* [CompletableFutureT](https://github.com/aol/cyclops-react/wiki/CompletableFutureT)
 
 #  <a name="typeInterfaces">Type Interfaces in cyclops-react
 
