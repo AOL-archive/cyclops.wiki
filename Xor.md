@@ -96,12 +96,26 @@ orElse and coflatMap can be used to manage Xor's that aren't present and provide
 
 ```java
 
-int result = Xor.priamry(10)
+int result = Xor.primary(10)
                 .orElse(-1); //10
 
 int result = Xor.secondary("hello")
                 .orElse(-1); //-1
 
 Xor.secondary()
-    .coflatMap(xor->xor.visit(s->10,p->p); //Xor.Primary[10]
+   .coflatMap(xor->xor.visit(s->10,p->p); //Xor.Primary[10]
+```
+
+## Pattern matching
+
+We can use the visit method to execute a function depending on whether the Xor is primary or secondary
+
+```java
+
+Xor.secondary(10)
+   .visit(s->"This is secondary",p->"This is primary"); //returns This is secondary
+      
+Xor.primary(10)
+   .visit(s->"This is secondary",p->"This is primary"); //returns This is primary
+
 ```
