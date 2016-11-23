@@ -125,7 +125,7 @@ AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for 
 
 * [AnyM intro](https://github.com/aol/cyclops-react/wiki/AnyM)
 * [AnyM creational methods](https://github.com/aol/cyclops/wiki/cyclops-moand-api-:-Creating-an-instanceof-AnyM)
-* [AnyM for comprehensions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/visitor-pattern.adoc)
+* [AnyM for comprehensions](https://github.com/aol/cyclops/wiki/cyclops-monad-api-:---AnyM---for-comprehension-operators-(forEach2,-forEach3))
 * [Introduction to the cyclops-monad API](https://medium.com/@johnmcclean/introducing-the-cyclops-monad-api-a7a6b7967f4d#.7r6hyotds)
 * [cyclops-react organizes the cambrian expolsion of Java 8 libraries](https://blog.jooq.org/2016/05/12/cyclops-react-organises-the-cambrian-explosion-of-java-8-libraries/)
 
