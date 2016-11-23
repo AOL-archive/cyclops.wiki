@@ -25,7 +25,9 @@
 			- [to structural matching on JDK classes](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/pattern-matching.adoc#_structural_matching_on_jdk_classes)
 		- [More Pattern matching and the visitor pattern](#patternMatching)
 	- [Combiners (Monoids & Semigroups)](#combiners)
-	- [Futures : Asynchronous execution](#asyncExec)
+	- [Asynchronous execution](#asyncExec)
+		- [Futures](#asyncExecFutures)
+		- [SimpleReact : Bulk ops on Futures](#asyncExecBulk)
 	- [Eval : Lazy Evaluation](#lazyEval)
 	- [Trampoline : Recursion](#recursion)
 	- [Sum Types (Optionals & Eithers)](#sum)
@@ -143,8 +145,18 @@
 
 ## <a name="asyncExec">Asynchronous execution
 
-* [CompletableFutures for working with CompletableFutues](https://github.com/aol/cyclops-react/wiki/CompletableFutures)
+## <a name="asyncExecFutures">Futures
+
 * [FutureW - a better CompletableFuture API](https://github.com/aol/cyclops-react/wiki/FutureW)
+* [CompletableFutures for working with CompletableFutues](https://github.com/aol/cyclops-react/wiki/CompletableFutures)
+
+## <a name="asyncExecBulk">SimpleReact : Future Bulk Ops
+
+* [SimpleReact : Stream of Futures](https://github.com/aol/cyclops-react/wiki/SimpleReact-overview)
+* [Let the illusion die : roll your own](https://medium.com/@johnmcclean/let-the-illusion-die-ad2318282bf8#.jkww8pmmp)
+* [SimpleReact : DataFlow](https://github.com/aol/cyclops-react/wiki/What-does-SimpleReact-do%3F)
+
+See FutureStreams below for more advanced - infinite lazy Streams of Futures with a huge range of extended operators
 
 ## <a name="lazyEval">Lazy Evaluation
 
