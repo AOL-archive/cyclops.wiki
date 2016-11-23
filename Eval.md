@@ -77,6 +77,6 @@ Accumulate allows us to accumulate the present values in a List of Maybes.
 Eval<Integer> just = Eval.now(10);
 
 
-Eval<Integer> maybes = Maybe.accumulateJust(Monoids.intSum,ListX.of(just,  Maybe.just(1)));
+Eval<Integer> maybes = Maybe.accumulate(Monoids.intSum,ListX.of(just,  Maybe.just(1)));
 //Eval.just(11)
 ```
