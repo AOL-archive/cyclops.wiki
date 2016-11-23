@@ -379,6 +379,7 @@ cyclops-react Types are defined in the [types](http://static.javadoc.io/com.aol.
 * [Filterable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Filterable)
 * [Foldable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Foldable)
 * [Functor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Functor)
+* [HotStream](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-HotStream)
 * [MonadicValue](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue)
 * [MonadicValue1](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue1)
 * [MonadicValue2](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue2)
