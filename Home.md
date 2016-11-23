@@ -20,7 +20,7 @@
 		- [SimpleReact : Bulk ops on Futures](#asyncExecBulk)
 	- [Eval : Lazy Evaluation](#lazyEval)
 		- [Trampoline : Recursion](#recursion)
-	- [Sum Types (Optionals & Eithers) & Product types](#sum)
+	- [Sum & Product types (Optionals & Tuples)](#sum)
 		- [Maybe](#sumMaybe)
 		- [Try](#sumTry)
 		- [FeatureToggle](#sumFeatureToggle)
