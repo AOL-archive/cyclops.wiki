@@ -366,6 +366,7 @@ cyclops-react Types are defined in the [types](http://static.javadoc.io/com.aol.
 
 * [ApplicativeFunctor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ApplicativeFunctor)
 * [BiFunctor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-BiFunctor)
+* [EmptyUnit](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-EmptyUnit)
 * [Filterable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Filterable)
 * [Foldable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Foldable)
 * [Functor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Functor)
