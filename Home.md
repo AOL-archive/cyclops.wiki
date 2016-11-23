@@ -27,7 +27,11 @@
 	- [Futures : Asynchronous execution](#asyncExec)
 	- [Eval : Lazy Evaluation](#lazyEval)
 	- [Trampoline : Recursion](#recursion)
-	- [Sum Types (Try, Xor, Maybe, FeatureToggle, Optionals)](#sum)
+	- [Sum Types (Optionals & Eithers)](#sum)
+		- [Maybe](#sumMaybe)
+		- [Try](#sumTry)
+		- [FeatureToggle](#sumFeatureToggle)
+		- [Xor](#sumXor)
 	- [Product types (Tuples)](#product)
 	- [Product & Sum types (Ior)](#productAndSum)
 	- [AnyM - a functor for Monads](#anyM)
@@ -146,16 +150,29 @@
 * [Trampoline](https://github.com/aol/cyclops/wiki/Trampoline-:-Stackless-Recursion-for-Java-8)
 * [Trampolining: a practical guide for awesome Java Developers](https://medium.com/@johnmcclean/trampolining-a-practical-guide-for-awesome-java-developers-4b657d9c3076#.ecg7agr07)
 
-## <a name="sum">Sum Types (Try, Xor, Maybe, FeatureToggle)
+## <a name="sum">Sum Types
+
+* [Working with Optionals](https://github.com/aol/cyclops-react/wiki/Optionals)
+
+## <a name="sumMaybe">Maybe
+
+* [Maybe: just (like Haskell) / none](https://github.com/aol/cyclops-react/wiki/Maybe)
+* [Maybe: A lazy tail-recursive version of Optional](https://medium.com/@johnmcclean/future-java-today-9eef0e4dd126#.7274sd23t)
+
+## <a name="sumTry">Try
 
 * [Try functional exception handling for Java 8](https://github.com/aol/cyclops/wiki/Try-:-functional-exception-handling-for-Java-8)
 * [Why cyclops-react Try](http://softwareengineering.stackexchange.com/a/319440/229756)
 * [Try examples](https://github.com/aol/cyclops/wiki/Try-examples)
 * [When Functional Try outperforms Try / Catch](https://medium.com/@johnmcclean/when-functional-try-outperforms-try-catch-c44e83ec7939#.mkmc0ihgq)
+
+## <a name="sumFeatureToggle">Feature Toggle
+
 * [Feature Toggling](https://github.com/aol/cyclops/wiki/Enable-and-disable-production-features)
 * [Feature Toggling with cyclops](https://medium.com/@johnmcclean/feature-toggling-with-cyclops-a29d1eead62c#.gqc0z6b2h) Blog post
-* [Maybe: A lazy tail-recursive version of Optional](https://medium.com/@johnmcclean/future-java-today-9eef0e4dd126#.7274sd23t)
-* [Working with Optionals](https://github.com/aol/cyclops-react/wiki/Optionals)
+
+## <a name="sumXor">Xor
+
 * [Validator : lazy active validator, works with Xor](https://github.com/aol/cyclops-react/wiki/Validator)
 * [Xor : exclusive Or, a right biased Either type](https://github.com/aol/cyclops-react/wiki/Xor)
 
