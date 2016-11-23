@@ -22,4 +22,9 @@ AnyM is a mechanism whereby we can abstract over any Java Functor and Monad type
 
 The encoding of Derive4j HKTs allows cyclops-react to accept 3rd party types encoded in such a manner into it's APIs in way that maintains full type information.
 
+## Further reading
+
+* [Introduction to cyclops-react](http://www.slideshare.net/JohnMcClean2/introduction-to-cyclopsreact)
+* [Unifying the Java 8 Cambrian Explosion with cyclops-react](https://medium.com/@johnmcclean/unifying-the-java-8-cambrian-explosion-with-cyclops-react-5cbf62c380e2#.6g1aj6j7a)
+* [cyclops-react organizes the Java 8 Cambrian Explosion](https://blog.jooq.org/2016/05/12/cyclops-react-organises-the-cambrian-explosion-of-java-8-libraries/)
 
