@@ -9,7 +9,7 @@
 		- [to Memoization](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/lambdas.adoc#_memoization)
 		- [to Currying, Uncurrying & Partial Application](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/lambdas.adoc#_currying_uncurrying)
 		- [to Type Inferencing](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/lambdas.adoc#_type_inferencing)
-	- [More Functions](#functions)
+	- [Read on more articles on functions ..](#functions)
 - [Control Structures](#control)
 	- [Combiners (Monoids & Semigroups)](#combiners)
 	- [Asynchronous execution](#asyncExec)
