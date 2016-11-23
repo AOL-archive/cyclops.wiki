@@ -15,7 +15,7 @@ In cyclops-react it has the following methods
 * join - reduce to a single String
 * mapReduce - perform a map operation before a reduction / foldLeft
 * print/printOut/printErr - write the contents of the foldable to a PrintOutputStream
-* reduce - reduce to a single value starting from the start
+* reduce - reduce to a single value starting from the start. NB reduce is used everywhere rather than fold/foldLeft
 * schedule - emit values one at a time on a schedule to a HotStream
 * single - return the *single* value in this foldable, otherwise throw and Exception / replace with default if 0 or more than 1 element.
 * stream - convert foldable to a Stream
