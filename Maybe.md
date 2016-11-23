@@ -17,6 +17,21 @@ int result = Maybe.just(10)
 
 ## Recover / orElse /coflatMap
 
+Recover orElse and coflatMap can be used to manage Maybe's that aren't present and provide a default value.
+```java
+Maybe.just(10)
+     .recover(-1); //Maybe[10]
+Maybe.none()
+     .recover(-1); //Maybe[-1]
+ 
+
+int result = Maybe.none()
+                  .orElse(-1); //-1
+
+Maybe.none()
+     .coflatMap(maybe->maybe.visit(Maybe::get,()->-1); //Maybe[-1]
+```
+
 ## Sequence
 
 ## Accumulating
