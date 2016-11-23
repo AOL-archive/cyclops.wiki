@@ -376,6 +376,7 @@ cyclops-react Types are defined in the [types](http://static.javadoc.io/com.aol.
 * [Traversable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Traversable)
 * [Value](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Value)
 * [Visitable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Visitable)
+* [Unit](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Unit)
 * [Zippable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Zippable)
 
 # <a name="forComp">For Comprehension Mechanics
