@@ -294,7 +294,7 @@ All cyclops-react data types implement Reactive Streams Publisher (e.g. extended
 
 * [Applying Backpressure across Streams](https://medium.com/@johnmcclean/applying-back-pressure-across-streams-f8185ad57f3a#.szymzi9nj)
 
-## <a name="jooλ">Features inherited from jooλ 
+## <a name="jooλ">SQL Style Streaming : Features inherited from jooλ 
 
 ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implement jooλ Collection API.
 
@@ -318,7 +318,8 @@ ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implemen
 ## <a name="futureStreams">FutureStreams
 
 * [LazyFutureStream overview](https://github.com/aol/cyclops-react/wiki/LazyFutureStream) : A powerful API for infinite parallel Streaming
-* [SimpleReactStream overview](https://github.com/aol/cyclops-react/wiki/1.-simple-react-overview) : an easy to use API for finite eager parellel Streaming
+* [SimpleReactStream overview](https://github.com/aol/cyclops-react/wiki/simple-react-streams-overview) : an easy to use API for finite eager parellel Streaming
+* [Stream type overview](https://github.com/aol/cyclops-react/wiki/simple-react-streams-overview)
 * [LazyFutureStream & reactive-streams](https://github.com/aol/cyclops-react/wiki/A-Reactive-Streams-Publisher-or-Subscriber)
 * [A simple API (simple-react) and a rich api (LazyFutureStream](https://github.com/aol/cyclops-react/wiki/A-simple-API,-and-a-Rich-API)
 * [Asynchronous terminal operations](https://github.com/aol/cyclops-react/wiki/Asynchronous-terminal-operations)
