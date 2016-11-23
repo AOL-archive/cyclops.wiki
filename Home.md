@@ -363,6 +363,7 @@ ReactiveSeq & LazyFutureStream extend jooλ's Seq. Extended Collections implemen
 cyclops-react Types are defined in the [types](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/types/package-frame.html) package and sub-packages
 
 * [ApplicativeFunctor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ApplicativeFunctor)
+* [BiFunctor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-BiFunctor)
 * [Filterable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Filterable)
 * [Foldable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Foldable)
 * [Functor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Functor)
