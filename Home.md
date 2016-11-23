@@ -205,6 +205,7 @@ All cyclops-react data types implement Reactive Streams Publisher (e.g. extended
 
 ## <a name="rsSubscribers">Reactive Streams Subscribers
 
+* [SeqSubscriber - subscribe to sequences / streams](https://github.com/aol/cyclops-react/wiki/ReactiveStreams-:-SeqSubscriber)
 * [ValueSubscriber - subscribe for a single value](https://github.com/aol/cyclops-react/wiki/Reactive-Streams-:-ValueSubscriber)
 
 # <a name="streaming">Streaming
