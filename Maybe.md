@@ -29,9 +29,19 @@ int result = Maybe.none()
                   .orElse(-1); //-1
 
 Maybe.none()
-     .coflatMap(maybe->maybe.visit(Maybe::get,()->-1); //Maybe[-1]
+     .coflatMap(maybe->maybe.visit(v->v,()->-1); //Maybe[-1]
 ```
+### Applicative Functor
 
+Combine values of any type asynchronously
+
+```java
+
+Maybe.just(10)
+       .combine(Xor.primary(10),(a,b)->a+b);
+//Maybe[20]
+
+```
 ## Sequence
 
 ## Accumulating
