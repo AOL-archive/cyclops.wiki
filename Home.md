@@ -15,7 +15,8 @@
 	- [Asynchronous execution](#asyncExec)
 		- [Futures](#asyncExecFutures)
 		- [SimpleReact : Bulk ops on Futures](#asyncExecBulk)
-	- [Eval : Lazy Evaluation](#lazyEval)
+	- [Lazy Evaluation](#lazy)
+		- [Eval](#lazyEval)
 		- [Trampoline : Recursion](#recursion)
 	- [Sum & Product types (Optionals & Tuples)](#sum)
 		- [Maybe](#sumMaybe)
@@ -146,8 +147,9 @@
 
 See FutureStreams below for more advanced - infinite lazy Streams of Futures with a huge range of extended operators
 
-## <a name="lazyEval">Lazy Evaluation
+## <a name="lazy">Lazy Evaluation
 
+## <a name="lazyEval">Eval
 * [Eval - monadic, tail recursive, lazy evaluation with caching](https://github.com/aol/cyclops-react/wiki/Eval)
 * [Brief introduction to Eval](https://docs.google.com/presentation/d/1vqaangBCl9ibzewE7KXzMhevjmMWBrAgJixi5cOqb_A/edit?usp=sharing)
 
