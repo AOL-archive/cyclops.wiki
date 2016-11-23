@@ -134,12 +134,12 @@
 
 ## <a name="asyncExec">Asynchronous execution
 
-## <a name="asyncExecFutures">Futures
+### <a name="asyncExecFutures">Futures
 
 * [FutureW - a better CompletableFuture API](https://github.com/aol/cyclops-react/wiki/FutureW)
 * [CompletableFutures for working with CompletableFutues](https://github.com/aol/cyclops-react/wiki/CompletableFutures)
 
-## <a name="asyncExecBulk">SimpleReact : Future Bulk Ops
+### <a name="asyncExecBulk">SimpleReact : Future Bulk Ops
 
 * [SimpleReact : Stream of Futures](https://github.com/aol/cyclops-react/wiki/SimpleReact-overview)
 * [Let the illusion die : roll your own](https://medium.com/@johnmcclean/let-the-illusion-die-ad2318282bf8#.jkww8pmmp)
@@ -149,11 +149,12 @@ See FutureStreams below for more advanced - infinite lazy Streams of Futures wit
 
 ## <a name="lazy">Lazy Evaluation
 
-## <a name="lazyEval">Eval
+### <a name="lazyEval">Eval
+
 * [Eval - monadic, tail recursive, lazy evaluation with caching](https://github.com/aol/cyclops-react/wiki/Eval)
 * [Brief introduction to Eval](https://docs.google.com/presentation/d/1vqaangBCl9ibzewE7KXzMhevjmMWBrAgJixi5cOqb_A/edit?usp=sharing)
 
-## <a name="recursion">Recursion
+### <a name="recursion">Recursion
 
 * [Trampoline](https://github.com/aol/cyclops/wiki/Trampoline-:-Stackless-Recursion-for-Java-8)
 * [Trampolining: a practical guide for awesome Java Developers](https://medium.com/@johnmcclean/trampolining-a-practical-guide-for-awesome-java-developers-4b657d9c3076#.ecg7agr07)
@@ -162,40 +163,40 @@ See FutureStreams below for more advanced - infinite lazy Streams of Futures wit
 
 * [Working with Optionals](https://github.com/aol/cyclops-react/wiki/Optionals)
 
-## <a name="sumMaybe">Maybe
+### <a name="sumMaybe">Maybe
 
 * [Maybe: just (like Haskell) / none](https://github.com/aol/cyclops-react/wiki/Maybe)
 * [Maybe: Future Java Today](https://medium.com/@johnmcclean/future-java-today-9eef0e4dd126#.7274sd23t)
 
-## <a name="sumTry">Try
+### <a name="sumTry">Try
 
 * [Try functional exception handling for Java 8](https://github.com/aol/cyclops/wiki/Try-:-functional-exception-handling-for-Java-8)
 * [Why cyclops-react Try](http://softwareengineering.stackexchange.com/a/319440/229756)
 * [Try examples](https://github.com/aol/cyclops/wiki/Try-examples)
 * [When Functional Try outperforms Try / Catch](https://medium.com/@johnmcclean/when-functional-try-outperforms-try-catch-c44e83ec7939#.mkmc0ihgq)
 
-## <a name="sumFeatureToggle">Feature Toggle
+### <a name="sumFeatureToggle">Feature Toggle
 
 * [Feature Toggling](https://github.com/aol/cyclops/wiki/Enable-and-disable-production-features)
 * [Feature Toggling with cyclops](https://medium.com/@johnmcclean/feature-toggling-with-cyclops-a29d1eead62c#.gqc0z6b2h) Blog post
 
-## <a name="sumXor">Xor
+### <a name="sumXor">Xor
 
 * [Validator : lazy active validator, works with Xor](https://github.com/aol/cyclops-react/wiki/Validator)
 * [Xor : exclusive Or, a right biased Either type](https://github.com/aol/cyclops-react/wiki/Xor)
 
-## <a name="product">Product types (Tuples)
+### <a name="product">Product types (Tuples)
 
 * [Tuples from jOOλ](http://www.jooq.org/products/jOO%CE%BB/javadoc/0.9.11/org/jooq/lambda/tuple/package-frame.html): Javadoc link. cyclops-react extends jooλ
 * [Power Tuples independent cyclops module](https://github.com/aol/cyclops/wiki/Power-Tuples)
 
-## <a name="productAndSum">Product & Sum types
+### <a name="productAndSum">Product & Sum types
 
 * [Ior](https://github.com/aol/cyclops-react/wiki/Ior)
 
 ## <a name="monads">Monads
 
-## <a name="anyM">A Functor for monads (AnyM)
+### <a name="anyM">A Functor for monads (AnyM)
 
 AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for monadic values. AnyMSeq a monad for non-scalar monads.
 
@@ -205,7 +206,7 @@ AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for 
 * [Introduction to the cyclops-monad API](https://medium.com/@johnmcclean/introducing-the-cyclops-monad-api-a7a6b7967f4d#.7r6hyotds)
 * [cyclops-react organizes the cambrian expolsion of Java 8 libraries](https://blog.jooq.org/2016/05/12/cyclops-react-organises-the-cambrian-explosion-of-java-8-libraries/)
 
-#  <a name="monadTransformers">Monad transformers via AnyM
+###  <a name="monadTransformers">Monad transformers via AnyM
 
 [AnyM Refresher](https://github.com/aol/cyclops-react/wiki/AnyM)
 
@@ -215,7 +216,7 @@ AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for 
 * [FutureWT example](https://github.com/aol/cyclops-react/wiki/FutureWT)
 * [CompletableFutureT](https://github.com/aol/cyclops-react/wiki/CompletableFutureT)
 
-## <a name="forApi">For comprehension API
+### <a name="forApi">For comprehension API
 
 * [For intro](https://github.com/aol/cyclops-react/wiki/For)
 
@@ -228,7 +229,7 @@ Compose your own
 
 * [Low level For Comprehensions](#forComp)
 
-## <a name="reader">Reader monad
+### <a name="reader">Reader monad
 
 * [Reader functional dependency injection](https://github.com/aol/cyclops-react/wiki/Reader-:-functional-dependency-injection)
 
