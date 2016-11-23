@@ -15,7 +15,7 @@
 	- [For : for comprehensions api](#forApi)
 	- [Reader : Functional Dependency Injection](#reader)
 - [Reactive Streams](#reactiveStreams)
-	- [Reactive Streams Subscribers](#rsPublishers)
+	- [Reactive Streams Publishers](#rsPublishers)
 	- [Reactive Streams Subscribers](#rsSubscribers)
 - [Streaming](#streaming)
 	- [Performance](#performance)
