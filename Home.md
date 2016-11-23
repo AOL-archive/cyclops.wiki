@@ -20,7 +20,7 @@
 	- [Repeatable Streams (Streamable)](#repeating)
 	- [Plumbing Streams](#plumbing)
 		- [Backpressure](#backpressure)
-	- [Features inherited from jooλ](#jooλ) 
+	- [SQL Window functions (and more) inherited from jooλ](#jooλ) 
 	- [ReactiveSeq (powerful sequential Streaming)](#reactiveSeq)
 	- [FutureStreams](#futureStreams)
 		- [Operators](#fsOperators)
