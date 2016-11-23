@@ -1,0 +1,3 @@
+# ListX
+
+[ListX](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/data/collections/extensions/standard/ListX.html) is an extended JDK List. It implements [List]( ), [ConvertableSequence]( ), [CyclopsCollectable]( ), [ExtendedTraversable]( ), [Filterable]( ), [Foldable]( ), [Functor]( ), java.lang.Iterable<T>, [IterableFilterable]( ), [IterableFoldable]( ), [IterableFunctor] ( ),  OnEmpty<T>, OnEmptySwitch<T,java.util.List<T>>, org.reactivestreams.Publisher<T>, [Sequential]( ), [To]( ), [TransformerTraversable](), [Traversable]( ), [Unit](), [Zippable]( ), [ZippingApplicativable]( )
