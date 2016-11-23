@@ -1,4 +1,4 @@
-eXclusive Or (Xor)
+# Xor : eXclusive Or
  
 [Xor](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/control/Xor.html) is a 'Right' (or primary type) biased disjunct union. Often called Either, but in a generics heavy Java world Xor is half the length of Either.
 
@@ -6,9 +6,12 @@ No 'projections' are provided, swap() and secondaryXXXX alternative methods can 
 
 ## Class Hierarchy
 
+![Xor](https://cloud.githubusercontent.com/assets/9964792/20565918/43fd0134-b18b-11e6-824e-eaef9b281fc6.png)
+
 [Xor](http://static.javadoc.io/com.aol.simplereact/cyclops-react/1.0.2/com/aol/cyclops/control/Xor.html) inherits from the following cyclops types (and others) [ApplicativeFunctor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-ApplicativeFunctor), [Filterable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Filterable), [Foldable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Foldable), [Functor](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Functor), [MonadicValue1](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-MonadicValue1), [To](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-To), [Value](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Value),[Visitable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Visitable) and [Zippable](https://github.com/aol/cyclops-react/wiki/Type-Interfaces-:-Zippable).
 
 
+## Examples 
 
 Xor is used to represent values that can be one of two states (for example a validation result, either everything is ok - or we have an error).
 It can be used to avoid a common design anti-pattern where an Object has two fields one of which is always null (or worse, both are defined as Optionals).
@@ -28,6 +31,7 @@ public class Member{
     
 }
 ```
+
 Xor's have two states
 1. Primary : Most methods operate naturally on the primary type, if it is present. If it is not, nothing happens.
 1. Secondary : Most methods do nothing to the secondary type if it is present. 
