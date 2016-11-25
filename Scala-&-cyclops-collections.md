@@ -1,3 +1,4 @@
+* Also see [JavaSlang and cyclops collections](https://github.com/aol/cyclops-react/wiki/JavaSlang-and-cyclops-collections)
 
 |  Scala collection | cyclops-scala   | pcollections interface   | JDK Interface  | Description  |
 |---|---|---|---|---|
