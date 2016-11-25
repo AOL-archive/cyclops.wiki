@@ -441,6 +441,8 @@ Using the cyclops-react Do builder. In general prefer using com.aol.cyclops.cont
 
 * [Type classes](https://github.com/aol/cyclops/wiki/Type-classes)
 
+* [Applicative Type Class](https://github.com/aol/cyclops/wiki/Type-Classes-:-Applicative)
+
 # <a name="integrations">Integrations
 
 Integrations include
