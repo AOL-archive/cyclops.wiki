@@ -1,5 +1,5 @@
 
-* Also see [Scala and cyclops collections](https://github.com/aol/cyclops-react/wiki/Scala-%26-cyclops-collections/_edit)
+* Also see [Scala and cyclops collections](https://github.com/aol/cyclops-react/wiki/Scala-%26-cyclops-collections)
 
 |  JavaSlang collection | cyclops-scala   | pcollections interface   | JDK Interface  | Description  |
 |---|---|---|---|---|
