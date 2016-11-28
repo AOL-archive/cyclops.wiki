@@ -1,5 +1,6 @@
 
 * Also see [Scala and cyclops collections](https://github.com/aol/cyclops-react/wiki/Scala-%26-cyclops-collections)
+* Also see [Clojure and cyclops collections](https://github.com/aol/cyclops-react/wiki/Clojure-and-cyclops-collections)
 * Also see [JavaSlang and cyclops collections](https://github.com/aol/cyclops-react/wiki/JavaSlang-and-cyclops-collections)
 
 
