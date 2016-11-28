@@ -2,6 +2,11 @@
 - [Project Goals](#projectGoals)
 - [Some common features](#common)
 - [Collections](#collections)
+	- [Collection eXtentions](#collectionsX)
+	- [Scala](#collectionsScala)
+	- [Clojure](#collectionsClojure)
+	- [Dexx](#collectionsDexx)
+	- [JavaSlang](#collectionsJavaSlang)
 - [Functions](#functions)
 	- [An Introduction](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/lambdas.adoc)
 		- [to FluentFunctions](http://gist.asciidoctor.org/?github-aol/simple-react//user-guide/lambdas.adoc#_fluentfunctions)
@@ -106,20 +111,20 @@
 * [Lazy Extended Collections](https://medium.com/@johnmcclean/faster-lazy-extended-powerful-jdk-collections-5a519ab582ae#.m6cbebjs5) - Fast and powerful
 * [Extending JDK 8 Collections](https://medium.com/@johnmcclean/extending-jdk-8-collections-8ae8d43dd75e#.3grjedpnb)
 
-## Scala
+## <a name="collectionsScala">Scala
 
 * [Scala Persistent Collection Bindings](https://github.com/aol/cyclops-react/wiki/Scala-&-cyclops-collections)
 
-## Clojure
+## <a name="collectionsClojure">Clojure
 
 * [Clojure Persistent Collection Bindings](https://github.com/aol/cyclops-react/wiki/Clojure-and-cyclops-collections)
 
-## Dexx
+## <a name="collectionsDexx">Dexx
 
 * [Dexx Persistent Collection Bindings](https://github.com/aol/cyclops-react/wiki/Dexx-and-cyclops-collections)
 
 
-## JavaSlang
+## <a name="collectionsJavaSlang">JavaSlang
 
 * [JavaSlang Persistent Collection Bindings](https://github.com/aol/cyclops-react/wiki/JavaSlang-and-cyclops-collections)
 
