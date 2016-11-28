@@ -1,3 +1,4 @@
+* Also see [Clojure and cyclops collections](https://github.com/aol/cyclops-react/wiki/Clojure-and-cyclops-collections)
 * Also see [JavaSlang and cyclops collections](https://github.com/aol/cyclops-react/wiki/JavaSlang-and-cyclops-collections)
 * Also see [Dexx and cyclops collections](https://github.com/aol/cyclops-react/wiki/Dexx-and-cyclops-collections)
 
