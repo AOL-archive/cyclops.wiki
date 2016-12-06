@@ -242,6 +242,8 @@ AnyM is a functor for Monads, with two monadic sub-types. AnyMValue a monad for 
 
 ### <a name="forApi">For comprehension API
 
+* [Cyclops Java by example N-Queens](https://medium.com/@johnmcclean/cyclops-java-by-example-n-queens-7cacbb05f684#.q5lakitqk) - blog post
+* [For Comprehension Operators per type](https://github.com/aol/cyclops-react/wiki/For-operators)
 * [For intro](https://github.com/aol/cyclops-react/wiki/For)
 
 Related : For Comprehensions in Scala
