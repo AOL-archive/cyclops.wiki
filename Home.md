@@ -289,6 +289,7 @@ All cyclops-react data types implement Reactive Streams Publisher (e.g. extended
 
 ## <a name="performance">Performance
 
+* [Working with Primitives Directly](https://github.com/aol/cyclops-react/wiki/Working-with-Primitives-in-Streams)
 * [Optimizing cyclops-react Streams](https://medium.com/@johnmcclean/optimizing-simple-react-streams-30b6929fafeb#.dfdqwc7tv)
 * [Fast Futures and Fast Future Pooling](https://github.com/aol/cyclops-react/wiki/FastFutures-and-FastFuture-Pooling) : Fast Futures ~2.5 faster than CompletableFutures in LazyFutureStreams
 
