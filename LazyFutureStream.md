@@ -4,7 +4,7 @@ LazyFutureStream is a Java 8 Stream with a twist. Each element in the Stream is 
 
 ##Creating a Stream
 
-An LazyFutureStream behaves similarly to a standard Java 8 Stream on creation. It will not start executing asynchronous tasks until a terminal operation is invoked. There are a number of helpful factory methods. Similarly to Java 8 Stream it can be created via of(T... data).
+A LazyFutureStream behaves similarly to a standard Java 8 Stream on creation. It will not start executing asynchronous tasks until a terminal operation is invoked. There are a number of helpful factory methods. Similarly to Java 8 Stream it can be created via of(T... data).
 
     Stream.of(1,2,3,4)
     LazyFutureStream.of(1,2,3,4)
@@ -24,7 +24,7 @@ Calling collect on the above Streams would result in a Collection containing 2,3
 The operation between these two Streams is also different. The JDK parallel Stream operates by generating [substreams that are processed in parallel](http://docs.oracle.com/javase/tutorial/collections/streams/parallelism.html)
 > When a stream executes in parallel, the Java runtime partitions the stream into multiple substreams. Aggregate operations iterate over and process these substreams in parallel and then combine the results.
 
-LazyFutureStream operates by executing each individual operation independently and responding to asynchronously to a call back when it completes. This allows us to capture and respond to the state of each task when it completes. When can catch and recover from errors, for example. We can retry, if the call fails.  We could also change the concurrency rules for each stage in the LazyFutureStream. We can also send in multiple map requests to the same stage, forking the Stream in multiple directions.
+LazyFutureStream operates by executing each individual operation independently and responding asynchronously to a callback when it completes. This allows us to capture and respond to the state of each task when it completes. Then we can catch and recover from errors, for example. We can retry, if the call fails.  We could also change the concurrency rules for each stage in the LazyFutureStream. We can also send in multiple map requests to the same stage, forking the Stream in multiple directions.
 
 ##Infinite processing
 
@@ -41,7 +41,7 @@ Run allows the triggering terminal operation of a LazyFutureStream to run on a s
 
 ###Limiting infinite streams
 
-As of SimpleReact v0.4 some care needs to be taken when using #limit# with #infinite# LazyFutureStreams. Some LazyFutureStream methods are implemented by populating an asynchronous queue and then reading data sequentially in a different stream from there. If the desired affect is constant processing of Streaming data, this should have no impact.
+As of SimpleReact v0.4 some care needs to be taken when using #limit# with #infinite# LazyFutureStreams. Some LazyFutureStream methods are implemented by populating an asynchronous queue and then reading data sequentially in a different stream from there. If the desired effect is constant processing of Streaming data, this should have no impact.
 
 But where users only want to process some portion of the LazyFutureStream, by applying a limit, that limit needs to be applied in the Stream before (rather than after) affected operations such as flatMap. With the exception of flatMap and merge which return LazyFutureStream, all impacted operations return Seq instead of LazyFutureStream. We intend to add auto-closing for infinite producers when such methods are called in the future, but for now, if you wish to apply a limit to a LazyFutureStream, please do so before calling a function with return type Seq (or flatMap / merge).
 
@@ -71,7 +71,7 @@ All of the jOOλ Seq methods.
                                                                  acc.appendData(next))    
                       ).consume(aggregateData -> addToQueue(aggregateData))
 
-To split an LazyFutureStream
+To split a LazyFutureStream
      
      LazyFutureStream<Integer> stream = LazyFutureStream.of(1,2,3,4)
                                                 .map(it->it*1000000);
@@ -98,7 +98,7 @@ Another example
 
 Some methods in LazyFutureStream operate both synchronously and asynchronously. For example *merge* synchronously merges two streams. But.. it operates synchronously on an immediately available Stream of CompletableFutures. The results of those futures, the actual results of the merge, are populated asynchronously.
 
-Operations will operate as asynchronously as possible with LazyFutureStreams. For example reduce operations will start processing as soon as the first future results start flowing in to that phase, but meanwhile Futures from much earlier phases may still be waiting to be populated while processing or I/O operations continue on a separate thread.
+Operations will operate as asynchronously as possible with LazyFutureStreams. For example reduce operations will start processing as soon as the first future results start flowing into that phase, but meanwhile, Futures from much earlier phases may still be waiting to be populated while processing or I/O operations continue on a separate thread.
 
 ## Visualising LazyFutureStream Operations
 
@@ -106,7 +106,7 @@ The LazyFutureStream flow is triggered by a terminal operation, and can be manag
 
 
 **limit** - limits computations started.
-When a limit is applied to  a LazyFutureStream it is applied to the tasks before they start. For versions before the planned SimpleReact v0.5, specifying a limit early in a LazyFutureStream that you don’t want to run constantly is recommended. v0.5 will include the ability for consuming threads to auto-close producing threads and reduce the need for programatic management of LazyFutureStreams by users.
+When a limit is applied to a LazyFutureStream it is applied to the tasks before they start. For versions before the planned SimpleReact v0.5, specifying a limit early in a LazyFutureStream that you don’t want to run constantly is recommended. v0.5 will include the ability for consuming threads to auto-close producing threads and reduce the need for programmatic management of LazyFutureStreams by users.
 
 ![lazyfuturestream limit](https://cloud.githubusercontent.com/assets/9964792/6320738/04cd3678-bade-11e4-9268-b224b6c2dd21.png)
 **skip** - For LazyFutureStream specifying a skip will skip the first X tasks specified in the previous stage.
