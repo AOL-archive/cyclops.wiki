@@ -2,21 +2,21 @@
 
 LazyFutureStream is a Java 8 Stream with a twist. Each element in the Stream is a Future task that is executed asynchronously, lazily, and potentially in parallel.
 
-##Creating a Stream
+## Creating a Stream
 
 A LazyFutureStream behaves similarly to a standard Java 8 Stream on creation. It will not start executing asynchronous tasks until a terminal operation is invoked. There are a number of helpful factory methods. Similarly to Java 8 Stream it can be created via of(T... data).
 
     Stream.of(1,2,3,4)
     LazyFutureStream.of(1,2,3,4)
 
-##Asynchronous sequential operation
+## Asynchronous sequential operation
 
     Stream.of(1,2,3,4).map(it->it+1)
     LazyFutureStream.of(1,2,3,4).map(it->it+1)
 
 Calling collect on the above Streams would result in a Collection containing 2,3,4,5. But the process by which that result was arrived at, would be very different. The LazyFutureStream would execute the non-terminal steps sequentially, but *on a separate thread* (free-thread concurrency). The standard Stream would operate on the current thread. Collect is a JDK 8 Stream method that blocks the current thread. LazyFutureStream can collect on a separate thread using allOf.
 
-##Parallel operation
+## Parallel operation
 
     Stream.of(1,2,3,4).parallel().map(it->it+1).collect(Collector.toList())
     LazyFutureStream.parallel(1,2,3,4).map(it->it+1).collect(Collector.toList())
@@ -26,11 +26,11 @@ The operation between these two Streams is also different. The JDK parallel Stre
 
 LazyFutureStream operates by executing each individual operation independently and responding asynchronously to a callback when it completes. This allows us to capture and respond to the state of each task when it completes. Then we can catch and recover from errors, for example. We can retry, if the call fails.  We could also change the concurrency rules for each stage in the LazyFutureStream. We can also send in multiple map requests to the same stage, forking the Stream in multiple directions.
 
-##Infinite processing
+## Infinite processing
 
 LazyFutureStreams can be very large, potentially infinite in fact. LazyFutureStream provides some functions that help manage that fact.
 
-###run
+### run
 
 Run allows the triggering terminal operation of a LazyFutureStream to run on a separate thread. This means the LazyFutureStream can be configured so as to run constantly while the current thread remains unblocked.
 
@@ -39,14 +39,14 @@ Run allows the triggering terminal operation of a LazyFutureStream to run on a s
                        .consume(record -> save(record))
                        .run()
 
-###Limiting infinite streams
+### Limiting infinite streams
 
 As of SimpleReact v0.4 some care needs to be taken when using #limit# with #infinite# LazyFutureStreams. Some LazyFutureStream methods are implemented by populating an asynchronous queue and then reading data sequentially in a different stream from there. If the desired effect is constant processing of Streaming data, this should have no impact.
 
 But where users only want to process some portion of the LazyFutureStream, by applying a limit, that limit needs to be applied in the Stream before (rather than after) affected operations such as flatMap. With the exception of flatMap and merge which return LazyFutureStream, all impacted operations return Seq instead of LazyFutureStream. We intend to add auto-closing for infinite producers when such methods are called in the future, but for now, if you wish to apply a limit to a LazyFutureStream, please do so before calling a function with return type Seq (or flatMap / merge).
 
 
-##All of the Stream methods are available
+## All of the Stream methods are available
 
 e.g.
 
@@ -94,7 +94,7 @@ Another example
       List<SavedData> response = dataStream.map(data -> confirmSaved(data))
                                 .block(); //<-- responsive save attempt
 
-###Asynchronous core operations and Synchronous support operations
+### Asynchronous core operations and Synchronous support operations
 
 Some methods in LazyFutureStream operate both synchronously and asynchronously. For example *merge* synchronously merges two streams. But.. it operates synchronously on an immediately available Stream of CompletableFutures. The results of those futures, the actual results of the merge, are populated asynchronously.
 
