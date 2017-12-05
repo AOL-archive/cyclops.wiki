@@ -1,4 +1,4 @@
-#LazyFutureStream
+# LazyFutureStream
 
 LazyFutureStream is a Java 8 Stream with a twist. Each element in the Stream is a Future task that is executed asynchronously, lazily, and potentially in parallel.
 
