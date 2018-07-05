@@ -27,4 +27,9 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 # Core Patterns
 
 * [For comprehensions](X-For-comprehensions)
+* Folding
+* Sequence and Traverse
+* Lazy and Strict operations
+* Synchronous and asynchronous operations
+
 
