@@ -1,6 +1,6 @@
 # Cyclops X wiki
 
-This is a work in progress. For cyclops-react 2 wiki [see here](Old-Wiki-Home)
+This is a work in progress. For cyclops-react v1 wiki [see here](Old-Wiki-Home)
 
 ## Getting started
 
