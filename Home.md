@@ -24,3 +24,7 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 * AnyM
 * Pure functional programming
 
+# Core Patterns
+
+* [For comprehensions](X-For-comprehensions)
+
