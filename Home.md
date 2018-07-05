@@ -31,5 +31,6 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 * Sequence and Traverse
 * Lazy and Strict operations
 * Synchronous and asynchronous operations
+* Simulation of higher kinded types
 
 
