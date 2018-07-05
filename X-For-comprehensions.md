@@ -28,7 +28,50 @@ This can be rewritten, in a cleaner form using for comprehensions
 
 
 ```java
-
 Option<BigDecimal> balance = load(100L).forEach2(this::extractCarDetails,this::totalBalance);
+
+```
+
+## For Comprehension syntax
+
+### Direct Approach
+
+Most types in cyclops X with a flatMap method will offer forEach2/3/4 methods directly on the type, as syntax sugar for nested flatMap operations. Types that support this form of Operation include
+
+1. Monad Types in cyclops.control (Eval, Future, Either, Ior, Try, Option, Maybe, LazyEither/3/4/5, Trampoline)
+2. Persistent collections (cyclops.data)
+3. Types that implemented IterableX
+4. ReactiveSeq
+
+the forEach methods accept Functions of increasing arity (Function, BiFunction, Function3, Function4) that expose each of the current values on the stack.
+
+### Comprehensions inner class
+
+An alternative mechanism is provided on some classes via an internal inner class called Comprehensions. The Comprehensions inner class consists of a larger number of overloaded forEach methods. Each method accepts a Function with a Tuple of increasing arity. In some cases this may be cleaner to use than the direct forEach methods - particularly where all available values are not needed in each subsequent computation, or where the methods being called accept Tuples as input parameters.
+
+Types in the core of Cyclops that support the Comprehensions inner class approach are
+
+1. IO
+1. Managed
+1. Unrestricted
+1. Option
+1. Maybe
+1. Eval
+1. Unrestricted
+
+Types in Cyclops pure that support the Comprehensions inner class approach are
+
+1. Identity
+1. Free
+1. Active
+1. Nested
+
+The example using Option above rewritten using the inner class approach looks like this
+
+```java
+
+Option<BigDecimal> balance = Comprehensions.forEach(load(100L),
+                                                    this::extractCarDetails,
+                                                    t2->totalBalance(t2._1(),t2._2());
 
 ```
