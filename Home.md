@@ -12,8 +12,8 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 
 # Overview
 
-* [Persistent Collections](X-:-Persistent-Collections)
-* [Control Structures](X-:-Control-Structures)
+* [Persistent Collections](X-Persistent-Collections)
+* [Control Structures](X-Control-Structures)
 * Core Reactive Programming
 * Companion Classes
 * Functions and lamdas
