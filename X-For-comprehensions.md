@@ -79,13 +79,5 @@ Option<BigDecimal> balance = Comprehensions.forEach(load(100L),
 # Further Reading
 
 * [For Comprehensions Within a Stream](https://github.com/aol/cyclops-react/wiki/for-comprehensions-within-a-Stream/_edit)
-* [for-comprehensions
-explained](https://github.com/aol/cyclops/wiki/For-Comprehensions-Explained)
-* [for-comprehensions
-examples](https://github.com/aol/cyclops/wiki/For-Comprehension-Examples)
-* [Extensible
-For Comprehensions for Java 8](https://github.com/aol/cyclops/wiki/Extensible-For-Comprehensions-for-Java-8)
 * [cyclops
 monad api : AnyM for comprehension operators (forEach2, forEach3)](https://github.com/aol/cyclops/wiki/cyclops-monad-api-:---AnyM---for-comprehension-operators-(forEach2,-forEach3))
-* [The
-neophytes guide to Java 8 - welcome the the Future](https://medium.com/@johnmcclean/neophytes-guide-to-java-8-welcome-to-the-future-83f432ce82a9#.82x0f8r4m)
