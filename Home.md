@@ -30,7 +30,7 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 * [Extracting values from Cyclops types (e.g. Option, ImmutableList)](X-extracting-values)
 * Folding
 * Sequence and Traverse
-* Lazy and Strict operations
+* Lazy and Strict (eager) operations
 * Synchronous and asynchronous operations
 * Simulation of higher kinded types
 * Sealed type hierarchies
