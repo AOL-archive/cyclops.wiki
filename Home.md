@@ -20,7 +20,7 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 * Pattern matching
 * Tuples and boxes
 * Reactive Collections
-* FutureStreams
+* [FutureStreams](X-futurestreams)
 * AnyM
 * Pure functional programming
 
