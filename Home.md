@@ -28,7 +28,7 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 
 * [For comprehensions](X-For-comprehensions)
 * [Extracting values from Cyclops types (e.g. Option, ImmutableList)](X-extracting-values)
-* Folding
+* [Folding](X-Folding)
 * Sequence and Traverse
 * Lazy and Strict (eager) operations
 * Synchronous and asynchronous operations
