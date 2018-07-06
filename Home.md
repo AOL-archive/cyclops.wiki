@@ -34,5 +34,6 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 * Synchronous and asynchronous operations
 * Simulation of higher kinded types
 * Sealed type hierarchies
+* Semigroups, Monoids, Reducers
 
 
