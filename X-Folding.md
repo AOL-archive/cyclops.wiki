@@ -27,50 +27,24 @@ int res = none.fold(some->some,()->defaultValue);
 
 # The Folds interface
 
-The Folds interface is implemented by a huge variety of data structures in Cyclops X (include all Persistent Collections, ReactiveSeq and most Control types).
+The Folds interface is implemented by a huge variety of data structures in Cyclops X (including all Persistent Collections, ReactiveSeq and Reactive Collections). Folds extends Iterable and has a large range of methods for processing the internal data of an implementing type to generate a new form.
 
 ## Conversion methods
 
-stream
-toArray
-iterableTo
-bankersQueue
-treeSet
-hashSet
-vector
-lazySeq
-seq
-toHashMap
-toMap
-toCollection
-toList
-toSet
-groupBy
+* stream, toArray, bankersQueue, treeSet, hashSet, vector, lazySeq, seq, toHashMap, toMap, toCollection, toList, toSet
+* iterableTo - accepts a function to convert Folds to another form
+* groupBy - group the contents of the Object that implements Folds into a Persistent HashMap
 
+Example iterableTo
+```java
+ReactiveSeq<Integer> rs = LazySeq.of(1,2,3)
+                                 .iterableTo(ReactiveSeq::fromIterable);
+```
+ 
 
-count
-countDistinct
-maxBy
-maxBy
-minBy
-minBy
-mode
-occurances
-mean
-median
-withPercentiles
-atPercentile
-variance
-populationVariance
-stdDeviation
-longStats
-intStats
-doubleStats
-maximum
-minimum
-sumInt
-sumDouble
-sumLong
+## Statistical methods
+
+* count, countDistinct, maxBy, minBy, mode, occurances, mean, median, withPercentiles, atPercentile, variance ,populationVariance, stdDeviation, longStats, intStats , doubleStats ,maximum, minimum, sumInt , sumDouble, sumLong
 
 xMatch
 allMatch
