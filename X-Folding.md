@@ -29,13 +29,15 @@ int res = none.fold(some->some,()->defaultValue);
 
 The Folds interface is implemented by a huge variety of data structures in Cyclops X (including all Persistent Collections, ReactiveSeq and Reactive Collections). Folds extends Iterable and has a large range of methods for processing the internal data of an implementing type to generate a new form.
 
+Where the return type of the method Signature in Folds is a strict /eager type (such as Option) that indicates an eager / strict folding operation, where the return type of the method signature in Folds is a lazy / reactive tpye (such as Maybe) that indicates a lazy or reactive operation (where possible, this will depend if the implementing type is itself operating lazily or reactively).
+
 ## Conversion methods
 
 * stream, toArray, bankersQueue, treeSet, hashSet, vector, lazySeq, seq, toHashMap, toMap, toCollection, toList, toSet
 * iterableTo - accepts a function to convert Folds to another form
 * groupBy - group the contents of the Object that implements Folds into a Persistent HashMap
 
-Example iterableTo
+Example *iterableTo*
 ```java
 ReactiveSeq<Integer> rs = LazySeq.of(1,2,3)
                                  .iterableTo(ReactiveSeq::fromIterable);
@@ -44,51 +46,60 @@ ReactiveSeq<Integer> rs = LazySeq.of(1,2,3)
 
 ## Statistical methods
 
+Folding / reduce operations that perform some statistical function
+
 * count, countDistinct, maxBy, minBy, mode, occurances, mean, median, withPercentiles, atPercentile, variance ,populationVariance, stdDeviation, longStats, intStats , doubleStats ,maximum, minimum, sumInt , sumDouble, sumLong
 
-xMatch
-allMatch
-anyMatch
-noneMatch
-startsWith
-endsWith
+Example *atPercentile*
 
-collect
+```java
+ReactiveSeq.range(0,100)
+           .atPercentile(0); //0
 
-foldMap
-foldMap
-foldLeft
-foldLeft
-foldLeft
-foldLeft
-foldLeft
-foldLeft
-foldRight
-foldRight
-foldRight
-foldMapRight
+ReactiveSeq.range(0,100)
+           .atPercentile(1); //1
 
+ReactiveSeq.range(2,100)
+           .atPercentile(2); //2
 
-join
-join
-join
-print
-print
-printOut
-printErr
+..
 
-headOption
+ReactiveSeq.range(0,100)
+           .atPercentile(99); //99
+```
 
-firstValue
-singleOrElse
-single
-single
-takeOne
-elementAt
+## Predicate methods
 
-indexOf
-lastIndexOf
-indexOfSlice
-lastIndexOfSlice
+Folding / reduce methods that apply a predicate to the data and return a boolean value to indicate if it holds true.
 
-scheduleStream
+* xMatch, allMatch, anyMatch, noneMatch, startsWith, endsWith
+
+## Mutable Reduction
+
+a la Java Streams
+
+* collect
+
+## Functional reduction
+
+* foldMap 
+* foldLeft
+* foldRight
+* foldMapRight
+
+## String operations
+
+* join
+* print, printOut, printErr
+
+## Single Value extraction
+
+* headOption, firstValue ,singleOrElse, single, single, takeOne, elementAt
+
+## Index of operations 
+
+* indexOf, lastIndexOf, indexOfSlice, lastIndexOfSlice
+
+## Scheduling emission
+
+* scheduleStream
