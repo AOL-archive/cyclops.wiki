@@ -25,6 +25,13 @@ int res = none.fold(some->some,()->defaultValue);
 
 ```
 
+## folding left and right
+
+For non-scalar sequences Cyclops provides foldLeft and foldRight methods
+
+* foldLeft combines data in the sequence from left to right
+* foldRight combines data in the sequence from right to left (this is implemented lazily for LazySeq)
+
 # The Folds interface
 
 The Folds interface is implemented by a huge variety of data structures in Cyclops X (including all Persistent Collections, ReactiveSeq and Reactive Collections). Folds extends Iterable and has a large range of methods for processing the internal data of an implementing type to generate a new form.
