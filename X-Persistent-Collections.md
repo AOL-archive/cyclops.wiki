@@ -14,12 +14,13 @@ The [cyclops.data package](https://github.com/aol/cyclops-react/tree/master/cycl
 1. IntMap - a persistent 'arraylist' type list backed by a PatriciaTrie
 1. Vector - a persistent 'arraylist' type list backed by a bit mapped array trie
 
-### Special Lists / List Like Data Structures
+### Special Lists / List Like Data Structures or Sequences
 
 1. LazyString
-1. HList
-1. Zipper
-1. DifferenceList
+1. HList - Heterogenous List
+1. Zipper - focus and update a point within a List
+1. DifferenceList - A List with an efficient append operation
+1. Enumeration - a walkable generic sequence
 
 ## Sets
 
