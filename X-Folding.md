@@ -32,6 +32,36 @@ For non-scalar sequences Cyclops provides foldLeft and foldRight methods
 * foldLeft combines data in the sequence from left to right
 * foldRight combines data in the sequence from right to left (this is implemented lazily for LazySeq)
 
+## Lazy folds
+
+To short circuit a la Haskell (see http://voidmainargs.blogspot.com/2011/08/folding-stream-with-scala.html) 
+
+```haskell
+foldr (||) False (repeat True)
+True
+```
+we can make use of the combine operator on ReactiveSeq and lazyFoldRight on LazySeq.
+
+With LazySeq
+
+```java
+LazySeq.generate(()->true)
+       .lazyFoldRight(false,(a, b)->a ? true : b.get());
+//true
+
+```
+
+With ReactiveSeq
+
+```java
+ReactiveSeq.generate(this::process)
+           .map(data->data.isSuccess())
+           .combine((a,b)-> a ? false : true, (a,b) -> a|b)
+           .findFirst(); //terminating reduction on infinite data structure
+
+```
+
+
 # The Folds interface
 
 The Folds interface is implemented by a huge variety of data structures in Cyclops X (including all Persistent Collections, ReactiveSeq and Reactive Collections). Folds extends Iterable and has a large range of methods for processing the internal data of an implementing type to generate a new form.
