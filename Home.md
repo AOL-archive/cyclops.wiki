@@ -16,6 +16,7 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
   * [LazySeq : an immutable, shared memory, totally lazy LinkedList](X-LazySeq)
   * [Seq : an immutable, shared memory, eager LinkedList](X-Seq)
   * [Vector : an immutable, shared memory, super fast ArrayList](X-Vector)
+  * [NonEmptyList : an immutable, shared memory, eager LinkedList guaranteed to have at least one value](X-NonEmptyList)
 * [Control Structures](X-Control-Structures)
   * [Eval : monadic evaluation](X-Eval)
   * [Option : a safe, eager Optional type](X-Option)
