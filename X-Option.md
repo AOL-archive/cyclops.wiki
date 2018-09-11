@@ -1,5 +1,21 @@
 # Option : a safe, eager Optional type
 
+## Creating Options
+
+some : Some represents a value that is present
+
+```java
+Option.some(10) //Some[10]
+```
+
+none : None represents the absence of a value
+
+```java
+Option.none() //None[]
+```
+
+![option](https://user-images.githubusercontent.com/9964792/45353725-89c59180-b5b3-11e8-8b00-5c374be4fcc3.png)
+
 The JDK has Optional, which suffers from a number of flaws which are not present in cyclops X's Option type. 
 
 1. Optional::get - throws a NoSuchElementException when called on Optional::empty
