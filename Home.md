@@ -14,6 +14,7 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 
 * [Persistent Collections](X-Persistent-Collections)
 * [Control Structures](X-Control-Structures)
+  * [Eval : monadic evaluation](X-Eval)
 * Core Reactive Programming
 * Companion Classes
 * Functions and lamdas
