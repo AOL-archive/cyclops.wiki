@@ -14,10 +14,18 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 
 * [Persistent Collections](X-Persistent-Collections)
   * [LazySeq : an immutable, shared memory, totally lazy LinkedList](X-LazySeq)
+  * [Seq : an immutable, shared memory, eager LinkedList](X-Seq)
+  * [Vector : an immutable, shared memory, super fast ArrayList](X-Vector)
 * [Control Structures](X-Control-Structures)
   * [Eval : monadic evaluation](X-Eval)
   * [Option : a safe, eager Optional type](X-Option)
   * [Maybe : a safe, lazy, reactive Optional type](X-Maybe)
+  * [Either : a safe, eager sum / union type](X-Either)
+  * [LazyEither : a safe, lazy, reactive sum / union type](X-LazyEither)
+  * [Try : a safe, lazy or eager or reactive, type safe sum / union type for error handling](X-Try)
+  * [Validated : a safe accumulating sum / union type](X-Validated)
+  * [Trampoline : stack-safe recursion and same thread concurrency](X-Trampoline)
+  * [Future : a safe and sensible api for CompletableFuture](X-Future)
 * Core Reactive Programming
 * Companion Classes
 * Functions and lamdas
