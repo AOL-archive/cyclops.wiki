@@ -13,6 +13,7 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 # Overview
 
 * [Persistent Collections](X-Persistent-Collections)
+  * [LazySeq : an immutable, shared memory, totally lazy LinkedList](X-LazySeq)
 * [Control Structures](X-Control-Structures)
   * [Eval : monadic evaluation](X-Eval)
   * [Option : a safe, eager Optional type](X-Option)
