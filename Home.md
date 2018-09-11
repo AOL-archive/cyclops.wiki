@@ -15,7 +15,8 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 * [Persistent Collections](X-Persistent-Collections)
 * [Control Structures](X-Control-Structures)
   * [Eval : monadic evaluation](X-Eval)
-  * [Option : a safe, eager Option type](X-Option)
+  * [Option : a safe, eager Optional type](X-Option)
+  * [Maybe : a safe, lazy, reactive Optional type](X-Maybe)
 * Core Reactive Programming
 * Companion Classes
 * Functions and lamdas
