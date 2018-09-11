@@ -16,6 +16,7 @@ none : None represents the absence of a value
 Maybe.nothing() //Nothing[]
 ```
 
+![maybe](https://user-images.githubusercontent.com/9964792/45354367-48ce7c80-b5b5-11e8-86db-cfaf6299cd48.png)
 
 ## Using Maybes
 
