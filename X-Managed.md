@@ -1,4 +1,4 @@
-# Managed : a monad for resource management
+# Managed : functional resource management
 
 Managed is the functional equivalent of an imperative try-catch-finally block in Java.
 
