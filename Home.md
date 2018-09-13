@@ -28,6 +28,7 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
   * [Trampoline : stack-safe recursion and same thread concurrency](X-Trampoline)
   * [Future : a safe and sensible api for CompletableFuture](X-Future)
 * Core Reactive Programming
+  * [Managed : functional resource management - try / catch / finally](X-Managed)
 * Companion Classes
 * Functions and lamdas
 * Pattern matching
