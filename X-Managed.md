@@ -32,23 +32,17 @@ Managed.of(nonAutoCloseableResource,r->r.close())
 In the example below we can use Managed.of to manage the Hibernate Session resource. We can use the Session to delete data from our database, and we could also use the session to create and manage a transaction. The Managed::with operator allows us to create a new artefact from the managed resource - in this case to create a Transaction from the Managed Hibernate Session, and to use it along side the managed resource (this is syntax sugar that results in much cleaner code than passing a Tuple between Managed operations). 
 
 ```java
-    
+SessionFactory factory;
+
+Try<String, Throwable> res = Managed.of(factory::openSession)
+                                    .with(Session::beginTransaction)
+                                    .map((session, tx) ->
+
+                                            deleteFromMyTable(session)
+                                              .bipeek(success -> tx.commit(),error -> tx.rollback())
 
 
-        SessionFactory factory;
-        Try<String, Throwable> res = Managed.of(factory::openSession)
-                                            .with(Session::beginTransaction)
-                                            .map((session, tx) ->
-
-                                                deleteFromMyTable(session)
-                                                        .bipeek(success -> tx.commit(),error -> tx.rollback())
-
-
-                                            ).foldRun(Try::flatten);
-
-       
-
-    }
+                                    ).foldRun(Try::flatten);
 ```
 
 
