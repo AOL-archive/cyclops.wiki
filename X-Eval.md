@@ -1,4 +1,4 @@
-# Eval : monadic evaluation
+# Eval : lazy, stack-safe evaluation
 
 Eval allows us to chain operations that are evaluated lazily (or lazily with caching / memoization). Eval is a stack-safe control type, tail-recursive calls to Eval within map / flatMap operations are trampolined. Eval can be used to safely implement recursive algorithms in Java.
 
