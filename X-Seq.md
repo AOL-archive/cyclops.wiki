@@ -56,3 +56,14 @@ Seq<Integer> remove = Seq.of(1,2,3)
                          .removeAt(1000);
 //remove Seq[1,2,3]
 ```
+
+## Pattern Matching on Seq
+
+We can use the pattern matching API to safely extract values from a Seq
+```java
+Seq<Integer> list = Seq.of(1,2,3);
+int first = MatchType(list).with(Case(nel->nel.head()),
+                                 Case(empty->-1));
+
+int first2 = list.fold(s->s.head(),e->-1);
+```
