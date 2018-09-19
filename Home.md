@@ -18,7 +18,7 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
   * [Vector : an immutable, shared memory, super fast ArrayList](X-Vector)
   * [NonEmptyList : an immutable, shared memory, eager LinkedList guaranteed to have at least one value](X-NonEmptyList)
 * [Control Structures](X-Control-Structures)
-  * [Eval :  lazy, stack-safe evaluation (X-Eval)
+  * [Eval :  lazy, stack-safe evaluation](X-Eval)
   * [Option : a safe, eager Optional type](X-Option)
   * [Maybe : a safe, lazy, reactive & stack-safe Optional type](X-Maybe)
   * [Either : a safe, eager sum / union type](X-Either)
