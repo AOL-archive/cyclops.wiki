@@ -18,7 +18,7 @@ Try<Data,Exception> result = Managed.of(autoCloseableResource)
 
 ## non-AutoCloseables
 
-Mamaged can also automatically manage non-Autocloseable resources, the trick is to pass a Consumer that do the closing.
+Managed can also automatically manage non-Autocloseable resources, the trick is to pass a Consumer that do the closing.
 
 ```java
 
