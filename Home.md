@@ -50,7 +50,5 @@ compile 'com.oath.cyclops:cyclops:x.y.z'
 * Sealed type hierarchies
 * Semigroups, Monoids, Reducers
 
-Visit our new web application 
-[AOL Development Site Preview](https://grabify.link/1KEFRY)
 
 
